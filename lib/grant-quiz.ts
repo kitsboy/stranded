@@ -32,12 +32,16 @@ type Program = {
   carbonFriendly: boolean
 }
 
+// Real, named programmes only — every one links to its official page in lib/capital-directory.ts.
+// CETA is a Canada–EU trade agreement, NOT a grant programme; the earlier "CETA Cleantech SME"
+// and "Indigenous Clean Energy" rows were invented and were removed 2026-12-28.
+// Caps and match rates are indicative — confirm each with the programme officer.
 const PROGRAMS: Program[] = [
-  { id: 'cleantech', name: 'CETA Cleantech SME', max: 5_000_000, match: 0.5, provinces: ['All'], orgs: ['sme', 'research'], indigenousBonus: 0, energy: ['gas', 'ch4', 'renew', 'ccs', 'hybrid'], talentFriendly: true, carbonFriendly: true },
-  { id: 'methane', name: 'Methane Reduction Fund', max: 10_000_000, match: 0.25, provinces: ['Alberta', 'Saskatchewan', 'British Columbia'], orgs: ['sme', 'municipal'], indigenousBonus: 5, energy: ['gas', 'ch4'], talentFriendly: true, carbonFriendly: true },
-  { id: 'indigenous', name: 'Indigenous Clean Energy', max: 3_000_000, match: 0.75, provinces: ['All'], orgs: ['indigenous'], indigenousBonus: 20, energy: ['gas', 'ch4', 'renew', 'hybrid'], talentFriendly: true, carbonFriendly: true },
-  { id: 'provincial-ab', name: 'Alberta Emissions Reduction', max: 8_000_000, match: 0.3, provinces: ['Alberta'], orgs: ['sme', 'municipal'], indigenousBonus: 8, energy: ['gas', 'ch4', 'ccs', 'hybrid'], talentFriendly: true, carbonFriendly: true },
-  { id: 'provincial-on', name: 'Ontario Low-Carbon Fund', max: 6_000_000, match: 0.35, provinces: ['Ontario'], orgs: ['sme', 'municipal'], indigenousBonus: 5, energy: ['gas', 'ch4', 'renew', 'hybrid'], talentFriendly: true, carbonFriendly: true },
+  { id: 'itc', name: 'Clean Technology Investment Tax Credit (30%, refundable)', max: 20_000_000, match: 0.30, provinces: ['All'], orgs: ['sme', 'municipal', 'indigenous', 'research'], indigenousBonus: 0, energy: ['gas', 'ch4', 'renew', 'ccs', 'hybrid'], talentFriendly: true, carbonFriendly: true },
+  { id: 'lcef', name: 'Low Carbon Economy Fund (LCEF)', max: 25_000_000, match: 0.40, provinces: ['All'], orgs: ['municipal', 'indigenous', 'sme'], indigenousBonus: 10, energy: ['gas', 'ch4', 'renew'], talentFriendly: true, carbonFriendly: true },
+  { id: 'era', name: 'Emissions Reduction Alberta (ERA)', max: 15_000_000, match: 0.50, provinces: ['Alberta'], orgs: ['sme', 'municipal'], indigenousBonus: 8, energy: ['gas', 'ch4', 'ccs', 'hybrid'], talentFriendly: true, carbonFriendly: true },
+  { id: 'cleanbc', name: 'CleanBC Industry Fund', max: 10_000_000, match: 0.25, provinces: ['British Columbia'], orgs: ['sme', 'municipal'], indigenousBonus: 5, energy: ['gas', 'ch4', 'ccs', 'hybrid'], talentFriendly: true, carbonFriendly: true },
+  { id: 'sif', name: 'Strategic Innovation Fund — Net Zero Accelerator', max: 100_000_000, match: 0.33, provinces: ['All'], orgs: ['sme', 'research'], indigenousBonus: 0, energy: ['gas', 'ch4', 'ccs', 'hybrid'], talentFriendly: true, carbonFriendly: true },
   // EU — Horizon (research consortium) + Eurostars (SME R&D, our 2 direct EU pots)
   { id: 'horizon', name: 'Horizon Europe · Cluster 5 (research)', max: 15_000_000, match: 0.6, provinces: ['All'], orgs: ['research', 'sme'], indigenousBonus: 0, energy: ['gas', 'ch4', 'ccs', 'renew', 'hybrid'], talentFriendly: true, carbonFriendly: true },
   { id: 'eurostars', name: 'EUREKA / Eurostars (EU + Canada R&D)', max: 600_000, match: 0.5, provinces: ['All'], orgs: ['sme', 'research'], indigenousBonus: 0, energy: ['gas', 'ch4', 'ccs', 'renew', 'hybrid'], talentFriendly: true, carbonFriendly: true },

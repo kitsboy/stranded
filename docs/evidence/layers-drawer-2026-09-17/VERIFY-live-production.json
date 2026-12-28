@@ -1,0 +1,670 @@
+{
+  "baseUrl": "https://stranded.giveabit.io",
+  "pass": true,
+  "fail": [],
+  "results": [
+    {
+      "width": 360,
+      "stackDisplay": "none",
+      "stackRect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "panelUnified": 1,
+      "layersBtn": true,
+      "filtersBtn": true,
+      "drawer": false,
+      "hOverflow": 0,
+      "firstVisitOverlays": {
+        "onboardingTour": {
+          "x": 12,
+          "y": 376,
+          "w": 320,
+          "h": 376,
+          "z": "75"
+        },
+        "firstRunStrip": {
+          "x": 11,
+          "y": 309,
+          "w": 338,
+          "h": 261,
+          "z": "auto"
+        }
+      }
+    },
+    {
+      "width": "after-dismiss-360",
+      "stackDisplay": "none",
+      "stackRect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "panelUnified": 1,
+      "layersBtn": true,
+      "filtersBtn": true,
+      "drawer": false,
+      "hOverflow": 0
+    },
+    {
+      "width": "btn360",
+      "layersBtnBox": {
+        "x": 103.984375,
+        "y": 72,
+        "width": 116.859375,
+        "height": 44
+      },
+      "layersBtnHit": {
+        "who": "layers-btn",
+        "desc": "button[data-testid=mobile-layers-btn].glass.px-3.py-2",
+        "tag": "BUTTON"
+      },
+      "filtersBtnBox": {
+        "x": 12,
+        "y": 72,
+        "width": 83.984375,
+        "height": 44
+      },
+      "filtersBtnHit": {
+        "who": "filters-btn",
+        "desc": "button[data-testid=mobile-filters-btn].glass.px-3.py-2",
+        "tag": "BUTTON"
+      }
+    },
+    {
+      "width": "console360",
+      "errors": [],
+      "ignoredLocalNoise": 0
+    },
+    {
+      "width": 390,
+      "stackDisplay": "none",
+      "stackRect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "panelUnified": 1,
+      "layersBtn": true,
+      "filtersBtn": true,
+      "drawer": false,
+      "hOverflow": 0,
+      "firstVisitOverlays": {
+        "onboardingTour": {
+          "x": 12,
+          "y": 376,
+          "w": 320,
+          "h": 376,
+          "z": "75"
+        },
+        "firstRunStrip": {
+          "x": 12,
+          "y": 309,
+          "w": 367,
+          "h": 231,
+          "z": "auto"
+        }
+      }
+    },
+    {
+      "width": "after-dismiss-390",
+      "stackDisplay": "none",
+      "stackRect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "panelUnified": 1,
+      "layersBtn": true,
+      "filtersBtn": true,
+      "drawer": false,
+      "hOverflow": 0
+    },
+    {
+      "width": "btn390",
+      "layersBtnBox": {
+        "x": 103.984375,
+        "y": 72,
+        "width": 116.859375,
+        "height": 44
+      },
+      "layersBtnHit": {
+        "who": "layers-btn",
+        "desc": "button[data-testid=mobile-layers-btn].glass.px-3.py-2",
+        "tag": "BUTTON"
+      },
+      "filtersBtnBox": {
+        "x": 12,
+        "y": 72,
+        "width": 83.984375,
+        "height": 44
+      },
+      "filtersBtnHit": {
+        "who": "filters-btn",
+        "desc": "button[data-testid=mobile-filters-btn].glass.px-3.py-2",
+        "tag": "BUTTON"
+      }
+    },
+    {
+      "width": "390-old-panel-footprint",
+      "footprint": {
+        "x0": 186,
+        "x1": 378,
+        "y0": 0,
+        "y1": 755
+      },
+      "sampled": 25,
+      "tally": {
+        "other": 5,
+        "map-canvas": 20
+      },
+      "strayCount": 0,
+      "owners": [
+        {
+          "x": 190,
+          "y": 240,
+          "who": "other",
+          "desc": "div.map-toolbar-pill.flex.items-center",
+          "tag": "DIV",
+          "cls": "other"
+        },
+        {
+          "x": 190,
+          "y": 320,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        },
+        {
+          "x": 190,
+          "y": 420,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        },
+        {
+          "x": 190,
+          "y": 520,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        },
+        {
+          "x": 190,
+          "y": 600,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        },
+        {
+          "x": 240,
+          "y": 240,
+          "who": "other",
+          "desc": "div.map-toolbar-pill.flex.items-center",
+          "tag": "DIV",
+          "cls": "other"
+        },
+        {
+          "x": 240,
+          "y": 320,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        },
+        {
+          "x": 240,
+          "y": 420,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        },
+        {
+          "x": 240,
+          "y": 520,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        },
+        {
+          "x": 240,
+          "y": 600,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        },
+        {
+          "x": 290,
+          "y": 240,
+          "who": "other",
+          "desc": "div.map-toolbar-pill.flex.items-center",
+          "tag": "DIV",
+          "cls": "other"
+        },
+        {
+          "x": 290,
+          "y": 320,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        },
+        {
+          "x": 290,
+          "y": 420,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        },
+        {
+          "x": 290,
+          "y": 520,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        },
+        {
+          "x": 290,
+          "y": 600,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        },
+        {
+          "x": 340,
+          "y": 240,
+          "who": "other",
+          "desc": "div.map-toolbar-pill.flex.items-center",
+          "tag": "DIV",
+          "cls": "other"
+        },
+        {
+          "x": 340,
+          "y": 320,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        },
+        {
+          "x": 340,
+          "y": 420,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        },
+        {
+          "x": 340,
+          "y": 520,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        },
+        {
+          "x": 340,
+          "y": 600,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        },
+        {
+          "x": 375,
+          "y": 240,
+          "who": "other",
+          "desc": "div[data-testid=map-toolbar].pointer-events-auto.no-print",
+          "tag": "DIV",
+          "cls": "other"
+        },
+        {
+          "x": 375,
+          "y": 320,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        },
+        {
+          "x": 375,
+          "y": 420,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        },
+        {
+          "x": 375,
+          "y": 520,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        },
+        {
+          "x": 375,
+          "y": 600,
+          "who": "map-canvas",
+          "desc": "canvas.maplibregl-canvas",
+          "tag": "CANVAS",
+          "cls": "map-canvas"
+        }
+      ],
+      "minimap": {
+        "cls": "map-minimap absolute bottom-14 left-3 z-[12] w-28 h-20 rounded-lg border border-white/20 o",
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "display": "none",
+        "z": "12"
+      }
+    },
+    {
+      "width": "390-deeplink-pin-point",
+      "hit": {
+        "who": "map-canvas",
+        "desc": "canvas.maplibregl-canvas",
+        "tag": "CANVAS"
+      }
+    },
+    {
+      "width": "390-pin-projection",
+      "projection": {
+        "pxPerDegLng": 209.11,
+        "pxPerDegLat": 320.22,
+        "projected": {
+          "x": 195,
+          "y": 450
+        },
+        "refs": {
+          "A": {
+            "x": 40,
+            "y": 450
+          },
+          "ca": {
+            "lat": 49.22849,
+            "lng": -123.07961,
+            "fresh": true
+          },
+          "B": {
+            "x": 350,
+            "y": 450
+          },
+          "cb": {
+            "lat": 49.22849,
+            "lng": -121.59717,
+            "fresh": true
+          }
+        }
+      }
+    },
+    {
+      "width": "390-pin-locate",
+      "taps": 1,
+      "pin": {
+        "x": 195,
+        "y": 450
+      },
+      "sweep": [
+        {
+          "x": 195,
+          "y": 450,
+          "opened": 1,
+          "missed": false
+        }
+      ]
+    },
+    {
+      "width": "390-pin-located",
+      "pin": {
+        "x": 195,
+        "y": 450
+      },
+      "insideOldPanelFootprint": true
+    },
+    {
+      "width": "390-pan-from-old-panel-half",
+      "dragFrom": {
+        "x": 300,
+        "y": 520
+      },
+      "ownerAtDragStart": {
+        "who": "map-canvas",
+        "desc": "canvas.maplibregl-canvas",
+        "tag": "CANVAS"
+      },
+      "before": "48.63157, -123.07961",
+      "after": "48.63157, -122.50576",
+      "freshReads": [
+        true,
+        true
+      ],
+      "dLng": 0.574,
+      "panned": true
+    },
+    {
+      "width": "390-pin-tap-under-old-panel",
+      "expectedPin": {
+        "x": 300,
+        "y": 450
+      },
+      "movedBy": {
+        "dx": 225,
+        "dy": 0
+      },
+      "candidates": [
+        {
+          "x": 300,
+          "y": 450
+        },
+        {
+          "x": 275,
+          "y": 450
+        },
+        {
+          "x": 325,
+          "y": 450
+        },
+        {
+          "x": 300,
+          "y": 425
+        },
+        {
+          "x": 300,
+          "y": 475
+        }
+      ],
+      "attempts": [
+        {
+          "x": 300,
+          "y": 450,
+          "owner": "map-canvas",
+          "opened": 1,
+          "missed": false
+        }
+      ],
+      "hit": {
+        "x": 300,
+        "y": 450
+      },
+      "ownerAtHit": {
+        "who": "map-canvas",
+        "desc": "canvas.maplibregl-canvas",
+        "tag": "CANVAS"
+      },
+      "cardText": "Mission Landfill |  | Mission, British Columbia |  | 80.2 | HIGH | Top 5% | DQ A | 95 | ✕ | View full details ↑ | + Mission",
+      "url": "https://stranded.giveabit.io/map/?site=G12350",
+      "urlSyncsSite": true,
+      "oldPanelZone": "x∈[186,378]"
+    },
+    {
+      "width": "390-layers-drawer",
+      "drawerRect": {
+        "x": 0,
+        "w": 320,
+        "h": 844
+      },
+      "panelRect": {
+        "x": 21,
+        "y": 178,
+        "w": 278,
+        "h": 789
+      },
+      "panelScrollable": true,
+      "controlCount": 26,
+      "reachable": 26,
+      "blocked": [],
+      "has": {
+        "legend": true,
+        "ring": true,
+        "styleSwitcher": true,
+        "presets": true,
+        "sites": true,
+        "performance": true
+      },
+      "bodyTxt": "SCORE V3 | ≥85 Elite | ≥65 High | ≥45 Med | <45 Low | Mission rings ON | Map Layers | (affects visible sites) | BASE MAP STYLE | Light | Dark | Satellite | Terrain | Analysis | Satellite | Minimal | Methane Sites | Power Grid (close sites only) | Internet Coverage (fiber/star"
+    },
+    {
+      "width": "390-drawer-toggle",
+      "beforeToggle": false,
+      "afterToggle": true
+    },
+    {
+      "width": "390-drawer-closed",
+      "closed": 0,
+      "owner": {
+        "who": "map-canvas",
+        "desc": "canvas.maplibregl-canvas",
+        "tag": "CANVAS"
+      }
+    },
+    {
+      "width": "390-drawer-escape",
+      "openedForEsc": 1,
+      "stillVisible": 0
+    },
+    {
+      "width": "console390",
+      "errors": [],
+      "ignoredLocalNoise": 0
+    },
+    {
+      "width": 430,
+      "stackDisplay": "none",
+      "stackRect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "panelUnified": 1,
+      "layersBtn": true,
+      "filtersBtn": true,
+      "drawer": false,
+      "hOverflow": 0,
+      "firstVisitOverlays": {
+        "onboardingTour": {
+          "x": 12,
+          "y": 376,
+          "w": 320,
+          "h": 376,
+          "z": "75"
+        },
+        "firstRunStrip": {
+          "x": 13,
+          "y": 292,
+          "w": 404,
+          "h": 231,
+          "z": "auto"
+        }
+      }
+    },
+    {
+      "width": "after-dismiss-430",
+      "stackDisplay": "none",
+      "stackRect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "panelUnified": 1,
+      "layersBtn": true,
+      "filtersBtn": true,
+      "drawer": false,
+      "hOverflow": 0
+    },
+    {
+      "width": "btn430",
+      "layersBtnBox": {
+        "x": 103.984375,
+        "y": 72,
+        "width": 116.859375,
+        "height": 44
+      },
+      "layersBtnHit": {
+        "who": "layers-btn",
+        "desc": "button[data-testid=mobile-layers-btn].glass.px-3.py-2",
+        "tag": "BUTTON"
+      },
+      "filtersBtnBox": {
+        "x": 12,
+        "y": 72,
+        "width": 83.984375,
+        "height": 44
+      },
+      "filtersBtnHit": {
+        "who": "filters-btn",
+        "desc": "button[data-testid=mobile-filters-btn].glass.px-3.py-2",
+        "tag": "BUTTON"
+      }
+    },
+    {
+      "width": "console430",
+      "errors": [],
+      "ignoredLocalNoise": 0
+    },
+    {
+      "width": "desktop1440",
+      "stackDisplay": "flex",
+      "stackRect": {
+        "x": 500,
+        "y": 337,
+        "w": 444,
+        "h": 474
+      },
+      "panelUnified": 1,
+      "layersBtn": true,
+      "filtersBtn": true,
+      "drawer": false,
+      "hOverflow": 0
+    },
+    {
+      "width": "desktop-controls",
+      "stackBox": {
+        "x": 499.953125,
+        "y": 336.5,
+        "width": 444.046875,
+        "height": 473.90625
+      },
+      "panelControls": 27
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "generatedAt": "2026-09-17T02:04:11.202Z",
+  "site": "G12350",
+  "live": false,
+  "results": [
+    {
+      "profile": "phone-390-slow4g-4xcpu",
+      "ok": false,
+      "tCard": null,
+      "tFull": 32992,
+      "budgetMs": 2500,
+      "expectedName": "Mission Landfill",
+      "record": {
+        "ok": false,
+        "status": 404,
+        "nameFrom": "/tmp/stranded-dist-baseline-pre/data/stranded-sites.geojson"
+      },
+      "recordRes": null,
+      "geoRes": {
+        "name": "/data/stranded-sites.geojson",
+        "ms": 802,
+        "kb": 0,
+        "start": 4972
+      },
+      "vitals": {
+        "fcp": 1336,
+        "lcp": 4828,
+        "cls": 0.108,
+        "longTasks": 17,
+        "longTaskMs": 28559,
+        "dcl": 1451,
+        "loadEnd": 3123
+      },
+      "consoleErrors": [
+        "Access to fetch at 'https://api.satohash.io/api/verify' from origin 'http://127.0.0.1:4392' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "site": "G12350",
+      "url": "http://127.0.0.1:4392/map/?site=G12350",
+      "live": false
+    },
+    {
+      "profile": "phone-390-fast-4xcpu",
+      "ok": false,
+      "tCard": null,
+      "tFull": 65129,
+      "budgetMs": 2000,
+      "expectedName": "Mission Landfill",
+      "record": {
+        "ok": false,
+        "status": 404,
+        "nameFrom": "/tmp/stranded-dist-baseline-pre/data/stranded-sites.geojson"
+      },
+      "recordRes": null,
+      "geoRes": {
+        "name": "/data/stranded-sites.geojson",
+        "ms": 6974,
+        "kb": 0,
+        "start": 4329
+      },
+      "vitals": {
+        "fcp": 1020,
+        "lcp": 4140,
+        "cls": 0.05,
+        "longTasks": 27,
+        "longTaskMs": 59944,
+        "dcl": 2006,
+        "loadEnd": 2044
+      },
+      "consoleErrors": [
+        "Access to fetch at 'https://api.satohash.io/api/verify' from origin 'http://127.0.0.1:4392' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "site": "G12350",
+      "url": "http://127.0.0.1:4392/map/?site=G12350",
+      "live": false
+    },
+    {
+      "profile": "desktop-1440-nothrottle",
+      "ok": false,
+      "tCard": 17203,
+      "tFull": 19743,
+      "budgetMs": 1500,
+      "expectedName": "Mission Landfill",
+      "record": {
+        "ok": false,
+        "status": 404,
+        "nameFrom": "/tmp/stranded-dist-baseline-pre/data/stranded-sites.geojson"
+      },
+      "recordRes": null,
+      "geoRes": {
+        "name": "/data/stranded-sites.geojson",
+        "ms": 504,
+        "kb": 235,
+        "start": 634
+      },
+      "vitals": {
+        "fcp": 272,
+        "lcp": 16100,
+        "cls": 0.154,
+        "longTasks": 21,
+        "longTaskMs": 16821,
+        "dcl": 297,
+        "loadEnd": 334
+      },
+      "consoleErrors": [
+        "Access to fetch at 'https://api.satohash.io/api/verify' from origin 'http://127.0.0.1:4392' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access",
+        "Failed to load resource: net::ERR_FAILED",
+        "Access to fetch at 'https://api.satohash.io/api/verify' from origin 'http://127.0.0.1:4392' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "site": "G12350",
+      "url": "http://127.0.0.1:4392/map/?site=G12350",
+      "live": false
+    }
+  ]
+}

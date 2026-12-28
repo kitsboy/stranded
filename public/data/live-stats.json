@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-22T23:16:18.865Z",
-  "version": "2.18.0",
-  "buildId": "20261122231618",
-  "commit": "618b606020a5f1fa086b93fa1e4ffbeb8382d6d2",
-  "commitShort": "618b606",
+  "generatedAt": "2026-12-28T17:58:09.150Z",
+  "version": "2.19.0",
+  "buildId": "20261228175809",
+  "commit": "67c0399682289a3e2ff5230d882f388acf04cb22",
+  "commitShort": "67c0399",
   "siteCount": 2611,
   "provinceCount": 13,
   "provinces": [
@@ -211,20 +211,31 @@
     "ch4TonnesYear": 718162,
     "avgStrandedScore": 60.3,
     "totalGeneratorKW": 397592,
-    "highScoreSites": 103
+    "highScoreSites": 103,
+    "ch4VentedKgDay": 196024,
+    "ch4FlaredKgDay": 44816,
+    "sitesWithVented": 741,
+    "sitesWithFlared": 794,
+    "sitesWithSplit": 1064
   },
   "impact": {
     "co2eAvoided5PctTonnes": 1005427,
     "co2eAvoided100PctTonnes": 20108547,
     "sitesAt5Pct": 131,
-    "methaneGwp": 28
+    "methaneGwp": 28,
+    "methaneGwp20": 80
   },
   "valueModel": {
     "defaultBtcUsd": 85000,
     "roughDailyBtc": 20.4174,
     "annualBtc": 7079.73,
     "annualRevenueUsd": 601777343,
-    "note": "Portfolio model uses Jenbacher-class power + ASIC heuristics; live BTC on pitch page."
+    "networkBtcPerThDay": 4.9628e-7,
+    "networkBasis": "difficulty-implied network hashrate 907 EH/s (450 BTC/day subsidy ÷ that hashrate)",
+    "annualBtcNetwork": 3903.95,
+    "annualRevenueUsdNetwork": 331835657,
+    "optimisticBtcPerThDay": 9e-7,
+    "note": "Portfolio model uses Jenbacher-class power + ASIC heuristics; live BTC on pitch page. annualBtc uses the optimistic 0.0000009 BTC/TH/day basis; annualBtcNetwork uses the network-derived rate above."
   },
   "topSites": [
     {

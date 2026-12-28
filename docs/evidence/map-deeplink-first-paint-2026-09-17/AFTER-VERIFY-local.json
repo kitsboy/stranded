@@ -1,0 +1,390 @@
+{
+  "generatedAt": "2026-09-17T02:22:17.750Z",
+  "site": "G12350",
+  "live": false,
+  "results": [
+    {
+      "profile": "phone-390-slow4g-4xcpu",
+      "ok": false,
+      "tCard": 5800,
+      "tFull": 11686,
+      "budgetMs": 5000,
+      "expectedName": "Mission Landfill",
+      "record": {
+        "ok": true,
+        "status": 200,
+        "name": "Mission Landfill",
+        "bytes": 969
+      },
+      "recordRes": {
+        "name": "/data/site/G12350.json",
+        "ms": 18,
+        "kb": 0,
+        "start": 3843
+      },
+      "geoRes": {
+        "name": "/data/stranded-sites.geojson",
+        "ms": 2164,
+        "kb": 0,
+        "start": 3941
+      },
+      "recordDone": 3861,
+      "cardAfterRecordMs": 1939,
+      "cardAfterFcpMs": 4232,
+      "vitals": {
+        "fcp": 1568,
+        "lcp": 3744,
+        "cls": 0.089,
+        "longTasks": 37,
+        "longTaskMs": 13455,
+        "dcl": 1412,
+        "loadEnd": 2494,
+        "res": [
+          {
+            "name": "/data/live-stats.json",
+            "ms": 187,
+            "kb": 2,
+            "start": 2863
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 182,
+            "kb": 2,
+            "start": 2892
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 168,
+            "kb": 2,
+            "start": 2920
+          },
+          {
+            "name": "/data/dataset-manifest.json",
+            "ms": 23,
+            "kb": 0,
+            "start": 3797
+          },
+          {
+            "name": "/data/site/G12350.json",
+            "ms": 18,
+            "kb": 0,
+            "start": 3843
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 44,
+            "kb": 0,
+            "start": 3909
+          },
+          {
+            "name": "/data/stranded-sites.geojson",
+            "ms": 2164,
+            "kb": 0,
+            "start": 3941
+          },
+          {
+            "name": "/data/proof-per-pin.json",
+            "ms": 17,
+            "kb": 0,
+            "start": 4403
+          }
+        ]
+      },
+      "consoleErrors": [
+        "Access to fetch at 'https://api.satohash.io/api/verify' from origin 'http://127.0.0.1:4402' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "site": "G12350",
+      "url": "http://127.0.0.1:4402/map/?site=G12350",
+      "live": false
+    },
+    {
+      "profile": "phone-390-fast-4xcpu",
+      "ok": false,
+      "tCard": 8306,
+      "tFull": 10919,
+      "budgetMs": 4000,
+      "expectedName": "Mission Landfill",
+      "record": {
+        "ok": true,
+        "status": 200,
+        "name": "Mission Landfill",
+        "bytes": 969
+      },
+      "recordRes": {
+        "name": "/data/site/G12350.json",
+        "ms": 675,
+        "kb": 0,
+        "start": 2196
+      },
+      "geoRes": {
+        "name": "/data/stranded-sites.geojson",
+        "ms": 3107,
+        "kb": 0,
+        "start": 2202
+      },
+      "recordDone": 2871,
+      "cardAfterRecordMs": 5435,
+      "cardAfterFcpMs": 7526,
+      "vitals": {
+        "fcp": 780,
+        "lcp": 2492,
+        "cls": 0.076,
+        "longTasks": 37,
+        "longTaskMs": 14161,
+        "dcl": 688,
+        "loadEnd": 961,
+        "res": [
+          {
+            "name": "/data/live-stats.json",
+            "ms": 224,
+            "kb": 2,
+            "start": 1153
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 219,
+            "kb": 2,
+            "start": 1159
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 128,
+            "kb": 2,
+            "start": 1250
+          },
+          {
+            "name": "/data/dataset-manifest.json",
+            "ms": 430,
+            "kb": 0,
+            "start": 2175
+          },
+          {
+            "name": "/data/site/G12350.json",
+            "ms": 675,
+            "kb": 0,
+            "start": 2196
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 674,
+            "kb": 0,
+            "start": 2197
+          },
+          {
+            "name": "/data/stranded-sites.geojson",
+            "ms": 3107,
+            "kb": 0,
+            "start": 2202
+          },
+          {
+            "name": "/data/proof-per-pin.json",
+            "ms": 289,
+            "kb": 0,
+            "start": 3897
+          }
+        ]
+      },
+      "consoleErrors": [
+        "Access to fetch at 'https://api.satohash.io/api/verify' from origin 'http://127.0.0.1:4402' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "site": "G12350",
+      "url": "http://127.0.0.1:4402/map/?site=G12350",
+      "live": false
+    },
+    {
+      "profile": "desktop-1440-nothrottle",
+      "ok": false,
+      "tCard": 4165,
+      "tFull": 5165,
+      "budgetMs": 2500,
+      "expectedName": "Mission Landfill",
+      "record": {
+        "ok": true,
+        "status": 200,
+        "name": "Mission Landfill",
+        "bytes": 969
+      },
+      "recordRes": {
+        "name": "/data/site/G12350.json",
+        "ms": 12,
+        "kb": 1,
+        "start": 1318
+      },
+      "geoRes": {
+        "name": "/data/stranded-sites.geojson",
+        "ms": 271,
+        "kb": 235,
+        "start": 1327
+      },
+      "recordDone": 1330,
+      "cardAfterRecordMs": 2835,
+      "cardAfterFcpMs": 3985,
+      "vitals": {
+        "fcp": 180,
+        "lcp": 1512,
+        "cls": 0.149,
+        "longTasks": 16,
+        "longTaskMs": 4879,
+        "dcl": 231,
+        "loadEnd": 279,
+        "res": [
+          {
+            "name": "/data/live-stats.json",
+            "ms": 8,
+            "kb": 2,
+            "start": 312
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 8,
+            "kb": 2,
+            "start": 313
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 61,
+            "kb": 2,
+            "start": 328
+          },
+          {
+            "name": "/data/dataset-manifest.json",
+            "ms": 11,
+            "kb": 2,
+            "start": 1293
+          },
+          {
+            "name": "/data/site/G12350.json",
+            "ms": 12,
+            "kb": 1,
+            "start": 1318
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 19,
+            "kb": 2,
+            "start": 1322
+          },
+          {
+            "name": "/data/stranded-sites.geojson",
+            "ms": 271,
+            "kb": 235,
+            "start": 1327
+          },
+          {
+            "name": "/data/proof-per-pin.json",
+            "ms": 24,
+            "kb": 0,
+            "start": 1632
+          }
+        ]
+      },
+      "consoleErrors": [
+        "Access to fetch at 'https://api.satohash.io/api/verify' from origin 'http://127.0.0.1:4402' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "site": "G12350",
+      "url": "http://127.0.0.1:4402/map/?site=G12350",
+      "live": false
+    },
+    {
+      "profile": "phone-390-plain-map-slow4g",
+      "ok": true,
+      "tCard": null,
+      "tFull": 6294,
+      "budgetMs": 0,
+      "expectedName": "Mission Landfill",
+      "record": {
+        "ok": true,
+        "status": 200,
+        "name": "Mission Landfill",
+        "bytes": 969
+      },
+      "recordRes": null,
+      "geoRes": {
+        "name": "/data/stranded-sites.geojson",
+        "ms": 2809,
+        "kb": 235,
+        "start": 2879
+      },
+      "recordDone": null,
+      "cardAfterRecordMs": null,
+      "cardAfterFcpMs": null,
+      "vitals": {
+        "fcp": 1348,
+        "lcp": 2896,
+        "cls": 0.048,
+        "longTasks": 26,
+        "longTaskMs": 10328,
+        "dcl": 1329,
+        "loadEnd": 2662,
+        "res": [
+          {
+            "name": "/data/live-stats.json",
+            "ms": 285,
+            "kb": 2,
+            "start": 2724
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 282,
+            "kb": 2,
+            "start": 2725
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 270,
+            "kb": 2,
+            "start": 2731
+          },
+          {
+            "name": "/data/dataset-manifest.json",
+            "ms": 328,
+            "kb": 2,
+            "start": 2864
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 331,
+            "kb": 2,
+            "start": 2874
+          },
+          {
+            "name": "/data/stranded-sites.geojson",
+            "ms": 2809,
+            "kb": 235,
+            "start": 2879
+          },
+          {
+            "name": "/data/proof-per-pin.json",
+            "ms": 275,
+            "kb": 1,
+            "start": 3981
+          },
+          {
+            "name": "/data/dataset-manifest.json",
+            "ms": 45,
+            "kb": 0,
+            "start": 6988
+          },
+          {
+            "name": "/data/proof-per-pin.json",
+            "ms": 50,
+            "kb": 0,
+            "start": 10950
+          }
+        ]
+      },
+      "consoleErrors": [
+        "Access to fetch at 'https://api.satohash.io/api/verify' from origin 'http://127.0.0.1:4402' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access",
+        "Failed to load resource: net::ERR_FAILED",
+        "Access to fetch at 'https://api.satohash.io/api/verify' from origin 'http://127.0.0.1:4402' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "site": "G12350",
+      "url": "http://127.0.0.1:4402/map/",
+      "live": false
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 # Stranded Value — Status
 
-**Updated:** 2026-11-22
+**Updated:** 2026-12-28 (v2.19.0 claims cleanup — see `docs/CLAIMS-CLEANUP-2026-12-28.md`)
 **Site:** https://stranded.giveabit.io (Cloudflare Pages · project `strandedbuild`)
 **GitHub:** https://github.com/kitsboy/stranded (`main`)
 **Build:** Next.js static export — `npm run build` → `dist/`
 **Dev:** `npm run dev` → `localhost:3003`
-**Version:** **2.17.0**
+**Version:** **2.19.0**
 **Methane (Lead Story):** 2,611 mapped facilities, 2,588 with reported CH₄, 675 high-confidence. Newest filing year in the file: 2024.
 **Energy Atlas & Phase 3 SMR Horizon:** 1,049 NRCan renewable plants + 207 remote communities (143 fossil microgrids, 111 sized) + Phase 3 Nuclear & Small Modular Reactor (SMR) interruptible baseload simulator on `/verticals`.
 **Public Pitch & Sovereign Pension Suite (v2.16.0–v2.17.0):**
@@ -52,7 +52,7 @@ npm run deploy:check   # optional post-deploy
 | `docs/DEPLOYMENT.md` | Deploy truth |
 
 <!-- LIVE-STATS:START -->
-> **Auto-synced** from `data/stranded-sites-REAL.geojson` on 2026-11-22T23:16:18.865Z
+> **Auto-synced** from `data/stranded-sites-REAL.geojson` on 2026-12-28T17:58:09.150Z
 
 | Metric | Value |
 |--------|-------|

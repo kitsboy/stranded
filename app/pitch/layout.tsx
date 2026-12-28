@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     '10% flat bitcoin tax pension plan',
     'flare gas abatement ROI',
     'ASIC capture huts BOM',
-    'CETA Horizon Europe energy grants',
+    'Clean Technology ITC, Emissions Reduction Alberta, Horizon Europe energy grants',
     'Canadian energy sovereignty',
   ],
   alternates: { canonical: '/pitch' },

@@ -24,8 +24,11 @@ export const NETWORK_ESTIMATE_BTC_PER_TH_DAY = 0.0000009
 /**
  * Network-derived hashprice inputs, exposed honestly.
  * dailyBtcIssuance / networkHashrateThs = networkDerivedBtcPerThDay.
- * As of the 2024 halving: block subsidy + approximate fees ≈ 450 BTC/day across a
- * network of ≈1.1 ZH/s. These are visible assumptions, not hidden constants.
+ * As of the 2024 halving: block subsidy + approximate fees ≈ 450 BTC/day.
+ * The 1.1 ZH/s hashrate is a FROZEN 2024-era reference: the network moves with difficulty
+ * (≈0.9 ZH/s in Dec 2026, which puts the difficulty-implied reference near 0.0000005).
+ * This constant stays for the older payback cards; the live rate is computed from
+ * mempool.space on the home page (lib/network-rate.ts) and in live-stats.valueModel.
  */
 export const NETWORK_DAILY_BTC_ISSUANCE = 450
 export const NETWORK_HASHRATE_THS = 1_100_000_000 // ≈1.1 ZH/s

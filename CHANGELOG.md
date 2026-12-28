@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.19.0] — 2026-12-28 · One hashprice, one vented label, honest funding
+
+Full before/after record: `docs/CLAIMS-CLEANUP-2026-12-28.md`.
+
+- **Network rate fixed.** `lib/network-rate.ts` no longer scales the 144-block reward by 86400/seconds — 144 blocks IS one day of blocks at the 10-minute target, so the reward is the daily issuance. On 2026-12-28 the old formula overstated the daily rate by ~21% (544.7 vs 451.62 BTC/day). Caption now says so plainly. 18,320 → ~15,000 sats per S21 XP per day at current difficulty.
+- **One basis on the hero.** `live-stats.json` `valueModel` now carries `annualBtcNetwork` / `annualRevenueUsdNetwork` (450 BTC/day ÷ difficulty-implied hashrate, read from mempool.space at build) beside the untouched optimistic `annualBtc` (0.0000009). The home KPI "Model revenue" uses the network basis.
+- **"CH₄ vented" → "CH₄ reported".** The 1.97M kg/day hero number is total reported methane. Published vented is 196,024 kg/day across 741 sites (1,064 publish a split). New totals in live-stats.json: `ch4VentedKgDay`, `ch4FlaredKgDay`, `sitesWithVented`, `sitesWithFlared`, `sitesWithSplit`; `impact.methaneGwp20` = 80. Tooltip GWP 25× → 28× (100-yr) / 80× (20-yr).
+- **Education page reads the live model.** Hard-coded ~2,100 BTC/yr, ~11.5M t and 25× removed; shows network basis beside the optimistic figure. CETA glossary entry corrected; the illustrative case study labelled as a model (no pilot built).
+- **"Deploy readiness" → "Portfolio quality".** It is a dataset-quality index, not a readiness count. Renamed on the home badge, dashboard radar, status page and fr/de/es; tooltip states the real formula. e2e smoke updated.
+- **Funding: CETA is not a grant programme.** Invented programmes removed from the funding matcher and grant quiz; replaced with ITC, LCEF, ERA, CleanBC, SIF (+ Horizon Europe Cluster 5, Eurostars), each linked to its official page. Grant stack capped at CapEx. CETA swept from FAQ JSON-LD, keywords, partnerships, methodology, home step 04 and the government persona.
+- **Testimonials** now read as illustrative perspectives with a disclosure line, not anonymous endorsements.
+- **Status page**: the freshness check is now *Dataset recency* (ECCC reporting year 2024), so the page no longer says "Degraded" a week after every deploy.
+- **Pilot ladder** (`components/PilotLadder.tsx`) on the home page: published vented (741 sites) → top 10% (6 sites) → first pilot (TransCanada vented split).
+- Cleanups: JSON-LD typo "ratusan" → "hundreds"; SMR framed as a later roadmap phase; step 6 10% line says "proposed policy"; the frozen 1.1 ZH/s reference labelled as frozen everywhere it appears.
+
 ## [2.18.0] — 2026-11-22 · Live BTC Pegging Across Whole Site, Pitch Terminology & Honesty Overhaul, Marketing Hub 10m Chain Sync, Header Gentle Motion, SEO & Careers/Email Upgrade
 
 - **`/pitch/` Terminology & Honesty Overhaul (`app/pitch/page.tsx`, `lib/pitch-metrics.ts`)**:

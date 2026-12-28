@@ -92,6 +92,12 @@ function main() {
   // Honesty counts — never claim "verified" for the whole set.
   let withReportedCh4 = 0
   let highConfidenceWithEmission = 0
+  // Published fugitive split (ECCC "Emissions by Source"): only some sites publish it.
+  let ch4VentedKgDay = 0
+  let ch4FlaredKgDay = 0
+  let sitesWithVented = 0
+  let sitesWithFlared = 0
+  let sitesWithSplit = 0
 
   const topSites = []
   let maxReferenceYear = 0
@@ -124,6 +130,15 @@ function main() {
 
     totalEmissionKgDay += emission
     totalCh4TonnesYear += p.ch4_tonnes_year || 0
+    const vented = Number(p.ch4_vented_kg_day) || 0
+    const flared = Number(p.ch4_flared_kg_day) || 0
+    ch4VentedKgDay += vented
+    ch4FlaredKgDay += flared
+    if (vented > 0) sitesWithVented++
+    if (flared > 0) sitesWithFlared++
+    // "published a split" = the ECCC vented/flared columns are present (may be 0),
+    // matching the 1,064 count the map quotes.
+    if (p.ch4_vented_kg_day != null || p.ch4_flared_kg_day != null) sitesWithSplit++
     scoreSum += score
     totalGeneratorKW += computeGeneratorPower(emission)
     if (score >= 80) highScoreCount++
@@ -161,6 +176,35 @@ function main() {
   }, 0)
   const annualBtcPortfolio = roughDailyBtcPortfolio * 365 * 0.95
   const annualRevenueUsd = Math.round(annualBtcPortfolio * defaultBtc)
+
+  // Network-derived hashprice (subsidy only): 450 BTC/day ÷ difficulty-implied hashrate.
+  // Read from mempool.space at build time; document the fallback constant if offline.
+  // This is the honest basis the hero and education pages quote as "network rate".
+  let networkBtcPerThDay = 0.00000041 // 450 BTC/day ÷ 1.1 ZH/s reference (fallback)
+  let networkBasis = 'fallback reference: 450 BTC/day ÷ 1.1 ZH/s'
+  try {
+    const raw = execSync('curl -sS --max-time 8 https://mempool.space/api/v1/mining/hashrate/3d', { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] })
+    const j = JSON.parse(raw)
+    const diff = Number(j.currentDifficulty)
+    if (diff > 0) {
+      const hashrateTh = (diff * Math.pow(2, 32) / 600) / 1e12
+      const rate = 450 / hashrateTh // BTC per TH per day, subsidy only
+      if (rate > 0) {
+        networkBtcPerThDay = rate
+        networkBasis = `difficulty-implied network hashrate ${(hashrateTh / 1e6).toFixed(0)} EH/s (450 BTC/day subsidy ÷ that hashrate)`
+      }
+    }
+  } catch (e) {
+    /* offline build — the fallback reference stands and is labelled as such */
+  }
+  const roughDailyBtcNetwork = features.reduce((sum, f) => {
+    const em = f.properties.emission_rate_kg_day || 0
+    const powerKW = computeGeneratorPower(em)
+    const numAsics = Math.max(1, Math.floor(powerKW * 1000 / 3500))
+    return sum + numAsics * 200 * networkBtcPerThDay
+  }, 0)
+  const annualBtcNetwork = roughDailyBtcNetwork * 365 * 0.95
+  const annualRevenueUsdNetwork = Math.round(annualBtcNetwork * defaultBtc)
 
   const generatedAt = new Date().toISOString()
   const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'))
@@ -208,19 +252,33 @@ function main() {
       avgStrandedScore: +(avgScore).toFixed(1),
       totalGeneratorKW: Math.round(totalGeneratorKW),
       highScoreSites: highScoreCount,
+      /** Published vented/flared split only — sites that publish it (not estimated). */
+      ch4VentedKgDay: Math.round(ch4VentedKgDay),
+      ch4FlaredKgDay: Math.round(ch4FlaredKgDay),
+      sitesWithVented,
+      sitesWithFlared,
+      sitesWithSplit,
     },
     impact: {
       co2eAvoided5PctTonnes: co2eAvoided5Pct,
       co2eAvoided100PctTonnes: co2eAvoided100Pct,
       sitesAt5Pct: Math.round(siteCount * 0.05),
       methaneGwp: 28,
+      methaneGwp20: 80,
     },
     valueModel: {
       defaultBtcUsd: defaultBtc,
       roughDailyBtc: +roughDailyBtcPortfolio.toFixed(4),
       annualBtc: +annualBtcPortfolio.toFixed(2),
       annualRevenueUsd,
-      note: 'Portfolio model uses Jenbacher-class power + ASIC heuristics; live BTC on pitch page.',
+      /** Network-derived basis (subsidy only, difficulty-implied hashrate) — the honest headline. */
+      networkBtcPerThDay: +networkBtcPerThDay.toFixed(11),
+      networkBasis,
+      annualBtcNetwork: +annualBtcNetwork.toFixed(2),
+      annualRevenueUsdNetwork,
+      /** The 0.0000009 BTC/TH/day basis used by the older payback cards — labelled optimistic. */
+      optimisticBtcPerThDay: 0.0000009,
+      note: 'Portfolio model uses Jenbacher-class power + ASIC heuristics; live BTC on pitch page. annualBtc uses the optimistic 0.0000009 BTC/TH/day basis; annualBtcNetwork uses the network-derived rate above.',
     },
     topSites: topSites.slice(0, 15),
     routes: {

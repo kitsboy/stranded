@@ -1,0 +1,391 @@
+{
+  "generatedAt": "2026-09-17T03:03:18.635Z",
+  "site": "G12350",
+  "live": true,
+  "results": [
+    {
+      "profile": "phone-390-slow4g-4xcpu",
+      "ok": false,
+      "tCard": 6260,
+      "tFull": 11557,
+      "budgetMs": 5000,
+      "expectedName": "Mission Landfill",
+      "record": {
+        "ok": true,
+        "status": 200,
+        "name": "Mission Landfill",
+        "bytes": 969
+      },
+      "recordRes": {
+        "name": "/data/site/G12350.json",
+        "ms": 256,
+        "kb": 1,
+        "start": 4795
+      },
+      "geoRes": {
+        "name": "/data/stranded-sites.geojson",
+        "ms": 2465,
+        "kb": 201,
+        "start": 4818
+      },
+      "recordDone": 5051,
+      "cardAfterRecordMs": 1209,
+      "cardAfterFcpMs": 3848,
+      "vitals": {
+        "fcp": 2412,
+        "lcp": 4768,
+        "cls": 0.089,
+        "longTasks": 31,
+        "longTaskMs": 11810,
+        "dcl": 2653,
+        "loadEnd": 3011,
+        "res": [
+          {
+            "name": "/data/live-stats.json",
+            "ms": 227,
+            "kb": 2,
+            "start": 3832
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 248,
+            "kb": 2,
+            "start": 3833
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 273,
+            "kb": 2,
+            "start": 3848
+          },
+          {
+            "name": "/data/dataset-manifest.json",
+            "ms": 285,
+            "kb": 2,
+            "start": 4756
+          },
+          {
+            "name": "/data/site/G12350.json",
+            "ms": 256,
+            "kb": 1,
+            "start": 4795
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 486,
+            "kb": 3,
+            "start": 4815
+          },
+          {
+            "name": "/data/stranded-sites.geojson",
+            "ms": 2465,
+            "kb": 201,
+            "start": 4818
+          },
+          {
+            "name": "/data/proof-per-pin.json",
+            "ms": 255,
+            "kb": 1,
+            "start": 5259
+          },
+          {
+            "name": "/data/dataset-manifest.json",
+            "ms": 114,
+            "kb": 0,
+            "start": 8050
+          },
+          {
+            "name": "/data/proof-per-pin.json",
+            "ms": 46,
+            "kb": 0,
+            "start": 11736
+          }
+        ]
+      },
+      "consoleErrors": [
+        "Access to fetch at 'https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd,eur,jpy,gbp,cad' from origin 'https://stranded.giveabit.io' has been blocked by CORS policy: No 'Access-",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "site": "G12350",
+      "url": "https://stranded.giveabit.io/map/?site=G12350",
+      "live": true
+    },
+    {
+      "profile": "phone-390-fast-4xcpu",
+      "ok": false,
+      "tCard": 9691,
+      "tFull": 11038,
+      "budgetMs": 4000,
+      "expectedName": "Mission Landfill",
+      "record": {
+        "ok": true,
+        "status": 200,
+        "name": "Mission Landfill",
+        "bytes": 969
+      },
+      "recordRes": {
+        "name": "/data/site/G12350.json",
+        "ms": 104,
+        "kb": 0,
+        "start": 4198
+      },
+      "geoRes": {
+        "name": "/data/stranded-sites.geojson",
+        "ms": 1282,
+        "kb": 0,
+        "start": 4245
+      },
+      "recordDone": 4302,
+      "cardAfterRecordMs": 5389,
+      "cardAfterFcpMs": 8335,
+      "vitals": {
+        "fcp": 1356,
+        "lcp": 4104,
+        "cls": 0.128,
+        "longTasks": 39,
+        "longTaskMs": 10146,
+        "dcl": 1662,
+        "loadEnd": 1687,
+        "res": [
+          {
+            "name": "/data/live-stats.json",
+            "ms": 91,
+            "kb": 2,
+            "start": 2017
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 88,
+            "kb": 2,
+            "start": 2018
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 79,
+            "kb": 2,
+            "start": 2029
+          },
+          {
+            "name": "/data/dataset-manifest.json",
+            "ms": 95,
+            "kb": 0,
+            "start": 4169
+          },
+          {
+            "name": "/data/site/G12350.json",
+            "ms": 104,
+            "kb": 0,
+            "start": 4198
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 88,
+            "kb": 0,
+            "start": 4213
+          },
+          {
+            "name": "/data/stranded-sites.geojson",
+            "ms": 1282,
+            "kb": 0,
+            "start": 4245
+          },
+          {
+            "name": "/data/proof-per-pin.json",
+            "ms": 85,
+            "kb": 0,
+            "start": 5847
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "site": "G12350",
+      "url": "https://stranded.giveabit.io/map/?site=G12350",
+      "live": true
+    },
+    {
+      "profile": "desktop-1440-nothrottle",
+      "ok": false,
+      "tCard": 3441,
+      "tFull": 5591,
+      "budgetMs": 2500,
+      "expectedName": "Mission Landfill",
+      "record": {
+        "ok": true,
+        "status": 200,
+        "name": "Mission Landfill",
+        "bytes": 969
+      },
+      "recordRes": {
+        "name": "/data/site/G12350.json",
+        "ms": 247,
+        "kb": 1,
+        "start": 1650
+      },
+      "geoRes": {
+        "name": "/data/stranded-sites.geojson",
+        "ms": 1001,
+        "kb": 201,
+        "start": 1654
+      },
+      "recordDone": 1897,
+      "cardAfterRecordMs": 1544,
+      "cardAfterFcpMs": 2269,
+      "vitals": {
+        "fcp": 1172,
+        "lcp": 4240,
+        "cls": 0.147,
+        "longTasks": 22,
+        "longTaskMs": 5398,
+        "dcl": 1169,
+        "loadEnd": 1275,
+        "res": [
+          {
+            "name": "/data/live-stats.json",
+            "ms": 35,
+            "kb": 2,
+            "start": 1512
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 42,
+            "kb": 2,
+            "start": 1513
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 38,
+            "kb": 2,
+            "start": 1519
+          },
+          {
+            "name": "/data/dataset-manifest.json",
+            "ms": 241,
+            "kb": 2,
+            "start": 1649
+          },
+          {
+            "name": "/data/site/G12350.json",
+            "ms": 247,
+            "kb": 1,
+            "start": 1650
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 248,
+            "kb": 2,
+            "start": 1651
+          },
+          {
+            "name": "/data/stranded-sites.geojson",
+            "ms": 1001,
+            "kb": 201,
+            "start": 1654
+          },
+          {
+            "name": "/data/proof-per-pin.json",
+            "ms": 376,
+            "kb": 1,
+            "start": 2019
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "site": "G12350",
+      "url": "https://stranded.giveabit.io/map/?site=G12350",
+      "live": true
+    },
+    {
+      "profile": "phone-390-plain-map-slow4g",
+      "ok": true,
+      "tCard": null,
+      "tFull": 7232,
+      "budgetMs": 0,
+      "expectedName": "Mission Landfill",
+      "record": {
+        "ok": true,
+        "status": 200,
+        "name": "Mission Landfill",
+        "bytes": 969
+      },
+      "recordRes": null,
+      "geoRes": {
+        "name": "/data/stranded-sites.geojson",
+        "ms": 2362,
+        "kb": 201,
+        "start": 3835
+      },
+      "recordDone": null,
+      "cardAfterRecordMs": null,
+      "cardAfterFcpMs": null,
+      "vitals": {
+        "fcp": 2296,
+        "lcp": 4000,
+        "cls": 0.048,
+        "longTasks": 29,
+        "longTaskMs": 9331,
+        "dcl": 2362,
+        "loadEnd": 3477,
+        "res": [
+          {
+            "name": "/data/live-stats.json",
+            "ms": 241,
+            "kb": 2,
+            "start": 3575
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 231,
+            "kb": 2,
+            "start": 3578
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 232,
+            "kb": 2,
+            "start": 3592
+          },
+          {
+            "name": "/data/dataset-manifest.json",
+            "ms": 224,
+            "kb": 2,
+            "start": 3803
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 265,
+            "kb": 2,
+            "start": 3805
+          },
+          {
+            "name": "/data/stranded-sites.geojson",
+            "ms": 2362,
+            "kb": 201,
+            "start": 3835
+          },
+          {
+            "name": "/data/proof-per-pin.json",
+            "ms": 217,
+            "kb": 1,
+            "start": 4117
+          },
+          {
+            "name": "/data/dataset-manifest.json",
+            "ms": 152,
+            "kb": 0,
+            "start": 7279
+          },
+          {
+            "name": "/data/proof-per-pin.json",
+            "ms": 142,
+            "kb": 0,
+            "start": 8791
+          }
+        ]
+      },
+      "consoleErrors": [],
+      "site": "G12350",
+      "url": "https://stranded.giveabit.io/map/",
+      "live": true
+    }
+  ]
+}

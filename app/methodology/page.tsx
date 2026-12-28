@@ -59,7 +59,7 @@ kWh/day ÷ 24                    = average electrical kW`}</pre>
         <div className="rounded-2xl border border-[#34D399]/30 bg-[#34D399]/5 p-4">
           <div className="text-label uppercase tracking-widest text-[#34D399]">Network-derived reference</div>
           <div className="text-2xl font-bold text-white tabular-nums mt-1">≈ 0.00000041 BTC / TH / day</div>
-          <p className="text-xs text-gray-400 mt-2">Derived live from the two editable inputs in the site panel: daily BTC issuance (≈450 BTC/day subsidy + fees) ÷ network hashrate (≈1.1 ZH/s). Moves with price and difficulty.</p>
+          <p className="text-xs text-gray-400 mt-2">A frozen reference: daily BTC issuance (≈450 BTC/day subsidy + fees) ÷ 1.1 ZH/s — the network hashrate of 2024. The network moves with difficulty: at the Dec 2026 difficulty the implied rate is ≈0.0000005 BTC/TH/day, and the live figures on the home page read mempool.space directly.</p>
         </div>
       </div>
       <p className="text-sm text-gray-400">Formula: <code>networkDerived = dailyBtcIssuance ÷ networkHashrate</code>. The numbers in the site panel recompute when you edit those two inputs; this page shows the shipped <code>@/lib/fleet-model.ts</code> defaults. The home story ignores both frozen rates and reads mempool.space instead.</p>

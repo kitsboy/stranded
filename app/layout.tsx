@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     'energy sovereignty',
     'free market environmentalism',
     'Indigenous clean energy equity',
-    'CETA Horizon Europe cleantech grants',
+    'Clean Technology ITC, Emissions Reduction Alberta, Low Carbon Economy Fund',
     'Clean Tech ITC 30%',
     'Nuclear SMR baseload',
   ],

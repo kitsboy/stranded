@@ -247,9 +247,9 @@ export default function MethaneCaptureStory() {
             <p>
               The whole Bitcoin network is working at <span className="text-white">{rate.ehPerS.toLocaleString('en-CA', { maximumFractionDigits: 1 })} exahash per second</span>.
               One exahash is a million terahash, so you can compare the network with the machines above.
-              The last 144 blocks paid {rate.rewardBtc.toLocaleString('en-CA', { maximumFractionDigits: 2 })} bitcoin
-              over {(rate.seconds / 3600).toLocaleString('en-CA', { maximumFractionDigits: 1 })} hours, including {rate.feeBtc.toLocaleString('en-CA', { maximumFractionDigits: 2 })} bitcoin in fees.
-              That pay, divided by that work, is the rate behind the bitcoin figures above.
+              The last 144 blocks paid {rate.rewardBtc.toLocaleString('en-CA', { maximumFractionDigits: 2 })} bitcoin,
+              including {rate.feeBtc.toLocaleString('en-CA', { maximumFractionDigits: 2 })} bitcoin in fees, and landed in {rate.windowHours.toLocaleString('en-CA', { maximumFractionDigits: 1 })} hours.
+              144 blocks is one day of blocks at the 10-minute target, so that pay is one day&apos;s coins: divided by the network hashrate it gives the rate behind the bitcoin figures above.
               <span className="text-white"> Checked {checkedLabel(network.checkedAt)}</span> from mempool.space, which reads the public chain.
               A harder network means each machine earns less, because they share the same new coins.
             </p>

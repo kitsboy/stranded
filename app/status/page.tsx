@@ -84,7 +84,7 @@ export default function StatusPage() {
           )}
           {readiness && (
             <div>
-              <div className="text-gray-400 text-xs">Deployment readiness</div>
+              <div className="text-gray-400 text-xs">Portfolio quality</div>
               <div className="font-mono tabular-nums text-[#5BC0BE]" data-testid="status-readiness-score">
                 {readiness.score} <span className="text-gray-400 text-xs">({readiness.label})</span>
               </div>

@@ -410,7 +410,7 @@ export default function HowTheMathWorks() {
               {math.annualPensionBtc.toFixed(2)} <span className="text-xs font-normal text-[#A78BFA]">BTC/yr</span>
             </div>
             <p className="mt-1.5 text-[11px] text-gray-300 leading-relaxed">
-              If 10% is the ONLY tax, routed straight to the Canadian Sovereign Bitcoin Pension.
+              <span className="text-gray-400">Proposed policy, not enacted law:</span> if 10% is the ONLY tax, routed straight to the Canadian Sovereign Bitcoin Pension.
             </p>
           </div>
           <div className="mt-3 pt-2 border-t border-white/10 text-[10px] font-mono text-[#A78BFA]">

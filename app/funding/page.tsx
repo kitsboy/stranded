@@ -23,12 +23,15 @@ import GlobalCapitalDirectory from '@/components/GlobalCapitalDirectory'
 import SovereignPensionPlan from '@/components/SovereignPensionPlan'
 import { USD_PER_CAD_FALLBACK } from '@/lib/capex-fx'
 
-const CETA_PROGRAMS = [
-  { id: 'cleantech', name: 'CETA Cleantech SME', max: 5000000, match: 0.5, provinces: ['All'] },
-  { id: 'methane', name: 'Methane Reduction Fund', max: 10000000, match: 0.25, provinces: ['AB', 'SK', 'BC'] },
-  { id: 'indigenous', name: 'Indigenous Clean Energy', max: 3000000, match: 0.75, provinces: ['All'] },
-  { id: 'provincial-ab', name: 'Alberta Emissions Reduction', max: 8000000, match: 0.3, provinces: ['AB'] },
-  { id: 'provincial-on', name: 'Ontario Low-Carbon Fund', max: 6000000, match: 0.35, provinces: ['ON'] },
+// Real, named programmes only — every one is in lib/capital-directory.ts with its official link.
+// CETA is a Canada–EU trade agreement, not a grant programme; it is NOT listed here (corrected 2026-12-28).
+// Match rates and caps are indicative — confirm each with the programme officer.
+const FUNDING_PROGRAMS = [
+  { id: 'itc', name: 'Clean Technology ITC (refundable, 30%)', max: 20000000, match: 0.30, provinces: ['All'], url: 'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/business-tax-credits/clean-economy-itc/clean-technology-itc.html' },
+  { id: 'lcef', name: 'Low Carbon Economy Fund (LCEF)', max: 25000000, match: 0.40, provinces: ['All'], url: 'https://www.canada.ca/en/environment-climate-change/services/climate-change/low-carbon-economy-fund.html' },
+  { id: 'era', name: 'Emissions Reduction Alberta (ERA)', max: 15000000, match: 0.50, provinces: ['Alberta'], url: 'https://eralberta.ca/' },
+  { id: 'cleanbc', name: 'CleanBC Industry Fund', max: 10000000, match: 0.25, provinces: ['British Columbia'], url: 'https://www2.gov.bc.ca/gov/content/environment/climate-change/industry/cleanbc-industry-fund' },
+  { id: 'sif', name: 'Strategic Innovation Fund — Net Zero Accelerator', max: 100000000, match: 0.33, provinces: ['All'], url: 'https://ised-isde.canada.ca/site/strategic-innovation-fund/en' },
 ]
 
 const QUIZ_STEPS: { key: keyof GrantQuizAnswers; label: string; options: { value: string; label: string }[] }[] = [
@@ -175,10 +178,13 @@ export default function FundingPage() {
     }
   }, [])
 
-  const eligible = CETA_PROGRAMS.filter(p =>
-    p.provinces.includes('All') || p.provinces.some(pr => province.startsWith(pr) || province.includes(pr))
+  const eligible = FUNDING_PROGRAMS.filter(p =>
+    p.provinces.includes('All') || p.provinces.includes(province)
   )
-  const totalGrant = eligible.reduce((sum, p) => sum + Math.min(capex * p.match, p.max), 0)
+  // Grants cannot exceed the project's CapEx — a stack that "funds" 125% of a build
+  // is a red flag to any reviewer. Each programme also has its own eligibility rules.
+  const grantStackRaw = eligible.reduce((sum, p) => sum + Math.min(capex * p.match, p.max), 0)
+  const totalGrant = Math.min(capex, grantStackRaw)
 
   const liveRevenue = useMemo(
     () => (liveStats ? liveModelRevenue(liveStats, btcUsd) : null),
@@ -466,15 +472,18 @@ export default function FundingPage() {
         <div className="rounded-2xl border border-[#FF8C00]/30 bg-[#FF8C00]/5 p-6">
           <div className="text-sm text-gray-400 mb-1">Estimated grant stack</div>
           <div className="text-4xl font-bold text-[#FF8C00]">${Math.round(totalGrant).toLocaleString()}</div>
-          <div className="text-xs text-gray-400 mt-2">{eligible.length} programs matched · {sites} sites</div>
+          <div className="text-xs text-gray-400 mt-2">{eligible.length} programs matched · {sites} sites{grantStackRaw > capex ? ` · capped at CapEx (stack would be $${Math.round(grantStackRaw).toLocaleString()})` : ''}</div>
           <div className="mt-4 space-y-2">
             {eligible.map(p => (
               <div key={p.id} className="flex justify-between text-xs">
-                <span className="text-gray-300">{p.name}</span>
-                <span className="text-[#5BC0BE]">up to ${(p.max / 1e6).toFixed(1)}M</span>
+                <a href={p.url} target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-white underline decoration-white/20">{p.name}</a>
+                <span className="text-[#5BC0BE]">up to ${(p.max / 1e6).toFixed(0)}M</span>
               </div>
             ))}
           </div>
+          <p className="mt-3 text-[10px] leading-relaxed text-gray-500">
+            Indicative only — each programme sets its own eligibility, caps and calls. CETA is a trade agreement, not a grant programme, so it is not counted here.
+          </p>
         </div>
       </div>
 

@@ -1,6 +1,6 @@
 import type { LiveStats } from '@/types/live-stats'
 import { formatCompactNumber } from '@/lib/format-number'
-import { deploymentReadiness, liveModelRevenue } from '@/lib/dashboard-metrics'
+import { deploymentReadiness, liveModelRevenueNetwork } from '@/lib/dashboard-metrics'
 
 export type HomeKpiItem = {
   key: string
@@ -38,7 +38,9 @@ export function readinessMini(stats: LiveStats): ReadinessMini {
 /** KPI strip items for home hero area — sourced from live-stats + live BTC. */
 export function homeKpiItems(stats: LiveStats, btcUsd: number): HomeKpiItem[] {
   const readiness = deploymentReadiness(stats)
-  const revenue = liveModelRevenue(stats, btcUsd)
+  const revenue = liveModelRevenueNetwork(stats, btcUsd)
+  const vented = stats.totals.ch4VentedKgDay
+  const splitSites = stats.totals.sitesWithSplit
 
   return [
     {
@@ -52,21 +54,23 @@ export function homeKpiItems(stats: LiveStats, btcUsd: number): HomeKpiItem[] {
     },
     {
       key: 'emissions',
-      label: 'CH₄ vented',
+      label: 'CH₄ reported',
       value: formatCompactNumber(stats.totals.emissionKgDay, 2),
-      sub: 'kg/day',
+      sub: vented != null
+        ? `kg/day · ${formatCompactNumber(vented, 0)} vented (published, ${(splitSites ?? 0).toLocaleString()} sites)`
+        : 'kg/day',
       href: '/dashboard',
-      tipTitle: 'Methane vented daily',
-      tip: 'Methane is 25× more potent than CO₂ over 100 years. This is how much is currently released into the air every single day across these sites.',
+      tipTitle: 'Reported methane daily',
+      tip: `Total CH₄ reported to ECCC across these sites. Only part of it is published as vented: ${vented != null ? formatCompactNumber(vented, 0) + ' kg/day' : 'a subset'} across ${(splitSites ?? 0).toLocaleString()} sites publish a vent-or-flare split — the rest is flared, unsplit, or filed without a split and we do not claim which. Methane is ~28× more potent than CO₂ over 100 years (~80× over 20).`,
     },
     {
       key: 'readiness',
-      label: 'Deploy readiness',
+      label: 'Portfolio quality',
       value: String(readiness.score),
       sub: readiness.label,
       href: '/dashboard',
-      tipTitle: 'Deploy readiness',
-      tip: 'How close the full dataset is to being truly deploy-ready: data completeness, freshness and documentation all factor in. We are honest about gaps.',
+      tipTitle: 'Portfolio quality score',
+      tip: 'A 0–100 read on the dataset itself: 35% share of sites scoring 80+, 25% mega and large emitters, 20% high-confidence records and 20% modelled generator capacity. It is not a deployment count — no site is operating.',
     },
     {
       key: 'revenue',
@@ -74,8 +78,8 @@ export function homeKpiItems(stats: LiveStats, btcUsd: number): HomeKpiItem[] {
       value: fmtUsd(revenue),
       sub: 'annual @ live BTC',
       href: '/pitch',
-      tipTitle: 'Modelled revenue',
-      tip: 'What the portfolio could earn in a year at the current Bitcoin price. A modelled scenario from real generator + ASIC economics — always labelled as a model, never promised.',
+      tipTitle: 'Modelled revenue — network rate',
+      tip: `What the portfolio could earn in a year at today's Bitcoin price, priced at the network-derived hashprice (450 BTC/day subsidy ÷ current difficulty). A modelled ceiling — every reported tonne captured, before costs, never promised. The optimistic 0.0000009 BTC/TH/day basis is shown beside it on the pitch page.`,
     },
     {
       key: 'co2e',

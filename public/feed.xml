@@ -5,7 +5,14 @@
     <link>https://stranded.giveabit.io/changelog</link>
     <description>Public changelog for the Stranded map. Own notes only. Sibling news is not mixed in.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 22 Nov 2026 23:16:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:58:09 GMT</lastBuildDate>
+    <item>
+      <title>2.19.0 — One hashprice, one vented label, honest funding</title>
+      <link>https://stranded.giveabit.io/changelog</link>
+      <guid isPermaLink="false">https://stranded.giveabit.io/changelog#2.19.0</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Full before/after record: `docs/CLAIMS-CLEANUP-2026-12-28.md`. **Network rate fixed.** `lib/network-rate.ts` no longer scales the 144-block reward by 86400/seconds — 144 blocks IS one day of blocks at the 10-minute target, so the reward is the daily issuance. On 2026-12-28 the old formula overstated the daily rate by ~21% (544.7 vs 451.62 BTC/day). Caption now says so plainly. 18,320 → ~15,000 sats per S21 XP per day at current difficulty.</description>
+    </item>
     <item>
       <title>2.18.0 — Live BTC Pegging Across Whole Site, Pitch Terminology &amp; Honesty Overhaul, Marketing Hub 10m Chain Sync, Header Gentle Motion, SEO &amp; Careers/Email Upgrade</title>
       <link>https://stranded.giveabit.io/changelog</link>
@@ -82,13 +89,6 @@
       <guid isPermaLink="false">https://stranded.giveabit.io/changelog#2.12.1</guid>
       <pubDate>Fri, 02 Oct 2026 12:00:00 GMT</pubDate>
       <description>Dark basemap no longer uses the CARTO tile that stamps “API KEY REQUIRED” over the map. Dark is now Esri’s public dark-gray canvas, which needs no key. Methane pins stay above satellite, heatmap and province fills, so turning a layer on cannot cover them.</description>
-    </item>
-    <item>
-      <title>2.12.0 — Official Canadian energy overlays on the map</title>
-      <link>https://stranded.giveabit.io/changelog</link>
-      <guid isPermaLink="false">https://stranded.giveabit.io/changelog#2.12.0</guid>
-      <pubDate>Fri, 02 Oct 2026 12:00:00 GMT</pubDate>
-      <description>Map layer panel gains **Official energy overlays**. Off by default, so the methane pins are unchanged until a layer is turned on. 1,049 Canadian renewable plants (1 MW or more) from NRCan NACEI, split into wind, solar, hydro, biomass, tidal, pumped storage, geothermal and other. Geothermal is in the legend with a count of 0 — the official file has no Canadian geothermal plant at that size. We did not invent one.</description>
     </item>
   </channel>
 </rss>

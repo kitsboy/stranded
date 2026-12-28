@@ -712,7 +712,7 @@ function PitchContent() {
             <div className="rounded-2xl border border-white/10 bg-black/25 p-4">
               <div className="font-semibold text-[#FBBF24] mb-1">Live Network vs. Optimistic Hashprice</div>
               <p className="text-gray-300 leading-relaxed">
-                <strong>Live Network (~0.41 sat/TH/d)</strong> is strictly derived from the Bitcoin blockchain (daily block issuance ÷ ~1.1 ZH/s global hashrate). <strong>Optimistic Model (0.90 sat/TH/d)</strong> models a higher hashprice cycle or co-product uplift and is always explicitly labelled.
+                <strong>Network-derived (~0.41–0.50 sat/TH/d)</strong> is strictly derived from the Bitcoin blockchain (daily block issuance ÷ global hashrate; the 0.41 figure is the frozen 1.1 ZH/s reference, the live figure is on the home page). <strong>Optimistic Model (0.90 sat/TH/d)</strong> models a higher hashprice cycle or co-product uplift and is always explicitly labelled.
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-black/25 p-4">

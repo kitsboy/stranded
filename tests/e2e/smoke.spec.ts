@@ -9,7 +9,7 @@ test('home readiness badge links to dashboard', async ({ page }) => {
   await page.goto('/')
   const badge = page.getByTestId('home-readiness-badge')
   await expect(badge).toBeVisible({ timeout: 10000 })
-  await expect(badge).toContainText(/Deploy readiness/i)
+  await expect(badge).toContainText(/Portfolio quality/i)
   await expect(badge).toHaveAttribute('href', '/dashboard/')
   await expect(page.getByTestId('home-kpi-strip')).toBeVisible()
 })
@@ -91,7 +91,7 @@ test('v2.2 routes load', async ({ page }) => {
 
 test('funding page loads', async ({ page }) => {
   await page.goto('/funding')
-  await expect(page.getByRole('heading', { name: /CETA Funding Pathway/i })).toBeVisible({ timeout: 10000 })
+  await expect(page.getByRole('heading', { name: /Funding, Grants/i })).toBeVisible({ timeout: 10000 })
 })
 
 test('bookmarks page loads', async ({ page }) => {

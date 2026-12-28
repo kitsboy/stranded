@@ -1,3 +1,7 @@
-# stranded — Last Updated 2026-11-22 (v2.18.0)
+# stranded — Last Updated 2026-12-28 (v2.19.0 — claims cleanup)
+
+Brief: v2.19.0 landed the claims cleanup from the 2026-12-28 sweep — one hashprice basis on the hero (network-derived; optimistic stays labelled), "CH₄ vented" → "CH₄ reported" with the published 196,024 kg/day vented figure, Education page reads live-stats, "Deploy readiness" → "Portfolio quality", CETA invented programmes removed (ITC/LCEF/ERA/CleanBC/SIF now, grants capped at CapEx), testimonials disclosed as illustrative, status freshness by ECCC reporting year, new PilotLadder on the home page. Full before/after: `docs/CLAIMS-CLEANUP-2026-12-28.md`.
+
+## Previous — 2026-11-22 (v2.18.0)
 
 Brief: Shipped `v2.18.0` on `https://stranded.giveabit.io`: (1) `/pitch/` terminology & honesty overhaul (fixed truncated province names, mapped raw `man`/`cat3520`/`landfill_waste` codes to full labels, added honest 2,588/675 subtitle & Codified Sound Money / Sovereign Wealth Lexicon); (2) pegged all site revenue/payback numbers across `/pitch`, `/dashboard`, `/provinces`, `/sites`, `/compare`, `/education`, and `/Marketing-Hub.html` to live Bitcoin market price (`mempool.space` → `CoinGecko` → `blockchain.info` + localStorage cache) on every refresh and every 10 minutes with zero background CPU load; (3) added GPU-accelerated gentle Ken Burns motion to the `/` header background image; (4) expanded SEO & JSON-LD for Sovereign Wealth Fund, Sound Money, and Methane Abatement; and (5) upgraded `/partnerships` & `CertifiedLeadForm` with an intelligent 6-role Engineering Job Board and verified `hello@giveabit.io` + `kimi@giveabit.io` delivery.

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     'Alberta flare gas landowner royalty',
     'genset field technician jobs Canada',
     'Bitcoin mining electrical engineer jobs',
-    'CETA Global Talent Stream engineering',
+    'Global Talent Stream engineering, Horizon Europe',
   ],
   alternates: { canonical: '/partnerships' },
   openGraph: { title: 'Stranded Partnerships & Field Engineering Careers', images: ['/images/3.jpg'] },

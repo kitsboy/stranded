@@ -209,6 +209,14 @@ export default function EducationContent() {
   const [eduProgress, setEduProgress] = useState<Record<string, boolean>>({})
   const [liveStats, setLiveStats] = useState<LiveStats | null>(null)
 
+  // Live model values — read from live-stats.json so no page carries a stale hard-coded figure.
+  const annualBtcNetwork = liveStats?.valueModel?.annualBtcNetwork ?? null
+  const annualBtcOptimistic = liveStats?.valueModel?.annualBtc ?? null
+  const co2e100 = liveStats?.impact?.co2eAvoided100PctTonnes ?? null
+  const gwp100 = liveStats?.impact?.methaneGwp ?? 28
+  const gwp20 = liveStats?.impact?.methaneGwp20 ?? 80
+  const fmtMillions = (n: number) => `$${(n / 1e6).toFixed(1)}M`
+
   const eduNavSections = [
     { id: 'edu-gwp', label: 'GWP Calculator' },
     { id: 'edu-per-site', label: 'Per-Site ROI' },
@@ -296,7 +304,7 @@ export default function EducationContent() {
     { term: "Mobile Mining Unit", def: "Containerized or skid-mounted Bitcoin mining equipment that can be deployed quickly at remote gas sites and run on locally generated power." },
     { term: "Flare vs. Vent", def: "Flaring combusts the gas (mostly CO₂ output). Venting releases raw methane. Venting is dramatically worse for the climate." },
     { term: "Stranded Value", def: "The total multi-dimensional return: avoided emissions + BTC revenue + landowner/First Nations revenue + grid-free energy security." },
-    { term: "CETA Capital", def: "Preferential access to $200B+ in European green funds enabled by the Canada-EU trade agreement — a massive asymmetric advantage for Canadian projects." },
+    { term: "CETA (Canada–EU trade agreement)", def: "CETA is a trade agreement, not a grant programme — it does not itself create a fund or a grant pool. It lowers trade friction and supports Canadian participation in Horizon Europe (associated since 2024). Grant money comes from named programmes: the Clean Technology ITC, LCEF, ERA, CleanBC, SIF, and Horizon Europe Cluster 5 calls — see the Funding page." },
   ]
 
   const filteredGlossary = glossary.filter(g =>
@@ -457,7 +465,7 @@ export default function EducationContent() {
         </div>
         <div className="grid md:grid-cols-4 gap-4 text-center">
           {[
-            { icon: <TrendingUpIcon className="mx-auto text-[#FF8C00]" size={28} />, label: "Economic Value", stat: `Modeled BTC-revenue from full capture of all 2,611 mapped sites: ~2,100 BTC/yr (≈ $${((2100 * liveBtc) / 1e6).toFixed(1)}M at $${liveBtc.toLocaleString()}/BTC live) — illustrative, not a forecast (see Methodology)` },
+            { icon: <TrendingUpIcon className="mx-auto text-[#FF8C00]" size={28} />, label: "Economic Value", stat: `Modelled BTC revenue from full capture of all ${(liveStats?.siteCount ?? 2611).toLocaleString()} mapped sites: ${annualBtcNetwork ? `~${Math.round(annualBtcNetwork).toLocaleString()} BTC/yr at the network rate (≈ ${fmtMillions(annualBtcNetwork * liveBtc)} at $${liveBtc.toLocaleString()}/BTC live)` : 'loading the live model…'}${annualBtcOptimistic ? ` · optimistic 0.0000009 basis ~${Math.round(annualBtcOptimistic).toLocaleString()} BTC/yr` : ''} — illustrative ceiling, not a forecast (see Methodology)` },
             { icon: <GlobeIcon className="mx-auto text-[#5BC0BE]" size={28} />, label: "Climate Value", stat: "~28× CO₂ warming (100-yr) cut at source = real, verifiable impact" },
             { icon: <UsersIcon className="mx-auto text-emerald-400" size={28} />, label: "Community Value", stat: "Landowner + First Nations revenue + jobs in remote regions" },
             { icon: <ZapIcon className="mx-auto text-[#FF8C00]" size={28} />, label: "Bitcoin Value", stat: "Off-grid, location-agnostic mining turns waste into hard money" },
@@ -477,10 +485,10 @@ export default function EducationContent() {
         <h3 className="font-semibold mb-4 text-xl">Stranded Value in Numbers (at ${liveBtc.toLocaleString()}/BTC · Live Market)</h3>
         <div className="grid md:grid-cols-4 gap-4">
           {[
-            { label: "Modeled BTC-revenue from full capture of all 2,611 mapped sites", val: "~2,100 BTC/yr", sub: `≈ $${((2100 * liveBtc) / 1e6).toFixed(1)}M/yr at $${liveBtc.toLocaleString()}/BTC live — illustrative, not a forecast (see Methodology)` },
-            { label: "CO₂e Avoided per Year", val: "~11.5M tonnes", sub: "25× potency multiplier applied" },
+            { label: "Modelled BTC revenue — full capture, network rate", val: annualBtcNetwork ? `~${Math.round(annualBtcNetwork).toLocaleString()} BTC/yr` : '—', sub: annualBtcNetwork ? `≈ ${fmtMillions(annualBtcNetwork * liveBtc)}/yr at $${liveBtc.toLocaleString()}/BTC · optimistic 0.0000009 basis: ${annualBtcOptimistic ? '~' + Math.round(annualBtcOptimistic).toLocaleString() + ' BTC/yr' : '—'} · illustrative ceiling, not a forecast` : 'loading live model…' },
+            { label: "CO₂e avoided per year — 100% capture ceiling", val: co2e100 ? `~${(co2e100 / 1e6).toFixed(1)}M tonnes` : '—', sub: `${gwp100}× GWP₁₀₀ · ${gwp20}× GWP₂₀ · scenario, not a verified claim` },
             { label: "Community Revenue Potential", val: "Hundreds of $M", sub: "landowners + First Nations + provinces" },
-            { label: "CETA + Canadian Capital Accessible", val: "$200B+ pool", sub: "capital pool via trade agreements & incentives" },
+            { label: "Federal climate & clean-power mandates", val: "C$78B+ programme sizes", sub: "ITC · CGF · CIB · SIF · LCEF — mandate sizes, not grants; see Funding for each" },
           ].map((item, i) => (
             <div key={i} className="glass p-5 rounded-2xl border-l-4 border-[#FF8C00]">
               <div className="text-2xl font-semibold text-[#FF8C00]">{item.val}</div>
@@ -1177,13 +1185,14 @@ export default function EducationContent() {
 
       {/* 7. Case Studies */}
       <div className="mb-16">
-        <h2 className="text-2xl font-semibold mb-6">{t('eduCaseStudies')}</h2>
+        <h2 className="text-2xl font-semibold mb-2">{t('eduCaseStudies')}</h2>
+        <p className="text-xs text-gray-400 mb-6">Illustrative models built from real ECCC sites — no pilot has been built yet. Every number below is a model.</p>
         <div className="grid md:grid-cols-3 gap-4">
           {[
-            { title: "Ontario Landfill", desc: "Keele Valley: 56 tonnes/day methane. Mobile deployment paid back in 14 months. 4.2 BTC generated in first year.", score: 92, province: "Ontario" },
+            { title: "Ontario Landfill", desc: "Keele Valley: 21.8 tonnes/day reported CH₄. Modelled mobile deployment (see per-site ROI) — illustrative economics, not a completed project.", score: 92, province: "Ontario" },
             { title: "Alberta Oilfield", desc: "Mildred Lake site cluster. 37 tonnes/day. Grid 2.9 km away. High confidence. Excellent fiber connectivity.", score: 88, province: "Alberta" },
             { title: "Remote BC Well", desc: "Fording River. 33 tonnes/day. 5.8 km to grid. Starlink internet. Moderate complexity but high emission.", score: 81, province: "British Columbia" },
-            { title: "Quebec Industrial", desc: "High-volume site near grid. 18k tonnes/day potential. Strong CETA eligibility for European capital.", score: 79, province: "Quebec" },
+            { title: "Quebec Industrial", desc: "High-volume site near grid. 18k tonnes/year potential. European capital path via Horizon Europe consortium calls, not via CETA itself.", score: 79, province: "Quebec" },
             { title: "Saskatchewan Wellhead", desc: "Remote, high-emission cluster. 9k tonnes. Starlink + mobile unit = fast Stranded Value unlock.", score: 74, province: "Saskatchewan" },
           ].map((cs, i) => (
             <div key={i} className="glass p-6 rounded-2xl border border-white/10">
@@ -1303,8 +1312,8 @@ export default function EducationContent() {
         <div className="glass p-6 rounded-3xl mb-6">
           <div className="font-semibold mb-3">Quick Value Comparison</div>
           <div className="grid md:grid-cols-2 gap-4 text-sm">
-            <div className="p-4 bg-red-500/10 rounded-2xl">Vent/Flare: 0 BTC • 25× CO₂ released • Negative community impact</div>
-            <div className="p-4 bg-emerald-500/10 rounded-2xl">Capture + Mine: ~serious sats • 25× CO₂ destroyed • Landowner revenue + jobs</div>
+            <div className="p-4 bg-red-500/10 rounded-2xl">Vent/Flare: 0 BTC • ~28× (100-yr) to 80× (20-yr) warming vs CO₂ • Negative community impact</div>
+            <div className="p-4 bg-emerald-500/10 rounded-2xl">Capture + Mine: ~serious sats • the same methane destroyed, ~28–80× less warming than venting • Landowner revenue + jobs</div>
           </div>
           <div className="text-label mt-2 text-gray-400">The delta is the definition of Stranded Value. Run the full numbers in the simulators above.</div>
         </div>

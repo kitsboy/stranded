@@ -15,6 +15,8 @@ export type NetworkWindow = {
 
 export type NetworkRate = {
   seconds: number
+  /** Wall-clock hours the 144-block window happened to take (for display only — not the basis). */
+  windowHours: number
   rewardBtc: number
   feeBtc: number
   btcPerDay: number
@@ -30,11 +32,18 @@ export function networkRate(window: NetworkWindow): NetworkRate | null {
   if (!(window.hashrateHs > 0) || !(seconds > 0) || !(window.totalRewardSats > 0)) return null
   const rewardBtc = window.totalRewardSats / 1e8
   const feeBtc = Math.max(0, window.totalFeeSats) / 1e8
-  const btcPerDay = rewardBtc * (86400 / seconds)
+  // 144 blocks IS one day of blocks at the 10-minute target: the protocol's daily
+  // issuance is 144 block subsidies plus fees. Scaling the window's reward by
+  // 86400/seconds would annualise whatever speed streak the window happened to
+  // cover — 144 blocks landing in 19.9 h is one day's coins, not 1.21 days' worth,
+  // and extrapolating it overstated the daily rate by ~21% (measured 2026-12-28).
+  // Keep the wall-clock hours for the caption only; the rate uses the block count.
+  const btcPerDay = rewardBtc
   const hashrateTh = window.hashrateHs / 1e12
   if (!(hashrateTh > 0)) return null
   return {
     seconds,
+    windowHours: seconds / 3600,
     rewardBtc,
     feeBtc,
     btcPerDay,

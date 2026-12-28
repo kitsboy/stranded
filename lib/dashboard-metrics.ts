@@ -16,11 +16,14 @@ export type ProvinceRevenueLeader = {
   emissionKgDay: number
 }
 
+// The score reads the DATASET (share of high-scoring sites, mega emitters,
+// high-confidence records, modelled capacity) — it is not a deployment count.
+// Labels say so.
 const READINESS_LABELS: { min: number; label: string }[] = [
-  { min: 85, label: 'Mission Ready' },
-  { min: 70, label: 'Deployable' },
+  { min: 85, label: 'Rich data' },
+  { min: 70, label: 'Strong data' },
   { min: 55, label: 'Developing' },
-  { min: 0, label: 'Early Stage' },
+  { min: 0, label: 'Thin data' },
 ]
 
 export function deploymentReadiness(stats: LiveStats): DeploymentReadiness {
@@ -42,7 +45,7 @@ export function deploymentReadiness(stats: LiveStats): DeploymentReadiness {
   const score = Math.round(
     factors.reduce((s, f) => s + f.value * f.weight, 0),
   )
-  const label = READINESS_LABELS.find(r => score >= r.min)?.label ?? 'Early Stage'
+  const label = READINESS_LABELS.find(r => score >= r.min)?.label ?? 'Thin data'
 
   return { score, label, factors }
 }
@@ -93,6 +96,15 @@ export function liveModelRevenue(stats: LiveStats, btcUsd: number) {
     ? btcUsd / stats.valueModel.defaultBtcUsd
     : 1
   return Math.round(stats.valueModel.annualRevenueUsd * ratio)
+}
+
+/** Same portfolio at the network-derived hashprice (subsidy only) — the honest headline. */
+export function liveModelRevenueNetwork(stats: LiveStats, btcUsd: number) {
+  const base = stats.valueModel.annualRevenueUsdNetwork ?? stats.valueModel.annualRevenueUsd
+  const ratio = stats.valueModel.defaultBtcUsd > 0
+    ? btcUsd / stats.valueModel.defaultBtcUsd
+    : 1
+  return Math.round(base * ratio)
 }
 
 export function captureAtPct(stats: LiveStats, pct: number, btcUsd: number) {

@@ -1,0 +1,306 @@
+{
+  "generatedAt": "2026-09-17T02:14:45.458Z",
+  "site": "G12350",
+  "live": false,
+  "results": [
+    {
+      "profile": "phone-390-slow4g-4xcpu",
+      "ok": false,
+      "tCard": 4388,
+      "tFull": 11043,
+      "budgetMs": 2500,
+      "expectedName": "Mission Landfill",
+      "record": {
+        "ok": true,
+        "status": 200,
+        "name": "Mission Landfill",
+        "bytes": 969
+      },
+      "recordRes": {
+        "name": "/data/site/G12350.json",
+        "ms": 179,
+        "kb": 1,
+        "start": 3521
+      },
+      "geoRes": {
+        "name": "/data/stranded-sites.geojson",
+        "ms": 3027,
+        "kb": 235,
+        "start": 3523
+      },
+      "recordDone": 3700,
+      "cardAfterRecordMs": 688,
+      "cardAfterFcpMs": 2984,
+      "vitals": {
+        "fcp": 1404,
+        "lcp": 3468,
+        "cls": 0.089,
+        "longTasks": 30,
+        "longTaskMs": 8477,
+        "dcl": 1398,
+        "loadEnd": 2348,
+        "res": [
+          {
+            "name": "/data/live-stats.json",
+            "ms": 187,
+            "kb": 2,
+            "start": 2512
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 202,
+            "kb": 2,
+            "start": 2513
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 192,
+            "kb": 2,
+            "start": 2525
+          },
+          {
+            "name": "/data/dataset-manifest.json",
+            "ms": 210,
+            "kb": 2,
+            "start": 3518
+          },
+          {
+            "name": "/data/site/G12350.json",
+            "ms": 179,
+            "kb": 1,
+            "start": 3521
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 212,
+            "kb": 2,
+            "start": 3522
+          },
+          {
+            "name": "/data/stranded-sites.geojson",
+            "ms": 3027,
+            "kb": 235,
+            "start": 3523
+          },
+          {
+            "name": "/data/proof-per-pin.json",
+            "ms": 39,
+            "kb": 0,
+            "start": 3825
+          },
+          {
+            "name": "/data/dataset-manifest.json",
+            "ms": 42,
+            "kb": 0,
+            "start": 8543
+          },
+          {
+            "name": "/data/proof-per-pin.json",
+            "ms": 37,
+            "kb": 0,
+            "start": 11345
+          }
+        ]
+      },
+      "consoleErrors": [
+        "Access to fetch at 'https://api.satohash.io/api/verify' from origin 'http://127.0.0.1:4394' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access",
+        "Failed to load resource: net::ERR_FAILED",
+        "Access to fetch at 'https://api.satohash.io/api/verify' from origin 'http://127.0.0.1:4394' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "site": "G12350",
+      "url": "http://127.0.0.1:4394/map/?site=G12350",
+      "live": false
+    },
+    {
+      "profile": "phone-390-fast-4xcpu",
+      "ok": false,
+      "tCard": 3515,
+      "tFull": 11196,
+      "budgetMs": 2000,
+      "expectedName": "Mission Landfill",
+      "record": {
+        "ok": true,
+        "status": 200,
+        "name": "Mission Landfill",
+        "bytes": 969
+      },
+      "recordRes": {
+        "name": "/data/site/G12350.json",
+        "ms": 174,
+        "kb": 0,
+        "start": 2203
+      },
+      "geoRes": {
+        "name": "/data/stranded-sites.geojson",
+        "ms": 6461,
+        "kb": 0,
+        "start": 2218
+      },
+      "recordDone": 2377,
+      "cardAfterRecordMs": 1138,
+      "cardAfterFcpMs": 3083,
+      "vitals": {
+        "fcp": 432,
+        "lcp": 2340,
+        "cls": 0.089,
+        "longTasks": 45,
+        "longTaskMs": 13305,
+        "dcl": 437,
+        "loadEnd": 849,
+        "res": [
+          {
+            "name": "/data/live-stats.json",
+            "ms": 74,
+            "kb": 2,
+            "start": 960
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 71,
+            "kb": 2,
+            "start": 970
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 53,
+            "kb": 2,
+            "start": 997
+          },
+          {
+            "name": "/data/dataset-manifest.json",
+            "ms": 128,
+            "kb": 0,
+            "start": 2189
+          },
+          {
+            "name": "/data/site/G12350.json",
+            "ms": 174,
+            "kb": 0,
+            "start": 2203
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 167,
+            "kb": 0,
+            "start": 2210
+          },
+          {
+            "name": "/data/stranded-sites.geojson",
+            "ms": 6461,
+            "kb": 0,
+            "start": 2218
+          },
+          {
+            "name": "/data/proof-per-pin.json",
+            "ms": 40,
+            "kb": 0,
+            "start": 2701
+          }
+        ]
+      },
+      "consoleErrors": [
+        "Access to fetch at 'https://api.satohash.io/api/verify' from origin 'http://127.0.0.1:4394' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "site": "G12350",
+      "url": "http://127.0.0.1:4394/map/?site=G12350",
+      "live": false
+    },
+    {
+      "profile": "desktop-1440-nothrottle",
+      "ok": false,
+      "tCard": 1597,
+      "tFull": 3364,
+      "budgetMs": 1500,
+      "expectedName": "Mission Landfill",
+      "record": {
+        "ok": true,
+        "status": 200,
+        "name": "Mission Landfill",
+        "bytes": 969
+      },
+      "recordRes": {
+        "name": "/data/site/G12350.json",
+        "ms": 47,
+        "kb": 1,
+        "start": 875
+      },
+      "geoRes": {
+        "name": "/data/stranded-sites.geojson",
+        "ms": 740,
+        "kb": 235,
+        "start": 883
+      },
+      "recordDone": 922,
+      "cardAfterRecordMs": 675,
+      "cardAfterFcpMs": 1217,
+      "vitals": {
+        "fcp": 380,
+        "lcp": 2184,
+        "cls": 0.149,
+        "longTasks": 21,
+        "longTaskMs": 3172,
+        "dcl": 511,
+        "loadEnd": 612,
+        "res": [
+          {
+            "name": "/data/live-stats.json",
+            "ms": 18,
+            "kb": 2,
+            "start": 676
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 31,
+            "kb": 2,
+            "start": 678
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 28,
+            "kb": 2,
+            "start": 682
+          },
+          {
+            "name": "/data/dataset-manifest.json",
+            "ms": 51,
+            "kb": 2,
+            "start": 870
+          },
+          {
+            "name": "/data/site/G12350.json",
+            "ms": 47,
+            "kb": 1,
+            "start": 875
+          },
+          {
+            "name": "/data/live-stats.json",
+            "ms": 50,
+            "kb": 2,
+            "start": 879
+          },
+          {
+            "name": "/data/stranded-sites.geojson",
+            "ms": 740,
+            "kb": 235,
+            "start": 883
+          },
+          {
+            "name": "/data/proof-per-pin.json",
+            "ms": 121,
+            "kb": 1,
+            "start": 1036
+          }
+        ]
+      },
+      "consoleErrors": [
+        "Access to fetch at 'https://api.satohash.io/api/verify' from origin 'http://127.0.0.1:4394' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access",
+        "Failed to load resource: net::ERR_FAILED"
+      ],
+      "site": "G12350",
+      "url": "http://127.0.0.1:4394/map/?site=G12350",
+      "live": false
+    }
+  ]
+}

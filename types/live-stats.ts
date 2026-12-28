@@ -29,18 +29,32 @@ export type LiveStats = {
     avgStrandedScore: number
     totalGeneratorKW: number
     highScoreSites: number
+    /** Published vented/flared split only (sites that publish it). */
+    ch4VentedKgDay?: number
+    ch4FlaredKgDay?: number
+    sitesWithVented?: number
+    sitesWithFlared?: number
+    sitesWithSplit?: number
   }
   impact: {
     co2eAvoided5PctTonnes: number
     co2eAvoided100PctTonnes: number
     sitesAt5Pct: number
     methaneGwp: number
+    methaneGwp20?: number
   }
   valueModel: {
     defaultBtcUsd: number
     roughDailyBtc: number
     annualBtc: number
     annualRevenueUsd: number
+    /** Network-derived basis (subsidy only) — the honest headline. */
+    networkBtcPerThDay?: number
+    networkBasis?: string
+    annualBtcNetwork?: number
+    annualRevenueUsdNetwork?: number
+    /** Older payback cards' 0.0000009 BTC/TH/day basis — labelled optimistic. */
+    optimisticBtcPerThDay?: number
     note: string
   }
   topSites: {

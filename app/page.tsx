@@ -10,6 +10,7 @@ import { scoreTierClass } from '@/lib/scoring'
 import { formatEmissionCompact, readinessMini, websiteSchemaExtras } from '@/lib/home-metrics'
 import HomeKpiStrip from '@/components/HomeKpiStrip'
 import MethaneCaptureStory from '@/components/MethaneCaptureStory'
+import PilotLadder from '@/components/PilotLadder'
 import OnboardingChecklist from '@/components/OnboardingChecklist'
 import HowTheMathWorks from '@/components/HowTheMathWorks'
 import CaptureHutSizer from '@/components/CaptureHutSizer'
@@ -105,7 +106,7 @@ export default function LandingPage() {
             name: 'Why is Bitcoin Sound Money the ideal offtaker for stranded energy and environmental abatement?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Unlike pipelines or high-voltage transmission lines that take years and ratusan of millions in CapEx, containerized ASIC Capture Huts deploy in 4–12 weeks anywhere on Earth, operate 100% off-grid via Starlink, and monetize stranded methane, curtailed wind/solar, and Phase 3 Nuclear SMR baseload.',
+              text: 'Unlike pipelines or high-voltage transmission lines that take years and hundreds of millions in CapEx, containerised ASIC Capture Huts deploy in 4–12 weeks anywhere on Earth, operate off-grid via Starlink, and monetise stranded methane today. Curtailed wind/solar and small-modular-reactor baseload are later roadmap phases, not current offerings.',
             },
           },
           {
@@ -113,7 +114,7 @@ export default function LandingPage() {
             name: 'What grants and capital programs fund Canadian stranded methane projects?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Through a Two-SPV structure (SPV 1 Clean Abatement Power Plant + SPV 2 Compute Offtaker), projects stack the 30% Federal Clean Tech ITC, Emissions Reduction Alberta (ERA), CleanBC Industry Fund, AIOC Indigenous loan guarantees, and CETA / Horizon Europe Cluster 5 grants.',
+              text: 'Through a Two-SPV structure (SPV 1 Clean Abatement Power Plant + SPV 2 Compute Offtaker), projects can stack the 30% Federal Clean Technology ITC, the Low Carbon Economy Fund, Emissions Reduction Alberta (ERA), CleanBC Industry Fund, AIOC Indigenous loan guarantees, and Horizon Europe Cluster 5 (via an EU consortium partner). CETA is a trade agreement, not a grant programme. Every programme is listed with its official link on the Funding page.',
             },
           },
         ],
@@ -151,7 +152,7 @@ export default function LandingPage() {
               className="inline-flex items-center gap-2 rounded-full border border-[#34D399]/30 bg-[#34D399]/10 px-3 py-1 text-xs text-[#34D399] hover:border-[#34D399]/50 transition [@media(pointer:coarse)]:min-h-11"
             >
               <Gauge size={14} aria-hidden />
-              <span>Deploy readiness <strong className="tabular-nums">{readiness.score}</strong>/100</span>
+              <span>Portfolio quality <strong className="tabular-nums">{readiness.score}</strong>/100</span>
               <span className="text-[#34D399]/70">· {readiness.label}</span>
               <span className="text-[#5BC0BE]">Dashboard →</span>
             </Link>
@@ -196,6 +197,8 @@ export default function LandingPage() {
       <div className="mx-auto max-w-5xl px-4 sm:px-6">
         <MethaneCaptureStory />
       </div>
+
+      <PilotLadder />
 
       {/* Codified 6-Step Math Walkthrough + Capture Huts + Sovereign Pension Plan */}
       <div className="mx-auto max-w-6xl px-4 sm:px-6 py-8 space-y-10">
@@ -353,7 +356,7 @@ export default function LandingPage() {
             { num: "01", title: "Discover", desc: `Explore ${siteCount.toLocaleString()} methane sites, plus ${OFFICIAL_PLANT_COUNT.toLocaleString()} renewable plants and ${OFFICIAL_REMOTE_COUNT.toLocaleString()} remote communities, on the live map.`, cta: "Open Map", href: "/map" },
             { num: "02", title: "Learn Value", desc: "Dive into the Education Center: simulators, real machines, per-site ROI with CapEx & financing.", cta: "Start Learning", href: "/education" },
             { num: "03", title: "Build Mission", desc: "Select sites, model with real generators + ASICs, simulate portfolio returns and methane value created.", cta: "Build Portfolio", href: "/map" },
-            { num: "04", title: "Fund & Deploy", desc: "Download docs from the Marketing Hub, connect to CETA/Canadian capital, or contact us to activate.", cta: "Get the Hub", href: "/Marketing-Hub.html" },
+            { num: "04", title: "Fund & Deploy", desc: "Download docs from the Marketing Hub, match federal and provincial programmes on the Funding page, or contact us to activate.", cta: "Get the Hub", href: "/Marketing-Hub.html" },
           ].map((step, i) => (
             <div key={i} className="glass p-6 rounded-2xl border border-white/10 flex flex-col">
               <div className="text-4xl font-bold text-[#FF8C00]/80 mb-3">{step.num}</div>
@@ -376,7 +379,7 @@ export default function LandingPage() {
           {[
             { icon: "⚙️", title: "For Operators & Miners", desc: "On methane sites, model generator + ASIC economics with no grid draw. On a renewable plant or remote community, size miners only from recorded power.", cta: "Explore Sites", href: "/sites" },
             { icon: "💰", title: "For Capital Providers", desc: "Transparent per-site ROI, generator CapEx, financed paybacks, methane value created. De-risked opportunities.", cta: "See the Data", href: "/map" },
-            { icon: "🏛️", title: "For Government & Provinces", desc: "Regional impact dashboards, CETA alignment, job creation, CO₂e avoided at scale. Policy intelligence.", cta: "View by Province", href: "/map" },
+            { icon: "🏛️", title: "For Government & Provinces", desc: "Regional impact dashboards, federal and provincial programme alignment, job creation, CO₂e avoided at scale. Policy intelligence.", cta: "View by Province", href: "/map" },
             { icon: "🤝", title: "For Landowners & Communities", desc: "Real revenue potential from your land, remediation funding, First Nations wealth creation.", cta: "Calculate Your Value", href: "/education" },
           ].map((p, i) => (
             <div key={i} className="glass p-5 rounded-2xl border border-white/10 hover:border-[#FF8C00]/30 transition">
@@ -432,11 +435,14 @@ export default function LandingPage() {
         </div>
         <div className="grid md:grid-cols-3 gap-4">
           {[
-            "“For the first time the economics actually work without subsidies.” — Western Canada energy leader",
-            "“The data was always there. Someone finally made it feel alive and urgent.” — Climate tech founder, Toronto",
-            "“This isn’t theory for our communities. It’s new revenue from something that used to cost us.” — Northern Alberta landholder",
+            "“For the first time the economics actually work without subsidies.” — the operator view",
+            "“The data was always there. Someone finally made it feel alive and urgent.” — the climate-tech view",
+            "“This isn’t theory for our communities. It’s new revenue from something that used to cost us.” — the landholder view",
           ].map((q,i) => <div key={i} className="glass p-6 rounded-3xl text-sm border border-white/10">{q}</div>)}
         </div>
+        <p className="text-center text-xs text-gray-500 mt-4" data-testid="voices-disclosure">
+          Illustrative voices — the three perspectives this project is built around, not attributed endorsements. No pilot is running yet and no operator has endorsed this site.
+        </p>
       </div>
 
       {/* The Vision */}

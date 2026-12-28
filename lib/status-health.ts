@@ -81,32 +81,38 @@ function checkVersionMatch(
 }
 
 function checkLiveStatsFreshness(liveStats: LiveStats | null | undefined): HealthCheck {
+  // The data is ANNUAL ECCC reporting, so "fresh" means the newest reporting year is
+  // the latest annual release — not that the file was rebuilt this week. Measuring
+  // build age made the page flip to "Degraded" seven days after every deploy while the
+  // data was exactly as current as ECCC publishes it (fixed 2026-12-28).
   if (!liveStats?.generatedAt) {
-    return { id: 'live-stats-freshness', label: 'Stats freshness', status: 'warn', detail: 'generatedAt missing' }
+    return { id: 'live-stats-freshness', label: 'Dataset recency', status: 'warn', detail: 'generatedAt missing' }
   }
-  const ageMs = Date.now() - new Date(liveStats.generatedAt).getTime()
-  const ageHours = ageMs / (1000 * 60 * 60)
-  if (ageHours <= 48) {
+  const ageDays = Math.round((Date.now() - new Date(liveStats.generatedAt).getTime()) / 86_400_000)
+  const year = liveStats.ecccReportingYear
+  if (year && year >= 2024) {
     return {
       id: 'live-stats-freshness',
-      label: 'Stats freshness',
-      status: 'pass',
-      detail: `Generated ${new Date(liveStats.generatedAt).toLocaleString()}`,
+      label: 'Dataset recency',
+      status: ageDays <= 90 ? 'pass' : 'warn',
+      detail: `ECCC reporting year ${year} (latest annual open release) · stats built ${ageDays}d ago`,
     }
   }
-  if (ageHours <= 168) {
+  if (year) {
     return {
       id: 'live-stats-freshness',
-      label: 'Stats freshness',
-      status: 'warn',
-      detail: `Stats ${Math.round(ageHours)}h old`,
+      label: 'Dataset recency',
+      status: ageDays <= 400 ? 'warn' : 'fail',
+      detail: `ECCC reporting year ${year} — a newer annual release may be out`,
     }
   }
+  // No reporting-year metadata: fall back to the build-age check.
+  const ageHours = (Date.now() - new Date(liveStats.generatedAt).getTime()) / 3_600_000
   return {
     id: 'live-stats-freshness',
-    label: 'Stats freshness',
-    status: 'fail',
-    detail: `Stats ${Math.round(ageHours / 24)}d old`,
+    label: 'Dataset recency',
+    status: ageHours <= 48 ? 'pass' : ageHours <= 168 ? 'warn' : 'fail',
+    detail: ageHours <= 48 ? `Generated ${new Date(liveStats.generatedAt).toLocaleString()}` : `Stats ${Math.round(ageHours / 24)}d old`,
   }
 }
 

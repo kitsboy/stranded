@@ -1,3 +1,20 @@
+## Session — 2026-12-28 (v2.19.0 — claims cleanup: one hashprice, one vented label, honest funding)
+
+**What changed:** see `docs/CLAIMS-CLEANUP-2026-12-28.md` (before/after for every item) and `CHANGELOG.md` [2.19.0].
+
+**The five things a next session must know:**
+1. `lib/network-rate.ts` no longer time-scales the 144-block reward. 144 blocks IS one day at the 10-minute target. The old 86400/seconds scaling overstated the daily rate by ~21% on a fast window.
+2. `live-stats.json` `valueModel` now has BOTH bases: `annualBtc` (0.0000009, optimistic — unchanged) and `annualBtcNetwork` + `annualRevenueUsdNetwork` (450 BTC/day ÷ difficulty-implied hashrate, fetched from mempool.space at build, fallback 0.00000041 labelled). The home hero uses the network basis.
+3. The 1.97M kg/day hero number is REPORTED methane, not vented. Published vented = 196,024 kg/day across 741 sites (1,064 publish a split). New totals exist in live-stats.json.
+4. "Deploy readiness" was a dataset-quality index — renamed "Portfolio quality" everywhere (incl. fr/de/es and the e2e smoke test).
+5. CETA is a trade agreement, not a grant programme. The funding matcher and grant quiz now list ITC, LCEF, ERA, CleanBC, SIF (+ Horizon Europe Cluster 5, Eurostars) with official links, and the grant stack is capped at CapEx.
+
+**Open (cards cut on the master-brain board, 2026-12-28):** legal wording for the 10% "only tax" / sovereign pension, the `[GOVERNING LAW: TBD]` placeholder in shared terms, funding-programme re-verification, Mimi/Nova beauty pass, and one remaining hard-coded figure sweep if any turn up.
+
+**Deployed build note:** the working copy that is live is `/root/MASTER-BRAIN/03-Projects/stranded` synced 1:1 with the `kitsboy/stranded` repo (HEAD v2.19.0). Both copies are identical as of this commit.
+
+---
+
 ## Session — 2026-11-22 (v2.16.0 → v2.17.0 Public Pitch, Map Hover Fix, Top 25 Upgrades & Full Knowledge Sync)
 
 **Chat Topic:** Hardcore public-pitch overhaul of `stranded.giveabit.io` (`v2.16.0` → `v2.17.0`), fixing the `/map/` hover popup disappearing bug, implementing the Top 25 upgrades across Sovereign Pension, Capture Huts, Global Capital, Phase 3 Nuclear SMRs, and UX/Exports, and syncing all documentation, education, handoffs, and MASTER-BRAIN knowledge bases.
