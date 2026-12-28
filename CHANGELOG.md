@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.20.0] — 2026-12-28 · Home hero full-bleed + 60-second film
+
+- **Hero background now spans the viewport.** The `::after` landscape and the `::before` glow mesh bleed `100vw` edge to edge (they were clipped to the centred `max-w-5xl` column, leaving a visible seam). Hero block has `min-height: calc(100vh − 3.5rem)` so the backdrop fills the first screen; the Ken Burns drift (28s, 1.06–1.08 scale) is unchanged and still respects `prefers-reduced-motion`.
+- **Hero/KPI boundary tidy.** Background ends at the hero edge (was bleeding ~34px behind the KPI strip). KPI cards now sit in a responsive grid (5 / 3 / 2 columns) so all five fit without horizontal clipping.
+- **New 60-second film** replaces the 1:54 cut: `public/videos/stranded-film.mp4` (62.7s, 1920×1080, 30 fps, same voice) + new poster. Seven scenes, real ECCC site dot-map, the 40.8 MW → 10,084 ASIC → 3.03 EH/s → ≈674 BTC/yr chain, 10/90 donut labelled *proposed*, source lines on every data scene. Built in `/root/projects/giveabit/video/stranded-v2/` (v1 kept untouched in `stranded-brag/`). Drops the unsupported "$20 Billion USD/yr" figure; "one of the most energy-endowed"; "reported methane" not "vented".
+- **v2.19.1** (unpushed batch before this): JSON-LD "portfolio quality", Rosa's funding flags applied (FNCEBF cap, LCEF match, CleanBC/SIF intake notes, "high-confidence" never "verified"), difficulty-implied hashprice, marketing-doc CETA sweep.
+
 ## [2.19.0] — 2026-12-28 · One hashprice, one vented label, honest funding
 
 Full before/after record: `docs/CLAIMS-CLEANUP-2026-12-28.md`.
