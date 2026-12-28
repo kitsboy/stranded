@@ -21,9 +21,9 @@ export default function HomeKpiStrip({ stats }: Props) {
         className="border-y border-white/10 bg-black/20"
         aria-busy="true"
       >
-        <div className="max-w-5xl mx-auto px-6 py-4 flex gap-6 overflow-x-auto">
+        <div className="max-w-5xl mx-auto px-6 py-4 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
           {Array.from({ length: 5 }).map((_, i) => (
-            <div key={i} className="min-w-[7rem] h-12 rounded-lg bg-white/5 animate-pulse" />
+            <div key={i} className="h-12 rounded-lg bg-white/5 animate-pulse" />
           ))}
         </div>
       </div>
@@ -42,7 +42,7 @@ export default function HomeKpiStrip({ stats }: Props) {
             Open dashboard →
           </Link>
         </div>
-        <div className="flex gap-4 overflow-x-auto pb-1 scrollbar-thin">
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
           {items.map(item => {
             const inner = (
               <>
@@ -61,12 +61,12 @@ export default function HomeKpiStrip({ stats }: Props) {
                 href={item.href}
                 data-tip-title={item.tipTitle}
                 data-tip={item.tip}
-                className="min-w-[6.5rem] shrink-0 rounded-xl border border-[#5BC0BE]/20 bg-gradient-to-b from-[#5BC0BE]/10 to-white/[0.02] px-3 py-2 transition hover:border-[#5BC0BE]/50 hover:shadow-[0_0_18px_-4px_rgba(91,192,190,0.4)] hover:-translate-y-0.5"
+                className="rounded-xl border border-[#5BC0BE]/20 bg-gradient-to-b from-[#5BC0BE]/10 to-white/[0.02] px-3 py-2 transition hover:border-[#5BC0BE]/50 hover:shadow-[0_0_18px_-4px_rgba(91,192,190,0.4)] hover:-translate-y-0.5"
               >
                 {inner}
               </Link>
             ) : (
-              <div key={item.key} className="min-w-[6.5rem] shrink-0 px-3 py-2">
+              <div key={item.key} className="px-3 py-2">
                 {inner}
               </div>
             )

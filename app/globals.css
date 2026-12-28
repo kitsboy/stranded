@@ -179,13 +179,13 @@ button:focus-visible,
    22% opacity, layered behind the glass mesh with a gentle zero-CPU GPU Ken Burns drift. */
 @keyframes hero-bg-gentle-drift {
   0% {
-    transform: translate3d(-50%, 0, 0) scale(1);
+    transform: translate3d(-50%, 0, 0) scale(1.06);
   }
   50% {
-    transform: translate3d(-48.5%, -1.5%, 0) scale(1.06);
+    transform: translate3d(-48.5%, -1.5%, 0) scale(1.08);
   }
   100% {
-    transform: translate3d(-51.5%, 1%, 0) scale(1.03);
+    transform: translate3d(-51.5%, 1%, 0) scale(1.06);
   }
 }
 
@@ -195,11 +195,11 @@ button:focus-visible,
 .hero-mesh::after {
   content: '';
   position: absolute;
-  top: -4%;
-  bottom: -4%;
+  top: 0;
+  bottom: 0;
   left: 50%;
   width: 100vw;
-  transform: translate3d(-50%, 0, 0) scale(1);
+  transform: translate3d(-50%, 0, 0) scale(1.06);
   z-index: -1;
   pointer-events: none;
   background: url('/images/header-bg.jpg') center / cover no-repeat;
@@ -211,7 +211,7 @@ button:focus-visible,
 @media (prefers-reduced-motion: reduce) {
   .hero-mesh::after {
     animation: none !important;
-    transform: translateX(-50%) !important;
+    transform: translateX(-50%) scale(1.06) !important;
   }
 }
 
