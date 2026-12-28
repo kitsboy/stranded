@@ -305,7 +305,7 @@ export default function LandingPage() {
                 <video
                   controls
                   preload="none"
-                  poster="/images/stranded-film-poster.jpg"
+                  poster="/images/stranded-film-poster.jpg?v=2"
                   className="w-full h-auto aspect-video"
                   aria-label="Stranded Value explainer film"
                 >
