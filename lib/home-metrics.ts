@@ -107,7 +107,7 @@ export function websiteSchemaExtras(stats: LiveStats) {
     about: {
       '@type': 'Thing',
       name: 'Canadian stranded methane sites',
-      description: `${stats.siteCount} mapped ECCC sites (${(stats.withReportedCh4 ?? 2588)} with reported CH₄, ${(stats.highConfidenceWithEmission ?? 675)} high-confidence) · avg score ${stats.totals.avgStrandedScore} · deploy readiness ${readiness.score}/100`,
+      description: `${stats.siteCount} mapped ECCC sites (${(stats.withReportedCh4 ?? 2588)} with reported CH₄, ${(stats.highConfidenceWithEmission ?? 675)} high-confidence) · avg score ${stats.totals.avgStrandedScore} · portfolio quality ${readiness.score}/100`,
     },
   }
 }

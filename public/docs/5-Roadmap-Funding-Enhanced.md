@@ -31,7 +31,7 @@ Canada has arrived at an extraordinary moment.
 We possess:
 - **World-class public data** (ECCC's open stranded methane dataset)
 - **Proven deployment technology** (mobile Bitcoin mining at scale)
-- **Massive capital availability** (federal, provincial, European via CETA, Bitcoin-native, traditional)
+- **Massive capital availability** (federal, provincial, European programmes, Bitcoin-native, traditional)
 - **Urgent climate imperative** (methane destruction is one of the highest-leverage actions available)
 - **Competitive advantage through timing** (this moment is now, not five years from now)
 
@@ -103,7 +103,7 @@ We are shipping a world-class intelligence platform built on:
 - Public methodology white paper
 
 **Capital Connectivity (Early Stage)**
-- Preliminary CETA opportunity mapping
+- Preliminary European programme opportunity mapping
 - Bitcoin-native capital pathway identification
 - Traditional PE/infrastructure fund outreach
 - Government stakeholder engagement
@@ -213,7 +213,7 @@ The same architectural principles, scoring logic, and capital connectivity model
 **Q2 2027**
 - Platform updates for all five verticals
 - Complete federal + provincial funding intelligence mapping
-- Launch CETA capital pathways
+- Launch European programme capital pathways
 
 **Q3 2027**
 - Fully operational multi-energy platform
@@ -262,21 +262,19 @@ This is where the real power emerges. Instead of just showing developers "here's
 
 **Timeline:** Foundation Q3–Q4 2026, full integration Q1 2027
 
-#### Stream 2: European Capital (Via CETA)
-**Scope:** Canada-EU trade agreement preferential capital access
+#### Stream 2: European Programmes (Horizon Europe, EIC, EU Innovation Fund)
+**Scope:** call-based European funding — not a CETA grant pool
 
 **Why This Matters:**
-The Canada-EU Trade Agreement is one of the most powerful and underutilized levers available to Canadian project developers.
+European money for Canadian projects is real, but it is call-based and administered by named programmes. CETA (the Canada–EU trade agreement) lowers trade friction and supports Canadian participation in Horizon Europe; it is not itself a grant programme and creates no fund.
 
-CETA enables:
-- **Preferential access** to EU grant programs (Green for Growth, Innovation funds, climate facilities)
-- **Trade-facilitated capital** (reduced-risk, preferential terms)
-- **Institutional access** (European pension funds, infrastructure allocators, green finance vehicles)
-- **Currency flexibility** (Euro-denominated funding for Canadian projects)
+European programmes that actually take applications:
+- **Horizon Europe Pillar II · Cluster 5** — climate, energy and mobility calls; a Canadian applicant typically joins through an EU consortium partner
+- **EIC Accelerator** — grant + equity, via an EU entity
+- **EU Innovation Fund** — for demo projects hosted in Europe, via an EU entity
+- **Institutional European investors** — pension funds, infrastructure allocators, green finance vehicles seeking North American exposure
 
-There are **$200B+ in committed European green climate capital** actively seeking credible North American energy transition opportunities. Canadian developers currently have poor visibility into these programs and weak pathways to access them.
-
-We are changing that.
+There is no single "$200B+ committed pool" open to Canadian developers. Each programme publishes its own call, eligibility and deadline, and we link to the official page for each one.
 
 **What We Will Map:**
 - Tier 1: EU grant programs accessible to Canadian entities
@@ -335,7 +333,7 @@ Traditional capital providers often miss this entirely. We will map it systemati
 
 **Funding Matcher**
 For any stranded energy opportunity, the platform will show:
-- Applicable federal, provincial, and CETA grants
+- Applicable federal, provincial, and EU programme grants
 - Estimated funding potential from each source
 - Application timeline and success probability
 - Multi-currency structuring options
@@ -347,7 +345,7 @@ For any stranded energy opportunity, the platform will show:
 
 **Structuring Intelligence**
 - Cross-border tax and legal guidance
-- CETA-specific optimization
+- EU programme-specific optimisation
 - BTC/EUR/CAD/USD hybrid structures
 - Regulatory and permitting pathways
 
@@ -360,9 +358,9 @@ For any stranded energy opportunity, the platform will show:
 
 ✅ $500M+ in committed capital deployed through Stranded identified opportunities
 
-✅ Majority of capital sources (federal, provincial, CETA, Bitcoin-native, traditional) actively using platform for sourcing
+✅ Majority of capital sources (federal, provincial, EU programmes, Bitcoin-native, traditional) actively using platform for sourcing
 
-✅ CETA-facilitated capital becoming a standard funding path for Canadian stranded energy projects
+✅ EU-funded capital becoming a standard funding path for Canadian stranded energy projects
 
 ✅ Cross-border structuring (Canadian projects funded by European capital) becoming routine
 
@@ -415,7 +413,7 @@ This roadmap is not about building a larger company. It is about building infras
 By 2028, we expect:
 
 - **Stranded energy** to be a recognized, liquid, investable category
-- **Multiple funding pathways** (federal, provincial, CETA, Bitcoin-native) to be standard options
+- **Multiple funding pathways** (federal, provincial, EU programmes, Bitcoin-native) to be standard options
 - **Operators and capital providers** to use multi-energy scoring and modeling as table stakes
 - **Canada** to be globally recognized as the capital of stranded energy project origination
 
@@ -481,7 +479,7 @@ The work begins. The best is still ahead.
 **Next Steps**
 
 - **For operators:** Explore the platform (/map). Test generators + per-site Value. Share feedback.
-- **For capital:** Review the 5 docs in the Hub. Let's discuss modeled opportunities and CETA/Bitcoin pathways.
+- **For capital:** Review the 5 docs in the Hub. Let's discuss modeled opportunities and EU programme/Bitcoin pathways.
 - **For government:** Leverage our data + Education Center for policy and investment attraction.
 - **For talent:** We're building infrastructure that matters. hello@giveabit.io
 - **Explore:** [Command Center](https://stranded.giveabit.io/map) • [Education Center](https://stranded.giveabit.io/education) • [Pitch](https://stranded.giveabit.io/pitch) • [Marketing Hub](/Marketing-Hub.html)

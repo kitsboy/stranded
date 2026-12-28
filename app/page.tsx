@@ -430,7 +430,7 @@ export default function LandingPage() {
       {/* Voices from the Frontier */}
       <div className="max-w-6xl mx-auto px-6 py-16">
         <div className="text-center mb-8">
-          <div className="text-[#FF8C00] text-xs tracking-[3px]">FROM THE PEOPLE BUILDING IT</div>
+          <div className="text-[#FF8C00] text-xs tracking-[3px]">THREE PERSPECTIVES THIS PROJECT IS BUILT AROUND</div>
           <h3 className="text-3xl font-bold tracking-tighter mt-1">Voices from the frontier</h3>
         </div>
         <div className="grid md:grid-cols-3 gap-4">

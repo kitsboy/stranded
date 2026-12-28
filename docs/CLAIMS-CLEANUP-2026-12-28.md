@@ -110,6 +110,29 @@ of it is signed yet.
 - The frozen 1.1 ZH/s reference is now labelled as a frozen reference everywhere it appears
   (methodology, pitch, investor one-pager, fleet-model comment).
 
+## 11. Lenny's legal ruling applied (same day, card t_ff336e83)
+
+Lenny ruled on the three legal questions and found four residuals plus a public-surface family the
+first sweep missed. All applied:
+
+| Item | Change |
+|---|---|
+| `HowTheMathWorks` step 6 | "Proposed policy, not enacted law: if 10% is the ONLY tax…" → *"Hypothetical, not enacted law — no flat 10% federal tax exists and no "Canadian Sovereign Bitcoin Pension" exists. Illustrative scenario only: if flat production royalties were the ONLY tax, this 10% share would be routed into a proposed Sovereign Bitcoin Pension."* |
+| `SovereignPensionPlan` badge | "THE CANADIAN SOVEREIGN BITCOIN PENSION COMPACT" → `PROPOSED — "CANADIAN SOVEREIGN BITCOIN PENSION" (ILLUSTRATIVE)` |
+| `SovereignPensionPlan` heading | "What If X% Is the ONLY Tax — and 100% Goes Into a Sovereign Pension?" → "What If X% Were the ONLY Tax — and It Went Into a Proposed Sovereign Pension?" |
+| `SovereignPensionPlan` top line | new: "Illustrative policy scenario for discussion. This pension and this tax do not exist; nothing on this page is tax, investment or legal advice." |
+| `public/terms/index.html` §10 | `[GOVERNING LAW: TBD — pending naming of a legal entity]` replaced with Lenny's exact "no entity yet" wording (no jurisdiction named — he declined to invent one); §2's pointer to the old `[TBD]` tokens updated to match |
+| Testimonial eyebrow | "FROM THE PEOPLE BUILDING IT" → "THREE PERSPECTIVES THIS PROJECT IS BUILT AROUND" (Lenny's recommended tightening; the quotes and disclosure were confirmed acceptable) |
+| methodology | "CETA-style incentives" → "provincial incentives" (this had not landed in the first pass) |
+| partnerships | "CETA Indigenous Clean Energy program alignment" → "Alignment with Indigenous clean-energy funding programmes (provincial and federal)"; "CETA/EU engineering roles" → "European engineering roles"; job title → "EU (Horizon Europe) Grant & Project Finance Structuring Lead" (also in `CertifiedLeadForm`) |
+| EducationContent | "CETA eligible." → "Eligible for provincial and Horizon Europe funding calls."; "surfaces CETA & provincial fast-tracks" → "provincial and Horizon Europe funding fast-tracks"; "Multi-Energy + CETA Capital … $200B+ European green funds" → "Multi-Energy + European capital … named programmes and Horizon Europe consortium calls — not through CETA itself" |
+| `public/Marketing-Hub.html` | 14 CETA-as-grant spots rewritten: "$200B+ advantage", "preferred grant programs", "CETA / European Funds — $220M" (×2), "CETA €200B+", "CETA/European Capital Advantage" card, chart labels, stream list, job vocabulary, meta keywords |
+| `public/docs/1..5-*.md` + `docs/Marketing/1..5-*.md` | the same family corrected in the served marketing documents (exec summary, one-pager, mission/vision, roadmap) |
+
+Still open (next pass, not done here): the two EU funding PDFs (`stranded-eu-funding-board-deck.pdf`,
+`stranded-eu-consortium-outreach-brief.pdf`) are generated binaries and were not rebuilt; the
+`docs/Marketing` roadmap/mission copies still carry some "CETA" framing.
+
 ## What was intentionally NOT changed
 
 - The optimistic 0.0000009 hashprice remains the default on the per-site payback cards (Cam's call to

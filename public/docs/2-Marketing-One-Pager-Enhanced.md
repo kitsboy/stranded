@@ -108,7 +108,7 @@ We are systematically removing that friction by connecting opportunities to **fo
 Federal grants, provincial incentives, tax credits, and strategic investment vehicles. We're mapping all of it.
 
 ### 🇪🇺 European Capital (The Secret Advantage)
-CETA unlocks preferential access to $200B+ in committed European green finance. This is not widely known by Canadian developers. We're changing that.
+CETA is a trade agreement, not a grant programme. The European money that exists is call-based: Horizon Europe Cluster 5 (via an EU consortium partner), the EIC Accelerator and the EU Innovation Fund each set their own eligibility and deadlines. This is not widely known by Canadian developers. We're changing that.
 
 **In 2026–2027, we'll provide:**
 - Mapping of EU grant programs

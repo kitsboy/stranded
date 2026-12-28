@@ -143,11 +143,12 @@ export default function SovereignPensionPlan({ fullPortfolioAnnualBtc = 7079.73 
       <div className="flex flex-wrap items-start justify-between gap-4 border-b border-white/10 pb-5">
         <div>
           <div className="inline-flex items-center gap-2 rounded-full border border-[#FF8C00]/40 bg-[#FF8C00]/15 px-3 py-1 text-xs font-semibold tracking-wider text-[#FF8C00]">
-            <Landmark size={13} /> THE CANADIAN SOVEREIGN BITCOIN PENSION COMPACT
+            <Landmark size={13} /> PROPOSED — &quot;CANADIAN SOVEREIGN BITCOIN PENSION&quot; (ILLUSTRATIVE)
           </div>
           <h2 id="pension-plan-heading" className="mt-2 text-2xl md:text-4xl font-bold tracking-tight text-white">
-            What If <span className="text-[#FF8C00]">{flatTaxPct}% Is the ONLY Tax</span> — and 100% Goes Into a Sovereign Pension?
+            What If <span className="text-[#FF8C00]">{flatTaxPct}% Were the ONLY Tax</span> — and It Went Into a Proposed Sovereign Pension?
           </h2>
+          <p className="mt-1 text-[11px] text-amber-300/80">Illustrative policy scenario for discussion. This pension and this tax do not exist; nothing on this page is tax, investment or legal advice.</p>
           <p className="mt-2 max-w-3xl text-sm text-gray-300 leading-relaxed">
             Instead of punitive regulations and multi-layered corporate taxes that drive billions in infrastructure capital out of Canada, imagine a simple sovereign compact: <strong>zero grid draw, {flatTaxPct}% flat production royalty paid directly in Bitcoin into an auditable Sovereign Pension Trust</strong>, {communitySharePct}% direct revenue share to Landowners &amp; First Nations, and {Math.max(0, 100 - flatTaxPct - communitySharePct)}% retained by the builders who fund and operate the capture huts.
           </p>

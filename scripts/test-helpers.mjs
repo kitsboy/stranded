@@ -519,7 +519,7 @@ assert.ok(kpis.some(k => k.key === 'readiness'))
 
 const schema = websiteSchemaExtras(dashStats)
 assert.equal(schema.numberOfItems, 100)
-assert.ok(schema.about.description.includes('deploy readiness'))
+assert.ok(schema.about.description.includes('portfolio quality'))
 
 // --- pure helpers batch (data-quality, monte-carlo, gas-decline, amortization, locale, carbon, score-confidence) ---
 const {

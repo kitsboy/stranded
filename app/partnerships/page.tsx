@@ -89,7 +89,7 @@ export default function PartnershipsPage() {
               Open Roles: Build Canada&apos;s Stranded Energy &amp; Bitcoin Infrastructure
             </h2>
             <p className="mt-1 text-sm text-gray-300 max-w-3xl">
-              Every 850 kW–10.5 MW stranded methane capture cluster creates high-skill Canadian and CETA/EU engineering roles. Click any role below to pre-fill the application form or email <strong className="text-white">hello@giveabit.io</strong> (CC <strong className="text-[#5BC0BE]">kimi@giveabit.io</strong>) directly.
+              Every 850 kW–10.5 MW stranded methane capture cluster creates high-skill Canadian and European engineering roles. Click any role below to pre-fill the application form or email <strong className="text-white">hello@giveabit.io</strong> (CC <strong className="text-[#5BC0BE]">kimi@giveabit.io</strong>) directly.
             </p>
           </div>
         </div>
@@ -114,7 +114,7 @@ export default function PartnershipsPage() {
               desc: 'Size and operate knockout chillers, iron-sponge H₂S scrubbers, and landfill siloxane filtration skids.',
             },
             {
-              title: 'EU / CETA Grant & Project Finance Structuring Lead',
+              title: 'EU (Horizon Europe) Grant & Project Finance Structuring Lead',
               loc: 'Remote (Canada / EU Hybrid)',
               comp: 'Base + Success Fee on Non-Dilutive Capital',
               desc: 'Lead Two-SPV project finance packages, Horizon Europe Cluster 5 consortia, ERA/CleanBC filings, and 30% Clean Tech ITC claims.',
@@ -165,7 +165,7 @@ export default function PartnershipsPage() {
             <li>→ Remediation-first: methane capture before mining scale-up</li>
             <li>→ Local jobs: install + ops FTEs per site cluster</li>
             <li>→ Data sovereignty: Nations control their site data views</li>
-            <li>→ CETA Indigenous Clean Energy program alignment</li>
+            <li>→ Alignment with Indigenous clean-energy funding programmes (provincial and federal)</li>
           </ul>
           <Link href="/funding" className="inline-block mt-6 text-[#5BC0BE] hover:underline">Explore funding pathways →</Link>
         </div>

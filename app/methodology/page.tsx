@@ -36,7 +36,7 @@ export default function MethodologyPage() {
       <MethodologyCalculator />
 
       <h2>ROI model</h2>
-      <p>Advanced ROI applies H₂S derate, seasonal uptime by province, gas treatment, carbon credits, CETA-style incentives, fleet decline, and halving-adjusted BTC revenue. See <Link href="/education">Education</Link> for genset specs. Site panel shows a sensitivity tornado and peer cohort when available.</p>
+      <p>Advanced ROI applies H₂S derate, seasonal uptime by province, gas treatment, carbon credits, provincial incentives, fleet decline, and halving-adjusted BTC revenue. See <Link href="/education">Education</Link> for genset specs. Site panel shows a sensitivity tornado and peer cohort when available.</p>
 
       <h2 id="gaspower">Gas → power: one shared fuel budget</h2>
       <p>A site&apos;s reported methane is a screening input, not a measured recoverable fuel supply. Gas-equivalent power is calculated as:</p>

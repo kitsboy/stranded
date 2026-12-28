@@ -55,7 +55,7 @@ This is not rhetoric. It is physics and economics colliding productively.
 
 **3. Capital Is Looking for This Exact Thesis**
 We are seeing synchronized appetite from:
-- **European climate and green infrastructure funds** (unlocked by CETA's preferential access and grant mechanisms)
+- **European climate and green infrastructure programmes** (Horizon Europe Cluster 5, EIC Accelerator, EU Innovation Fund — each call-based; CETA is a trade agreement, not a grant programme)
 - **Canadian federal and provincial governments** competing to attract clean energy capital
 - **Bitcoin-native treasuries and mining operations** desperate for legitimate, real-world energy access with ESG upside
 - **Traditional infrastructure and climate-focused PE** seeking yield with impact
@@ -136,12 +136,12 @@ We are systematically mapping:
 - Every provincial and territorial incentive program
 - Indigenous and community-benefit funding mechanisms
 
-**CETA & European Capital** *(The Asymmetric Advantage)*
-Canada-EU trade agreements unlock preferential access to:
-- Euro-denominated green funds ($200B+ in committed climate capital)
-- EU grant programs with high success rates for energy transition projects
-- Trade-facilitated capital and de-risking instruments
-- Institutional European investors seeking North American exposure
+**European Programmes — Horizon Europe, EIC, EU Innovation Fund** *(call-based)*
+European money for Canadian projects comes from named programmes, each with its own call and eligibility (Canada has been associated to Horizon Europe since 2024; a Canadian applicant typically joins via an EU consortium partner):
+- Horizon Europe Pillar II · Cluster 5 (climate, energy and mobility) calls
+- EIC Accelerator (via an EU entity) and the EU Innovation Fund
+- Euro-denominated green capital from institutional European investors seeking North American exposure
+CETA (the Canada–EU trade agreement) is a trade agreement — it is not a grant programme and does not itself create a fund.
 
 **Bitcoin-Native & Digital Asset Capital**
 - Mining operations and pools with treasury deployment mandates
@@ -188,7 +188,7 @@ We do not obscure costs or overstate returns. Our modeling includes realistic as
 We are not just a map. We are building intelligence, modeling, capital connectivity, and talent pathways. Each layer increases defensibility and usefulness.
 
 **4. Capital Optionality**
-By connecting Canadian, European (via CETA), Bitcoin-native, and traditional capital sources, we create multiple funding paths for projects. This reduces developer risk and capital concentration.
+By connecting Canadian, European (Horizon Europe and EU programmes — call-based), Bitcoin-native, and traditional capital sources, we create multiple funding paths for projects. This reduces developer risk and capital concentration.
 
 **5. Future-Proof Design**
 Every system we build for methane is architected to handle wind, solar, hydro, biomass, and industrial applications. We are not building a one-off tool; we are building infrastructure.
@@ -227,7 +227,7 @@ Join the team or the ecosystem. Work at the intersection of energy, capital form
 
 **Q4 2026**
 - Full funding intelligence layer (Canadian federal + provincial)
-- First CETA-facilitated capital pathways identified and published
+- First European funding pathways identified and published (named programmes with official links)
 - Public roadmap for Phase 2 energy verticals
 
 **2027**

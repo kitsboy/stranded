@@ -1250,7 +1250,7 @@ export default function EducationContent() {
       <div className="mb-12">
         <h2 className="text-2xl font-semibold mb-4">Risk vs Value Matrix</h2>
         <div className="grid grid-cols-2 gap-px bg-white/10 rounded-2xl overflow-hidden text-xs">
-          <div className="p-4 bg-[#0f172a]"><strong className="text-emerald-400">High Value / Low Risk</strong><br />Prime sites near grid + fiber. Fast payback. CETA eligible.</div>
+          <div className="p-4 bg-[#0f172a]"><strong className="text-emerald-400">High Value / Low Risk</strong><br />Prime sites near grid + fiber. Fast payback. Eligible for provincial and Horizon Europe funding calls.</div>
           <div className="p-4 bg-[#0f172a]"><strong className="text-[#FF8C00]">High Value / Higher Risk</strong><br />Remote high-emission clusters. Starlink + mobile = still strong Value. Needs community partnership.</div>
           <div className="p-4 bg-[#0f172a]"><strong className="text-gray-400">Lower Value / Low Risk</strong><br />Small sites close to infrastructure. Still positive but lower priority for capital.</div>
           <div className="p-4 bg-[#0f172a]"><strong className="text-red-400">High Risk / Low Value</strong><br />Complex chemistry or extreme access. Platform helps surface only the ones where economics still work.</div>
@@ -1263,7 +1263,7 @@ export default function EducationContent() {
           {[
             { year: "2022-2024", title: "Data Foundation", desc: "ECCC maps 2,611 sites. Public dataset becomes the raw material for Value creation." },
             { year: "2025-2026", title: "Platform + Bitcoin Proof", desc: "Stranded Score, live ROI, first pilots. Mobile mining proves the economics at scale." },
-            { year: "2027", title: "Multi-Energy + CETA Capital", desc: "Wind/solar curtailment + hydro added. $200B+ European green funds unlocked via trade agreements." },
+            { year: "2027", title: "Multi-Energy + European capital", desc: "Wind/solar curtailment + hydro added. European capital through named programmes and Horizon Europe consortium calls — not through CETA itself." },
             { year: "2028+", title: "Sovereign Asset Class", desc: "$500M+ deployed. Stranded Value recognized as a new investable category with standard funding pathways." },
           ].map((t, i) => (
             <div key={i} className="flex gap-4">
@@ -1279,7 +1279,7 @@ export default function EducationContent() {
         <div className="text-sm text-gray-300 grid md:grid-cols-2 gap-4">
           <div>• Remote logistics → Platform pre-qualifies sites with internet & access scores</div>
           <div>• Gas variability → Advanced simulator lets you model real efficiency</div>
-          <div>• Permitting → Funding intelligence layer surfaces CETA & provincial fast-tracks</div>
+          <div>• Permitting → Funding intelligence layer surfaces provincial and Horizon Europe funding fast-tracks</div>
           <div>• BTC volatility → Multi-currency modeling + fixed-cost economics reduce exposure</div>
           <div>• Harsh environments → Proven ASIC + containerized deployments</div>
           <div>• Community pushback → Transparent Value sharing with landowners & First Nations built in</div>

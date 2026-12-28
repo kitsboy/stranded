@@ -36,7 +36,7 @@ const JOB_ROLES = [
   'Field Genset & Reciprocating Engine Technician (AB / BC / ON)',
   'Containerized ASIC & Capture Hut Electrical Lead (CSA / 600V)',
   'Gas Conditioning & H₂S / Siloxane Scrubber Engineer',
-  'EU / CETA Grant & Project Finance Structuring Lead',
+  'EU (Horizon Europe) Grant & Project Finance Structuring Lead',
   'First Nations & Landowner Partnerships Director',
   'Full-Stack Geospatial & Bitcoin Telemetry Engineer',
   'General / Open Application',
