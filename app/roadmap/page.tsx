@@ -29,7 +29,7 @@ const SHIPPED_V216 = [
 const SHIPPED_V28 = [
   'Dashboard command center elite batch (readiness gauge, capture slider, emission tiers)',
   'DashboardLiveTicker + province revenue leaders + confidence breakdown',
-  'Home KPI strip + deploy readiness badge linked to dashboard',
+  'Home KPI strip + portfolio quality badge linked to dashboard',
   'Education sticky section nav + top-site deep link from live-stats',
   'Methodology / About / Verticals live-stats banners',
   'Changelog accordion sections parsed from CHANGELOG.md',
