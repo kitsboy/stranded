@@ -245,7 +245,7 @@ export default function MethaneCaptureStory() {
         <div className="mt-4 text-sm leading-relaxed text-gray-400" data-testid="methane-capture-network">
           {rate && network ? (
             <p>
-              The whole Bitcoin network is working at <span className="text-white">{rate.ehPerS.toLocaleString('en-CA', { maximumFractionDigits: 1 })} exahash per second</span>.
+              The network&apos;s current difficulty implies about <span className="text-white">{rate.ehPerS.toLocaleString('en-CA', { maximumFractionDigits: 1 })} exahash per second</span>.
               One exahash is a million terahash, so you can compare the network with the machines above.
               The last 144 blocks paid {rate.rewardBtc.toLocaleString('en-CA', { maximumFractionDigits: 2 })} bitcoin,
               including {rate.feeBtc.toLocaleString('en-CA', { maximumFractionDigits: 2 })} bitcoin in fees, and landed in {rate.windowHours.toLocaleString('en-CA', { maximumFractionDigits: 1 })} hours.

@@ -65,9 +65,15 @@ export async function fetchNetworkWindow(signal?: AbortSignal): Promise<NetworkW
       readJson(`${MEMPOOL}/api/v1/mining/hashrate/3d`, signal),
       readJson(`${MEMPOOL}/api/v1/mining/reward-stats/144`, signal),
     ])
-    const hash = hashBody as { currentHashrate?: number }
+    const hash = hashBody as { currentHashrate?: number; currentDifficulty?: number }
     const reward = rewardBody as { startBlock?: number; endBlock?: number; totalReward?: string; totalFee?: string }
-    const hashrateHs = Number(hash.currentHashrate)
+    // Prefer the difficulty-implied hashrate (difficulty × 2³² / 600): it is the same
+    // denominator scripts/generate-live-stats.js uses for the build-time stat, and it
+    // does not inherit the timing noise of the 144-block reward window (Andrea, 2026-12-28:
+    // mempool currentHashrate 890.87 EH/s vs 907 EH/s implied ≈ 1.7% optimistic bias).
+    // Fall back to mempool's hash-rate estimate when difficulty is missing.
+    const diff = Number(hash.currentDifficulty)
+    const hashrateHs = diff > 0 ? (diff * Math.pow(2, 32)) / 600 : Number(hash.currentHashrate)
     const startBlock = Number(reward.startBlock)
     const endBlock = Number(reward.endBlock)
     const totalRewardSats = Number(reward.totalReward)

@@ -129,6 +129,13 @@ first sweep missed. All applied:
 | `public/Marketing-Hub.html` | 14 CETA-as-grant spots rewritten: "$200B+ advantage", "preferred grant programs", "CETA / European Funds — $220M" (×2), "CETA €200B+", "CETA/European Capital Advantage" card, chart labels, stream list, job vocabulary, meta keywords |
 | `public/docs/1..5-*.md` + `docs/Marketing/1..5-*.md` | the same family corrected in the served marketing documents (exec summary, one-pager, mission/vision, roadmap) |
 
+**Andrea's independent check (t_47c128b0):** CORRECT. The 144-block basis reproduces from mempool.space
+(451.63 BTC / 144 blocks, 0.000000507 BTC/TH/day, 15,209 sats/S21 XP/day; top-10% slice 3.03 EH/s, 0.34%
+share). One tightening applied: `fetchNetworkWindow` now uses the **difficulty-implied hashrate**
+(difficulty × 2³² / 600 = 907 EH/s) instead of mempool's `currentHashrate` (890.9 EH/s) as the rate
+denominator, matching `scripts/generate-live-stats.js` and removing the last ~1.7% optimistic bias
+(S21 XP 15,209 → 14,942 sats/day). The caption now says "current difficulty implies about X exahash".
+
 Still open (next pass, not done here): the `docs/Marketing` roadmap/mission copies still carry some
 "CETA" framing (the served `public/docs` copies were corrected). The two EU funding PDFs were checked
 with `pdftotext` and contain no CETA claim, so they need no rebuild.
