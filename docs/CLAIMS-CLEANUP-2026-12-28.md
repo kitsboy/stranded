@@ -129,9 +129,9 @@ first sweep missed. All applied:
 | `public/Marketing-Hub.html` | 14 CETA-as-grant spots rewritten: "$200B+ advantage", "preferred grant programs", "CETA / European Funds — $220M" (×2), "CETA €200B+", "CETA/European Capital Advantage" card, chart labels, stream list, job vocabulary, meta keywords |
 | `public/docs/1..5-*.md` + `docs/Marketing/1..5-*.md` | the same family corrected in the served marketing documents (exec summary, one-pager, mission/vision, roadmap) |
 
-Still open (next pass, not done here): the two EU funding PDFs (`stranded-eu-funding-board-deck.pdf`,
-`stranded-eu-consortium-outreach-brief.pdf`) are generated binaries and were not rebuilt; the
-`docs/Marketing` roadmap/mission copies still carry some "CETA" framing.
+Still open (next pass, not done here): the `docs/Marketing` roadmap/mission copies still carry some
+"CETA" framing (the served `public/docs` copies were corrected). The two EU funding PDFs were checked
+with `pdftotext` and contain no CETA claim, so they need no rebuild.
 
 ## What was intentionally NOT changed
 
