@@ -140,6 +140,23 @@ export default function InvestorsPage() {
         </div>
       </div>
 
+      {/* The ask — "not raising yet" with the planning envelope (Nova scope note 2026-12-28) */}
+      <div className="mb-12 rounded-2xl border border-[#5BC0BE]/30 bg-[#5BC0BE]/5 p-7" data-testid="investors-ask">
+        <h2 className="text-2xl font-bold tracking-tighter mb-3">Where we are on capital</h2>
+        <p className="text-gray-300 leading-relaxed max-w-3xl">
+          We are not raising capital yet. No pilot exists and nothing on the first site is signed — no host,
+          no permit, no generator quote, no landowner agreement. The milestone is closing those four items on
+          TransCanada Pipeline (Ontario). At planning prices (card S21 XP C$8,500; generators C$1,050/kW) that
+          one site is roughly a C$9.2M capex envelope against about C$3.9M/yr gross at the 4 Nov 2026 network
+          rate — none of it quoted or committed. First we build the pilot; then a raise is real.
+        </p>
+        <p className="mt-4 text-sm text-gray-400 max-w-3xl">
+          What is genuinely useful right now is non-capital: a generator vendor quote (500 kW class or a J316)
+          on this site, a gas-stream or landowner introduction for the TransCanada vent, or an EU consortium /
+          grant co-applicant for feasibility and pre-construction work.
+        </p>
+      </div>
+
       {/* Contact CTA */}
       <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-8 text-center">
         <h2 className="text-2xl font-bold tracking-tighter mb-2">Start a conversation</h2>
