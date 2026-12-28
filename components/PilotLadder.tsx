@@ -54,7 +54,10 @@ export default function PilotLadder() {
   const pilotKw = computeGeneratorPower(PILOT.ventedKgDay)
   const pilotAsics = Math.floor((pilotKw * 1000) / 4050)
   const pilotTh = pilotAsics * 300
-  const pilotBtcYear = rate ? pilotTh * rate.btcPerThDay * 0.95 * 365 : null
+  // Gross BTC uses the financing-screen definition: machines x the live network
+  // rate, no extra derate. PilotLadder previously multiplied by 0.95, which made
+  // it read ~5% below FINANCING-SCREEN.md's 34.89 BTC/yr gross at the same rate.
+  const pilotBtcYear = rate ? pilotTh * rate.btcPerThDay * 365 : null
 
   return (
     <section className="mx-auto max-w-5xl px-4 sm:px-6 py-10" data-testid="pilot-ladder" aria-labelledby="pilot-ladder-heading">
