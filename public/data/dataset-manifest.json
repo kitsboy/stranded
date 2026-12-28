@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T17:58:09.524Z",
-  "dataSnapshotAt": "2026-12-28T17:58:09.150Z",
-  "buildId": "20261228175809",
+  "generatedAt": "2026-12-28T18:13:25.170Z",
+  "dataSnapshotAt": "2026-12-28T18:13:24.371Z",
+  "buildId": "20261228181324",
   "appVersion": "2.19.0",
-  "sha256": "b854b45c4638fd3c5db8a2417a36cb73daaac61ce5bbe153024695d63e27506c",
+  "sha256": "aed7fd65052033c52a7216a22baa312470a6f3e96ca9b95cd4412e8b5f9562ab",
   "sha256Scope": "sha256 of the raw bytes of stranded-sites-REAL.geojson + live-stats.json followed by the bytes of dataset-canonical-payload.json",
   "dataSha256": "28c99c26607b33048cae81bb0a8df50f96e101a99d3e80ed148001b128e7208b",
   "dataSha256Scope": "sha256 of the raw bytes of stranded-sites-REAL.geojson",
@@ -12,8 +12,8 @@
     "name": "dataset-canonical-payload.json",
     "url": "/data/dataset-canonical-payload.json",
     "bytes": 321,
-    "sha256": "0d76acea7aef9dd262e809469b389f677fc167ff60a243993b3c8fed8b6dd3b4",
-    "contents": "{\"datasetVersion\":1,\"files\":[{\"bytes\":2847508,\"name\":\"stranded-sites-REAL.geojson\",\"sha256\":\"28c99c26607b33048cae81bb0a8df50f96e101a99d3e80ed148001b128e7208b\"},{\"bytes\":9376,\"name\":\"live-stats.json\",\"sha256\":\"88a079b818d30adead4a27330293582913131df060af8f9bdd55e098dcb4cf0f\"}],\"newestReferenceYear\":2024,\"siteCount\":2611}"
+    "sha256": "9f058687cb1de9e67cd1c3de6a4cc1cdf29478262980fe043658a5411938beff",
+    "contents": "{\"datasetVersion\":1,\"files\":[{\"bytes\":2847508,\"name\":\"stranded-sites-REAL.geojson\",\"sha256\":\"28c99c26607b33048cae81bb0a8df50f96e101a99d3e80ed148001b128e7208b\"},{\"bytes\":9376,\"name\":\"live-stats.json\",\"sha256\":\"8e2b2cfd1748bccc12399de5241fb994b53b308d7c707825ffa03858a2309a13\"}],\"newestReferenceYear\":2024,\"siteCount\":2611}"
   },
   "files": [
     {
@@ -29,8 +29,8 @@
       "url": "/data/live-stats.json",
       "bytes": 9376,
       "sizeMb": 0.01,
-      "gzipBytes": 2418,
-      "sha256": "88a079b818d30adead4a27330293582913131df060af8f9bdd55e098dcb4cf0f"
+      "gzipBytes": 2417,
+      "sha256": "8e2b2cfd1748bccc12399de5241fb994b53b308d7c707825ffa03858a2309a13"
     }
   ],
   "siteCount": 2611,
@@ -93,7 +93,7 @@
     "Compare that output with the published data-file SHA-256: 28c99c26607b33048cae81bb0a8df50f96e101a99d3e80ed148001b128e7208b. It must match exactly.",
     "Run: sha256sum live-stats.json and compare with the value listed for that file.",
     "To reproduce the full dataset digest, download dataset-canonical-payload.json as well, then run: cat stranded-sites-REAL.geojson live-stats.json dataset-canonical-payload.json > stranded-payload.bin",
-    "Then run: sha256sum stranded-payload.bin — it must equal b854b45c4638fd3c5db8a2417a36cb73daaac61ce5bbe153024695d63e27506c.",
+    "Then run: sha256sum stranded-payload.bin — it must equal aed7fd65052033c52a7216a22baa312470a6f3e96ca9b95cd4412e8b5f9562ab.",
     "The canonical payload file is a sorted list of file names, sizes and digests with no timestamps in it, so the full dataset digest depends only on the published data, not on when you run it.",
     "If a timestamp is published above, open its verification link to see the Bitcoin block that anchors that digest."
   ]

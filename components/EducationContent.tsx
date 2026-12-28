@@ -485,14 +485,14 @@ export default function EducationContent() {
         <h3 className="font-semibold mb-4 text-xl">Stranded Value in Numbers (at ${liveBtc.toLocaleString()}/BTC · Live Market)</h3>
         <div className="grid md:grid-cols-4 gap-4">
           {[
-            { label: "Modelled BTC revenue — full capture, network rate", val: annualBtcNetwork ? `~${Math.round(annualBtcNetwork).toLocaleString()} BTC/yr` : '—', sub: annualBtcNetwork ? `≈ ${fmtMillions(annualBtcNetwork * liveBtc)}/yr at $${liveBtc.toLocaleString()}/BTC · optimistic 0.0000009 basis: ${annualBtcOptimistic ? '~' + Math.round(annualBtcOptimistic).toLocaleString() + ' BTC/yr' : '—'} · illustrative ceiling, not a forecast` : 'loading live model…' },
-            { label: "CO₂e avoided per year — 100% capture ceiling", val: co2e100 ? `~${(co2e100 / 1e6).toFixed(1)}M tonnes` : '—', sub: `${gwp100}× GWP₁₀₀ · ${gwp20}× GWP₂₀ · scenario, not a verified claim` },
-            { label: "Community Revenue Potential", val: "Hundreds of $M", sub: "landowners + First Nations + provinces" },
-            { label: "Federal climate & clean-power mandates", val: "C$78B+ programme sizes", sub: "ITC · CGF · CIB · SIF · LCEF — mandate sizes, not grants; see Funding for each" },
+            { accent: '#FF8C00', bg: 'rgba(255,140,0,0.08)', label: "Modelled BTC revenue — full capture, network rate", val: annualBtcNetwork ? `~${Math.round(annualBtcNetwork).toLocaleString()} BTC/yr` : '—', sub: annualBtcNetwork ? `≈ ${fmtMillions(annualBtcNetwork * liveBtc)}/yr at $${liveBtc.toLocaleString()}/BTC · optimistic 0.0000009 basis: ${annualBtcOptimistic ? '~' + Math.round(annualBtcOptimistic).toLocaleString() + ' BTC/yr' : '—'} · illustrative ceiling, not a forecast` : 'loading live model…' },
+            { accent: '#34D399', bg: 'rgba(52,211,153,0.08)', label: "CO₂e avoided per year — 100% capture ceiling", val: co2e100 ? `~${(co2e100 / 1e6).toFixed(1)}M tonnes` : '—', sub: `${gwp100}× GWP₁₀₀ · ${gwp20}× GWP₂₀ · scenario, not a verified claim` },
+            { accent: '#5BC0BE', bg: 'rgba(91,192,190,0.08)', label: "Community Revenue Potential", val: "Hundreds of $M", sub: "landowners + First Nations + provinces" },
+            { accent: '#B8893A', bg: 'rgba(184,137,58,0.08)', label: "Federal climate & clean-power mandates", val: "C$78B+ programme sizes", sub: "ITC · CGF · CIB · SIF · LCEF — mandate sizes, not grants; see Funding for each" },
           ].map((item, i) => (
-            <div key={i} className="glass p-5 rounded-2xl border-l-4 border-[#FF8C00]">
-              <div className="text-2xl font-semibold text-[#FF8C00]">{item.val}</div>
-              <div className="text-sm mt-1">{item.label}</div>
+            <div key={i} className="rounded-2xl border border-white/10 p-5 transition-colors hover:border-white/25" style={{ borderLeftColor: item.accent, borderLeftWidth: 4, backgroundColor: item.bg }}>
+              <div className="text-2xl font-semibold tracking-tight" style={{ color: item.accent }}>{item.val}</div>
+              <div className="text-sm mt-1 text-gray-200">{item.label}</div>
               <div className="text-label text-gray-400 mt-1">{item.sub}</div>
             </div>
           ))}

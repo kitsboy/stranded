@@ -475,9 +475,9 @@ export default function FundingPage() {
           <div className="text-xs text-gray-400 mt-2">{eligible.length} programs matched · {sites} sites{grantStackRaw > capex ? ` · capped at CapEx (stack would be $${Math.round(grantStackRaw).toLocaleString()})` : ''}</div>
           <div className="mt-4 space-y-2">
             {eligible.map(p => (
-              <div key={p.id} className="flex justify-between text-xs">
-                <a href={p.url} target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-white underline decoration-white/20">{p.name}</a>
-                <span className="text-[#5BC0BE]">up to ${(p.max / 1e6).toFixed(0)}M</span>
+              <div key={p.id} className="flex items-center justify-between gap-3 text-xs rounded-lg border border-white/5 bg-black/10 px-3 py-2">
+                <a href={p.url} target="_blank" rel="noopener noreferrer" className="text-gray-200 hover:text-white underline decoration-white/20 underline-offset-2">{p.name}</a>
+                <span className="shrink-0 font-semibold text-[#5BC0BE]">up to ${(p.max / 1e6).toFixed(0)}M</span>
               </div>
             ))}
           </div>

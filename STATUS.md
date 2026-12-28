@@ -3,8 +3,10 @@
 **Updated:** 2026-12-28 (v2.19.0 claims cleanup — see `docs/CLAIMS-CLEANUP-2026-12-28.md`)
 **Site:** https://stranded.giveabit.io (Cloudflare Pages · project `strandedbuild`)
 **GitHub:** https://github.com/kitsboy/stranded (`main`)
+**Working copies:** `/root/projects/stranded` (git) and `/root/MASTER-BRAIN/03-Projects/stranded` are identical — edit in the git repo, rsync to MASTER-BRAIN, push both.
 **Build:** Next.js static export — `npm run build` → `dist/`
 **Dev:** `npm run dev` → `localhost:3003`
+**Copies:** `/root/projects/stranded` (git · kitsboy/stranded) and `MASTER-BRAIN/03-Projects/stranded` are synced copies of the same tree — edit in the git repo, rsync to MASTER-BRAIN, push both.
 **Version:** **2.19.0**
 **Methane (Lead Story):** 2,611 mapped facilities, 2,588 with reported CH₄, 675 high-confidence. Newest filing year in the file: 2024.
 **Energy Atlas & Phase 3 SMR Horizon:** 1,049 NRCan renewable plants + 207 remote communities (143 fossil microgrids, 111 sized) + Phase 3 Nuclear & Small Modular Reactor (SMR) interruptible baseload simulator on `/verticals`.

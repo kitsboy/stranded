@@ -69,36 +69,57 @@ export default function PilotLadder() {
         The map is the ceiling. The deal is one site. These are the three rungs — each one is a real number from the ECCC file, and none of them is a pipeline already built.
       </p>
 
-      <div className="mt-6 grid gap-4 md:grid-cols-3">
-        <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-5">
-          <div className="text-xs uppercase tracking-wider text-gray-400">The data ceiling</div>
-          <div className="mt-1 text-2xl font-bold text-white">{ventedSites != null ? ventedSites.toLocaleString('en-CA') : '—'} sites</div>
-          <div className="text-sm text-[#5BC0BE]">publish a vented split{ventedKg != null ? ` · ${fmtKg(ventedKg)}` : ''}</div>
-          <p className="mt-3 text-xs leading-relaxed text-gray-400">
-            That is the gas ECCC itself marks as released, not burned — the whole published vented column for Canada.{ventedKw != null ? ` Modelled generator capacity: ~${fmtMw(ventedKw)}.` : ''} The other 1,547 sites have no published split and we make no claim about them.
-          </p>
-        </div>
-
-        <div className="rounded-2xl border border-[#5BC0BE]/30 bg-[#5BC0BE]/5 p-5">
-          <div className="text-xs uppercase tracking-wider text-gray-400">The expansion</div>
-          <div className="mt-1 text-2xl font-bold text-white">{slice.sites > 0 ? `${slice.sites} sites` : '—'}</div>
-          <div className="text-sm text-[#5BC0BE]">
-            hold the top 10% of reported methane{slice.kg > 0 ? ` · ${fmtKg(slice.kg)}` : ''}
+      <div className="mt-8 grid gap-5 md:grid-cols-3 md:items-start md:gap-6">
+        {/* Rung 1 */}
+        <div className="relative">
+          <div className="mb-3 flex items-center gap-2.5" aria-hidden>
+            <span className="h-2.5 w-2.5 shrink-0 rounded-full border border-white/30 bg-white/20" />
+            <span className="h-px flex-1 bg-gradient-to-r from-white/15 to-white/5" />
           </div>
-          <p className="mt-3 text-xs leading-relaxed text-gray-400">
-            {sliceKw != null ? `~${fmtMw(sliceKw)} of average power` : 'Modelled power'} from {Math.round(slice.actualShare * 100)}% of reported gas.{' '}
-            {slice.ventedKg > 0 ? `Only ${fmtKg(slice.ventedKg)} of this slice is published as vented.` : ''}
-          </p>
+          <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-5">
+            <div className="text-xs uppercase tracking-wider text-gray-400">The data ceiling</div>
+            <div className="mt-1 text-2xl font-bold text-white">{ventedSites != null ? ventedSites.toLocaleString('en-CA') : '—'} sites</div>
+            <div className="text-sm text-[#5BC0BE]">publish a vented split{ventedKg != null ? ` · ${fmtKg(ventedKg)}` : ''}</div>
+            <p className="mt-3 text-xs leading-relaxed text-gray-400">
+              That is the gas ECCC itself marks as released, not burned — the whole published vented column for Canada.{ventedKw != null ? ` Modelled generator capacity: ~${fmtMw(ventedKw)}.` : ''} The other 1,547 sites have no published split and we make no claim about them.
+            </p>
+          </div>
         </div>
 
-        <div className="rounded-2xl border border-[#FF8C00]/40 bg-[#FF8C00]/10 p-5">
-          <div className="text-xs uppercase tracking-wider text-[#FF8C00]">The first pilot</div>
-          <div className="mt-1 text-2xl font-bold text-white">1 site</div>
-          <div className="text-sm text-[#FF8C00]">{PILOT.name}</div>
-          <p className="mt-3 text-xs leading-relaxed text-gray-300">
-            {PILOT.source}: {PILOT.ventedKgDay.toLocaleString('en-CA')} kg/day marked vented of {PILOT.reportedKgDay.toLocaleString('en-CA')} kg/day reported.
-            {' '}~{fmtMw(pilotKw)} → {pilotAsics.toLocaleString('en-CA')} S21 XP miners → {pilotBtcYear != null ? `≈${pilotBtcYear.toFixed(0)} BTC/yr gross at today's network rate.` : 'bitcoin figure loads from mempool.space.'}
-          </p>
+        {/* Rung 2 */}
+        <div className="relative md:mt-4">
+          <div className="mb-3 flex items-center gap-2.5" aria-hidden>
+            <span className="h-2.5 w-2.5 shrink-0 rounded-full border border-[#5BC0BE]/50 bg-[#5BC0BE]/40" />
+            <span className="h-px flex-1 bg-gradient-to-r from-[#5BC0BE]/30 to-[#5BC0BE]/10" />
+          </div>
+          <div className="rounded-2xl border border-[#5BC0BE]/30 bg-[#5BC0BE]/5 p-5">
+            <div className="text-xs uppercase tracking-wider text-gray-400">The expansion</div>
+            <div className="mt-1 text-2xl font-bold text-white">{slice.sites > 0 ? `${slice.sites} sites` : '—'}</div>
+            <div className="text-sm text-[#5BC0BE]">
+              hold the top 10% of reported methane{slice.kg > 0 ? ` · ${fmtKg(slice.kg)}` : ''}
+            </div>
+            <p className="mt-3 text-xs leading-relaxed text-gray-400">
+              {sliceKw != null ? `~${fmtMw(sliceKw)} of average power` : 'Modelled power'} from {Math.round(slice.actualShare * 100)}% of reported gas.{' '}
+              {slice.ventedKg > 0 ? `Only ${fmtKg(slice.ventedKg)} of this slice is published as vented.` : ''}
+            </p>
+          </div>
+        </div>
+
+        {/* Rung 3 */}
+        <div className="relative md:mt-8">
+          <div className="mb-3 flex items-center gap-2.5" aria-hidden>
+            <span className="h-2.5 w-2.5 shrink-0 rounded-full border border-[#FF8C00]/50 bg-[#FF8C00]/40" />
+            <span className="h-px flex-1 bg-gradient-to-r from-[#FF8C00]/40 to-transparent" />
+          </div>
+          <div className="rounded-2xl border border-[#FF8C00]/40 bg-[#FF8C00]/10 p-5">
+            <div className="text-xs uppercase tracking-wider text-[#FF8C00]">The first pilot</div>
+            <div className="mt-1 text-2xl font-bold text-white">1 site</div>
+            <div className="text-sm text-[#FF8C00]">{PILOT.name}</div>
+            <p className="mt-3 text-xs leading-relaxed text-gray-300">
+              {PILOT.source}: {PILOT.ventedKgDay.toLocaleString('en-CA')} kg/day marked vented of {PILOT.reportedKgDay.toLocaleString('en-CA')} kg/day reported.
+              {' '}~{fmtMw(pilotKw)} → {pilotAsics.toLocaleString('en-CA')} S21 XP miners → {pilotBtcYear != null ? `≈${pilotBtcYear.toFixed(0)} BTC/yr gross at today's network rate.` : 'bitcoin figure loads from mempool.space.'}
+            </p>
+          </div>
         </div>
       </div>
 

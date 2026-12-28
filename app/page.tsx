@@ -159,11 +159,11 @@ export default function LandingPage() {
           ) : null}
         </div>
 
-        <h1 className="text-6xl md:text-7xl font-bold tracking-tighter mb-6">
+        <h1 className="text-[2.5rem] leading-[1.05] sm:text-6xl md:text-7xl font-bold tracking-tighter mb-6">
           {t('heroTitle1')}<br />
           <span className="text-[#FF8C00]">{t('heroTitle2')}</span>
         </h1>
-        <p className="max-w-2xl mx-auto text-2xl text-gray-300 mb-10">
+        <p className="max-w-2xl mx-auto text-lg sm:text-2xl text-gray-300 mb-10">
           {tf(locale, 'heroSubtitle', {
             count: siteCount.toLocaleString(),
             plants: OFFICIAL_PLANT_COUNT.toLocaleString(),
@@ -435,10 +435,17 @@ export default function LandingPage() {
         </div>
         <div className="grid md:grid-cols-3 gap-4">
           {[
-            "“For the first time the economics actually work without subsidies.” — the operator view",
-            "“The data was always there. Someone finally made it feel alive and urgent.” — the climate-tech view",
-            "“This isn’t theory for our communities. It’s new revenue from something that used to cost us.” — the landholder view",
-          ].map((q,i) => <div key={i} className="glass p-6 rounded-3xl text-sm border border-white/10">{q}</div>)}
+            { role: "operator", q: "“For the first time the economics actually work without subsidies.”" },
+            { role: "climate-tech", q: "“The data was always there. Someone finally made it feel alive and urgent.”" },
+            { role: "landholder", q: "“This isn’t theory for our communities. It’s new revenue from something that used to cost us.”" },
+          ].map((item, i) => (
+            <figure key={i} className="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+              <span className="inline-block rounded-full border border-white/10 bg-black/20 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-widest text-gray-500">
+                Illustrative · {item.role} view
+              </span>
+              <blockquote className="mt-3 text-sm leading-relaxed text-gray-300">{item.q}</blockquote>
+            </figure>
+          ))}
         </div>
         <p className="text-center text-xs text-gray-500 mt-4" data-testid="voices-disclosure">
           Illustrative voices — the three perspectives this project is built around, not attributed endorsements. No pilot is running yet and no operator has endorsed this site.

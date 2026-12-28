@@ -231,7 +231,7 @@ export const CAPITAL_DIRECTORY: CapitalProgramEntry[] = [
     ticketRange: '15% transferable royalty credit on eligible value-added gas infrastructure',
     matchOrRate: '15% of eligible capital expenditures',
     qualifyingScope: 'Applies to associated-gas gathering, flare-gas power generation, and value-added methane commercialization across 280 mapped SK sites.',
-    url: 'https://www.saskatchewan.ca/business/investment-and-economic-development/business-incentives/oil-and-gas-processing-investment-incentive',
+    url: 'https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/oil-and-gas/oil-and-gas-incentives-crown-royalties-and-taxes/oil-and-gas-processing-investment-incentive',
   },
 
   // UNITED STATES & CROSS-BORDER
