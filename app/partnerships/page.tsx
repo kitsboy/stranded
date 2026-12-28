@@ -36,7 +36,7 @@ export default function PartnershipsPage() {
           data-testid="partnerships-hero-stat"
         >
           <div>
-            <div className="text-label uppercase tracking-wider text-gray-400">Verified portfolio (live-stats)</div>
+            <div className="text-label uppercase tracking-wider text-gray-400">Portfolio (live-stats)</div>
             <div className="text-5xl font-bold text-[#FF8C00] tabular-nums">{liveStats.siteCount.toLocaleString('en-CA')}</div>
             <div className="text-sm text-gray-400">stranded methane sites · {liveStats.provinceCount} provinces</div>
           </div>

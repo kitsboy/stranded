@@ -136,6 +136,18 @@ share). One tightening applied: `fetchNetworkWindow` now uses the **difficulty-i
 denominator, matching `scripts/generate-live-stats.js` and removing the last ~1.7% optimistic bias
 (S21 XP 15,209 → 14,942 sats/day). The caption now says "current difficulty implies about X exahash".
 
+**Rosa's source verification (t_0ad74296):** every programme URL re-hit live 2026-12-28; CETA confirmed as a
+trade agreement (EC Canada page); Canada's Horizon Europe Pillar II association confirmed (3 July 2024) and
+Canadian entities **can lead** a Cluster 5 consortium; 2024 is still the newest ECCC filing year (2025 expected
+~mid-2027); 2,588 with reported CH₄ / 675 high-confidence re-computed from the GeoJSON (675 = confidence flag
+high ∧ emission > 0). Applied from her flags: "high-confidence" no longer called "verified" anywhere (home
+tooltip, partnerships stat, education modal); FNCEBF "C$500K+" → "C$500K max per applicant" + agency updated
+(Ministry of Energy and Climate Solutions); LCEF match 40%–75% → 25%–40% (Indigenous up to 75%); CleanBC
+ticket/match made call-dependent and the OBPS-regulated-applicant requirement stated; SIF Net Zero Accelerator
+intake-check note added; capital directory now carries a "figures as quoted on 2026-12-28, confirm with the
+programme officer" line. Not yet applied (needs a primary doc): ERA $15M ticket vs active methane program
+$2M/parent, Eurostars C$600K cap, ITC C$17.8B Budget attribution, FCM ticket figures.
+
 Still open (next pass, not done here): the `docs/Marketing` roadmap/mission copies still carry some
 "CETA" framing (the served `public/docs` copies were corrected). The two EU funding PDFs were checked
 with `pdftotext` and contain no CETA claim, so they need no rebuild.

@@ -78,7 +78,7 @@ npm run verify       # Full pipeline check
 *Safe Harbour · Part of the [Give A Bit](https://giveabit.io) family.*
 
 <!-- LIVE-STATS:START -->
-> **Auto-synced** from `data/stranded-sites-REAL.geojson` on 2026-12-28T18:20:58.353Z
+> **Auto-synced** from `data/stranded-sites-REAL.geojson` on 2026-12-28T18:28:27.919Z
 
 | Metric | Value |
 |--------|-------|

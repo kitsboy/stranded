@@ -38,7 +38,7 @@ type Program = {
 // Caps and match rates are indicative — confirm each with the programme officer.
 const PROGRAMS: Program[] = [
   { id: 'itc', name: 'Clean Technology Investment Tax Credit (30%, refundable)', max: 20_000_000, match: 0.30, provinces: ['All'], orgs: ['sme', 'municipal', 'indigenous', 'research'], indigenousBonus: 0, energy: ['gas', 'ch4', 'renew', 'ccs', 'hybrid'], talentFriendly: true, carbonFriendly: true },
-  { id: 'lcef', name: 'Low Carbon Economy Fund (LCEF)', max: 25_000_000, match: 0.40, provinces: ['All'], orgs: ['municipal', 'indigenous', 'sme'], indigenousBonus: 10, energy: ['gas', 'ch4', 'renew'], talentFriendly: true, carbonFriendly: true },
+  { id: 'lcef', name: 'Low Carbon Economy Fund (LCEF) — 25–40%, Indigenous up to 75%', max: 25_000_000, match: 0.40, provinces: ['All'], orgs: ['municipal', 'indigenous', 'sme'], indigenousBonus: 10, energy: ['gas', 'ch4', 'renew'], talentFriendly: true, carbonFriendly: true },
   { id: 'era', name: 'Emissions Reduction Alberta (ERA)', max: 15_000_000, match: 0.50, provinces: ['Alberta'], orgs: ['sme', 'municipal'], indigenousBonus: 8, energy: ['gas', 'ch4', 'ccs', 'hybrid'], talentFriendly: true, carbonFriendly: true },
   { id: 'cleanbc', name: 'CleanBC Industry Fund', max: 10_000_000, match: 0.25, provinces: ['British Columbia'], orgs: ['sme', 'municipal'], indigenousBonus: 5, energy: ['gas', 'ch4', 'ccs', 'hybrid'], talentFriendly: true, carbonFriendly: true },
   { id: 'sif', name: 'Strategic Innovation Fund — Net Zero Accelerator', max: 100_000_000, match: 0.33, provinces: ['All'], orgs: ['sme', 'research'], indigenousBonus: 0, energy: ['gas', 'ch4', 'ccs', 'hybrid'], talentFriendly: true, carbonFriendly: true },

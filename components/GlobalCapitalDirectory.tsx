@@ -157,6 +157,9 @@ export default function GlobalCapitalDirectory() {
           <p className="mt-1 max-w-3xl text-sm text-gray-300">
             Every major funding pool across Canada (Federal, Alberta TIER/ERA, CleanBC, Ontario/Saskatchewan), the United States, and the European Union — with direct links to the official administering agency and an <strong>honest scope note</strong> separating upstream methane-capture power equipment (eligible for grants/ITCs) from ASIC compute servers.
           </p>
+          <p className="mt-2 max-w-3xl text-xs text-gray-500">
+            Pool sizes, ticket ranges and match rates are as the programme&apos;s own page quoted them when checked on 2026-12-28 — they change per call and several programmes are closed to new applicants between rounds. Confirm the current intake and figures with the programme officer before relying on them. Links point to the official page.
+          </p>
         </div>
 
         {/* Upgrade #27: 1-Click Data Room Bundle Export */}

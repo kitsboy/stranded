@@ -215,7 +215,7 @@ export default function LandingPage() {
       <div className="border-y border-white/10 bg-black/20">
         <div className="max-w-5xl mx-auto px-6 py-8 grid grid-cols-2 md:grid-cols-5 gap-4 text-center">
           <div className="group rounded-2xl border border-[#5BC0BE]/20 bg-gradient-to-b from-[#5BC0BE]/10 to-transparent px-3 py-5 transition-all hover:border-[#5BC0BE]/50 hover:shadow-[0_0_24px_-4px_rgba(91,192,190,0.35)]"
-            data-tip-title="Mapped sites — honest split" data-tip={`${siteCount.toLocaleString()} locations mapped from public ECCC data, of which ${(stats?.withReportedCh4 ?? 2588).toLocaleString()} carry a reported CH₄ figure and ${(stats?.highConfidenceWithEmission ?? 675).toLocaleString()} are high-confidence and emission-bearing. "Verified" is used only for that high-confidence set.`}>
+            data-tip-title="Mapped sites — honest split" data-tip={`${siteCount.toLocaleString()} locations mapped from public ECCC data, of which ${(stats?.withReportedCh4 ?? 2588).toLocaleString()} carry a reported CH₄ figure and ${(stats?.highConfidenceWithEmission ?? 675).toLocaleString()} are flagged high-confidence. High-confidence is a data-quality flag on the ECCC filing record (complete, recent), not a field measurement — we do not call any site verified.`}>
             <div className="text-4xl font-semibold text-[#FF8C00] tabular-nums">
               <CountUp value={siteCount} />
             </div>

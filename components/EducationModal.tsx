@@ -59,7 +59,7 @@ export default function EducationModal() {
             <ul className="space-y-2 text-gray-400">
               <li className="flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-[#FF8C00]"></span>
-                <span>Orange dots = Verified stranded gas sites</span>
+                <span>Orange dots = High-confidence stranded gas sites</span>
               </li>
               <li className="flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-gray-500"></span>

@@ -50,7 +50,7 @@ export function homeKpiItems(stats: LiveStats, btcUsd: number): HomeKpiItem[] {
       sub: `${(stats.withReportedCh4 ?? 2588).toLocaleString()} with reported CH₄ · ${(stats.highConfidenceWithEmission ?? 675).toLocaleString()} high-confidence`,
       href: '/sites',
       tipTitle: 'Mapped sites — honest split',
-      tip: `${stats.siteCount.toLocaleString()} locations mapped from ECCC open data, of which ${(stats.withReportedCh4 ?? 2588).toLocaleString()} carry a reported CH₄ figure and ${(stats.highConfidenceWithEmission ?? 675).toLocaleString()} are high-confidence and emission-bearing. "Verified" is only used for that high-confidence set, never the whole file.`,
+      tip: `${stats.siteCount.toLocaleString()} locations mapped from ECCC open data, of which ${(stats.withReportedCh4 ?? 2588).toLocaleString()} carry a reported CH₄ figure and ${(stats.highConfidenceWithEmission ?? 675).toLocaleString()} are flagged high-confidence. High-confidence is a data-quality flag on the ECCC filing record (complete, recent), not a field measurement — we do not call any site verified.`,
     },
     {
       key: 'emissions',
