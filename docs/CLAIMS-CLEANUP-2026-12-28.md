@@ -148,9 +148,9 @@ intake-check note added; capital directory now carries a "figures as quoted on 2
 programme officer" line. Not yet applied (needs a primary doc): ERA $15M ticket vs active methane program
 $2M/parent, Eurostars C$600K cap, ITC C$17.8B Budget attribution, FCM ticket figures.
 
-Still open (next pass, not done here): the `docs/Marketing` roadmap/mission copies still carry some
-"CETA" framing (the served `public/docs` copies were corrected). The two EU funding PDFs were checked
-with `pdftotext` and contain no CETA claim, so they need no rebuild.
+Still open (next pass, not done here): none on the CETA family — the `docs/Marketing` roadmap/mission source
+copies were corrected too (commit 5de48d0). The two EU funding PDFs were checked with `pdftotext` and contain
+no CETA claim, so they need no rebuild.
 
 ## What was intentionally NOT changed
 

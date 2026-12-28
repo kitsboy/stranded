@@ -10,7 +10,7 @@
 
 ---
 
-![Four Capital Streams — Canadian, CETA/European, Bitcoin-Native, Traditional PE flowing into projects](/images/10-capital-streams.jpg)
+![Four Capital Streams — Canadian, European, Bitcoin-Native, Traditional PE flowing into projects](/images/10-capital-streams.jpg)
 
 *Multiple aligned pathways. Optionality is a feature, not a risk.*
 
@@ -38,7 +38,7 @@ A world where:
 
 - Canada is globally known as the leader in stranded energy intelligence and project origination—attracting operators, capital, and talent from around the world.
 
-- Capital flows efficiently from Canadian federal and provincial programs, European green finance (via CETA), Bitcoin-native sources, and traditional infrastructure investors into verified opportunities—regardless of denomination (BTC, EUR, CAD, USD).
+- Capital flows efficiently from Canadian federal and provincial programs, European programmes (Horizon Europe and EU funding — call-based), Bitcoin-native sources, and traditional infrastructure investors into verified opportunities—regardless of denomination (BTC, EUR, CAD, USD).
 
 - Communities, landowners, and First Nations understand the energy and capital potential on their lands and capture meaningful, sustainable revenue from it.
 
@@ -95,7 +95,7 @@ Friction between opportunities and the capital that should fund them. Friction b
 We are obsessed with identifying and removing this friction through:
 - Better data architecture and querying
 - Honest, transparent modeling that saves time and builds trust
-- Mapping of funding mechanisms (federal, provincial, CETA, Bitcoin-native, traditional)
+- Mapping of funding mechanisms (federal, provincial, EU programmes, Bitcoin-native, traditional)
 - Structuring intelligence that shows project developers the clearest path to capital
 
 ---
@@ -184,7 +184,7 @@ Unlike consulting reports or opaque pitch decks, we give you:
 - Transparent, inspectable data
 - Honest economics with realistic assumptions
 - Portfolio-level visibility
-- Direct visibility into funding options (grants, tax credits, CETA, etc.)
+- Direct visibility into funding options (grants, tax credits, EU programmes, etc.)
 
 ### For Governments & Policymakers
 Stranded is **the intelligence platform** that shows you what's possible in your jurisdiction and helps you design policies and incentives that attract capital.
