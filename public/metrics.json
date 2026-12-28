@@ -2,15 +2,15 @@
   "schema": "gab.product-metrics.v1",
   "productId": "stranded",
   "name": "Stranded",
-  "updatedAt": "2026-12-28T18:55:41.494Z",
+  "updatedAt": "2026-12-28T18:56:44.725Z",
   "window": {
     "label": "all",
     "from": "2025-01-01T00:00:00Z",
-    "to": "2026-12-28T18:55:41.494Z"
+    "to": "2026-12-28T18:56:44.725Z"
   },
   "health": {
     "status": "green",
-    "message": "Build-refreshed on 2026-12-28T18:55:41.494Z (commit af15f13) from public/data/live-stats.json — dataset KPIs (sites mapped, province mix) regenerate on every deploy; curated KPIs (Bitcoin-potential sites, generator catalog, education articles) refresh by hand. No live uptime probe on this static origin, so uptimePct24h/latencyMs are omitted rather than reported as null.",
+    "message": "Build-refreshed on 2026-12-28T18:56:44.725Z (commit e061bd2) from public/data/live-stats.json — dataset KPIs (sites mapped, province mix) regenerate on every deploy; curated KPIs (Bitcoin-potential sites, generator catalog, education articles) refresh by hand. No live uptime probe on this static origin, so uptimePct24h/latencyMs are omitted rather than reported as null.",
     "dependencies": [
       {
         "id": "site-dataset",
@@ -231,8 +231,8 @@
     },
     "note": "Origin /metrics.json for HQ. Dataset KPIs are regenerated at build from public/data/live-stats.json (see raw.buildRefreshed); curated values are hand-maintained. Visitor analytics need public Umami (analytics.giveabit.io → THOR:3002).",
     "buildRefreshed": {
-      "generatedAt": "2026-12-28T18:55:41.494Z",
-      "commit": "af15f1368311e754f989ac182776a5af7c13066c",
+      "generatedAt": "2026-12-28T18:56:44.725Z",
+      "commit": "e061bd28c118c7a6179ddfa404776ca9119af761",
       "version": "2.19.0",
       "source": "public/data/live-stats.json (scripts/generate-live-stats.js on prebuild)",
       "refreshedKeys": [

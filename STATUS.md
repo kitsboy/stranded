@@ -54,7 +54,7 @@ npm run deploy:check   # optional post-deploy
 | `docs/DEPLOYMENT.md` | Deploy truth |
 
 <!-- LIVE-STATS:START -->
-> **Auto-synced** from `data/stranded-sites-REAL.geojson` on 2026-12-28T18:28:27.919Z
+> **Auto-synced** from `data/stranded-sites-REAL.geojson` on 2026-12-28T18:56:44.725Z
 
 | Metric | Value |
 |--------|-------|

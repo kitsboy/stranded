@@ -136,7 +136,7 @@ export default function LandingPage() {
     <div className="min-h-[calc(100vh-3.5rem)] bg-[var(--bg-dark)] text-white overflow-x-hidden">
       <JsonLd data={homeJsonLd} />
       {/* Hero */}
-      <div className="hero-mesh max-w-5xl mx-auto px-6 pt-16 pb-12 text-center">
+      <div className="hero-mesh max-w-5xl mx-auto px-6 pt-16 pb-12 text-center flex flex-col justify-center min-h-[calc(100vh-3.5rem)] supports-[height:100svh]:min-h-[calc(100svh-3.5rem)]">
         <HeroBadge {...heroBadgeProps}>
           {t('heroBadge')}
         </HeroBadge>

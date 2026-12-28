@@ -162,7 +162,11 @@ button:focus-visible,
 .hero-mesh::before {
   content: '';
   position: absolute;
-  inset: 0;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
   z-index: -1;
   pointer-events: none;
   background:
@@ -185,17 +189,16 @@ button:focus-visible,
   }
 }
 
-.hero-mesh {
-  overflow: hidden;
-}
-
+/* The mesh box is a centred max-w-5xl column, so left:50% + translate(-50%)
+   is the viewport centre; 100vw then spans edge to edge. The page wrapper
+   carries overflow-x-hidden, so no horizontal scrollbar appears. */
 .hero-mesh::after {
   content: '';
   position: absolute;
   top: -4%;
   bottom: -4%;
   left: 50%;
-  width: 106vw;
+  width: 100vw;
   transform: translate3d(-50%, 0, 0) scale(1);
   z-index: -1;
   pointer-events: none;
