@@ -2,8 +2,10 @@
 
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
+import { motion, useReducedMotion } from 'framer-motion'
 import Breadcrumbs from '@/components/Breadcrumbs'
 import type { LiveStats } from '@/types/live-stats'
+import { ease, dur } from '@/lib/motion'
 
 const ASIC_EFFICIENCY = [
   { model: 'Antminer S21 XP', hashrate: '300 TH/s', power: '4050 W', efficiency: '13.5 J/TH', vendor: 'Bitmain' },
@@ -22,6 +24,25 @@ export default function BenchmarksPage() {
   const [stats, setStats] = useState<LiveStats | null>(null)
   const [loadMs, setLoadMs] = useState<number | null>(null)
 
+  // Token-driven staggered reveal — one per page, below the LCP. Uses the
+  // shared ease-out-expo curve + dur.base from lib/motion. Reduced motion
+  // renders directly at the END state (opacity 1, y 0) with no travel:
+  // initial={false} + whileInView omit under reduce, and `show` always pins
+  // y:0 so a stale SSR baked y:14 can never persist. `useReducedMotion()`
+  // reads false on first render, so rely on the explicit gates below, not on
+  // the variant object alone.
+  const reduce = useReducedMotion()
+  const metricGrid = {
+    hidden: { opacity: 1, y: 0 },
+    show: { transition: { staggerChildren: reduce ? 0 : 0.07 } },
+  }
+  const metricItem = {
+    hidden: reduce ? { opacity: 1, y: 0 } : { opacity: 0, y: 14 },
+    show: reduce
+      ? { opacity: 1, y: 0 }
+      : { opacity: 1, y: 0, transition: { duration: dur.base, ease: ease.out } },
+  }
+
   useEffect(() => {
     const t0 = performance.now()
     fetch('/data/live-stats.json')
@@ -35,7 +56,14 @@ export default function BenchmarksPage() {
       <h1 className="text-4xl font-bold tracking-tighter mb-2">Performance Benchmarks</h1>
       <p className="text-gray-400 mb-8">Static export targets — measured on this device.</p>
 
-      <div className="grid md:grid-cols-2 gap-4 mb-10">
+      <motion.div
+        className="grid md:grid-cols-2 gap-4 mb-10"
+        variants={metricGrid}
+        initial={reduce ? false : 'hidden'}
+        animate={reduce ? 'show' : undefined}
+        whileInView={reduce ? undefined : 'show'}
+        viewport={{ once: true, margin: '-40px' }}
+      >
         {[
           { label: 'live-stats.json fetch', value: loadMs != null ? `${loadMs} ms` : '…' },
           { label: 'Build routes', value: stats ? '16+ static pages' : '…' },
@@ -44,12 +72,16 @@ export default function BenchmarksPage() {
           { label: 'PWA cache', value: 'Service worker v3 + IndexedDB' },
           { label: 'Map render mode', value: 'Native cluster @ 180+ pins' },
         ].map(row => (
-          <div key={row.label} className="p-4 rounded-xl border border-white/10">
+          <motion.div
+            key={row.label}
+            variants={metricItem}
+            className="p-4 rounded-xl border border-white/10"
+          >
             <div className="text-label uppercase text-gray-400">{row.label}</div>
             <div className="text-xl font-mono mt-1 text-[#5BC0BE]">{row.value}</div>
-          </div>
+          </motion.div>
         ))}
-      </div>
+      </motion.div>
 
       {stats?.topSites?.length ? (
         <>
