@@ -181,11 +181,21 @@ normalise_stats() { # stdin = live-stats json. Blanks the build-clock and
                     # and the CF build can be compared on DATA alone.
                     # (Provenance is checked explicitly by the identity gate —
                     # blanking it here keeps this diff a data diff.)
+  # The network-rate block is read live from mempool.space at build time with an
+  # 8s timeout (scripts/generate-live-stats.js). That source is NOT reachable
+  # from every builder: Cloudflare Pages falls back to the labelled reference
+  # constant while GitHub Actions / a laptop gets the difficulty-implied rate,
+  # so a byte-diff of these four fields compared two builders' egress, not two
+  # commits. Every other payload field still has to match exactly.
   sed -E \
     -e 's/("generatedAt": *")[^"]*(")/\1<timestamp>\2/' \
     -e 's/("buildId": *")[^"]*(")/\1<id>\2/' \
     -e 's/("commit": *")[^"]*(")/\1<sha>\2/' \
-    -e 's/("commitShort": *")[^"]*(")/\1<sha>\2/'
+    -e 's/("commitShort": *")[^"]*(")/\1<sha>\2/' \
+    -e 's/("networkBtcPerThDay": *)[0-9.eE+-]+/\1<live-rate>/' \
+    -e 's/("networkBasis": *")[^"]*(")/\1<live-basis>\2/' \
+    -e 's/("annualBtcNetwork": *)[0-9.eE+-]+/\1<live-derived>/' \
+    -e 's/("annualRevenueUsdNetwork": *)[0-9.eE+-]+/\1<live-derived>/'
 }
 
 sha_matches() { # $1 = live sha, $2 = expected sha. true if equal or one is a
