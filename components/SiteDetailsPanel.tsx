@@ -739,7 +739,7 @@ export default function SiteDetailsPanel({
 
   // ---- Mobile & Desktop sections (tabbed cockpit everywhere for instant scan) -----
   /** Overview / Build / Financials / Evidence exist in both phone sheet and docked desktop panel. */
-  const sectionsEnabled = !compact
+  const sectionsEnabled = sheet
   /**
    * Two jobs in one class string:
    *   - `site-section-<id>` is a permanent marker, so a test (or an audit) can
