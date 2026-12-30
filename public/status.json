@@ -1,10 +1,10 @@
 {
   "status": "operational",
   "service": "stranded.giveabit.io",
-  "version": "2.19.0",
-  "buildId": "20261228185644",
-  "commit": "e061bd28c118c7a6179ddfa404776ca9119af761",
-  "commitShort": "e061bd2",
+  "version": "2.20.0",
+  "buildId": "20261230051323",
+  "commit": "d886d8605c27a9a34a23e813de2f7b25010b1fcd",
+  "commitShort": "d886d86",
   "siteCount": 2611,
-  "generatedAt": "2026-12-28T18:56:44.725Z"
+  "generatedAt": "2026-12-30T05:13:23.122Z"
 }

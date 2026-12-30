@@ -97,7 +97,7 @@ Future: Deploy to https://stranded.giveabit.io (Cloudflare Pages from this GitHu
 Built with love for the orange pill and the blue planet.
 
 <!-- LIVE-STATS:START -->
-> **Auto-synced** from `data/stranded-sites-REAL.geojson` on 2026-12-28T18:56:44.725Z
+> **Auto-synced** from `data/stranded-sites-REAL.geojson` on 2026-12-30T05:13:23.122Z
 
 | Metric | Value |
 |--------|-------|
