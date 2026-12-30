@@ -52,9 +52,10 @@ function defaultBuild(site: EnrichedSite): FleetTemplate {
   }
 }
 
-export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
+export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const sites = loadAllSites()
-  const site = findSite(params.id, sites)
+  const { id } = await params
+  const site = findSite(id, sites)
   if (!site) return { title: 'Site not found | Stranded' }
   const name = site.properties.name || site.id
   return {
@@ -68,9 +69,10 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   }
 }
 
-export default function PublicSitePage({ params }: { params: Params }) {
+export default async function PublicSitePage({ params }: { params: Promise<Params> }) {
   const sites = loadAllSites()
-  const site = findSite(params.id, sites)
+  const { id } = await params
+  const site = findSite(id, sites)
   if (!site) {
     return (
       <main className="min-h-screen bg-slate-950 text-white flex items-center justify-center p-6">

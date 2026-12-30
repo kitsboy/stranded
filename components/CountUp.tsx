@@ -24,8 +24,8 @@ export default function CountUp({
   className = '',
 }: CountUpProps) {
   const [display, setDisplay] = useState(0)
-  const frameRef = useRef<number>()
-  const startRef = useRef<number>()
+  const frameRef = useRef<number | undefined>(undefined)
+  const startRef = useRef<number | undefined>(undefined)
 
   useEffect(() => {
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
