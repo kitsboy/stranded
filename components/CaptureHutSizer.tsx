@@ -400,7 +400,7 @@ export default function CaptureHutSizer() {
           </div>
           <div className="grid grid-cols-2 gap-3 text-xs">
             <div className="rounded-xl border border-[#34D399]/30 bg-[#34D399]/5 p-3">
-              <div className="text-[10px] uppercase text-[#34D399] font-semibold">Live Network Rate</div>
+              <div className="text-[11px] uppercase text-[#34D399] font-semibold">Live Network Rate</div>
               <div className="mt-1 text-lg font-bold font-mono text-white">
                 {(summary.dailyBtcNetwork * 365).toFixed(2)} BTC/yr
               </div>
@@ -413,7 +413,7 @@ export default function CaptureHutSizer() {
             </div>
 
             <div className="rounded-xl border border-[#FF8C00]/30 bg-[#FF8C00]/5 p-3">
-              <div className="text-[10px] uppercase text-[#FF8C00] font-semibold">Optimistic Scenario</div>
+              <div className="text-[11px] uppercase text-[#FF8C00] font-semibold">Optimistic Scenario</div>
               <div className="mt-1 text-lg font-bold font-mono text-white">
                 {(summary.dailyBtcOptimistic * 365).toFixed(2)} BTC/yr
               </div>
@@ -456,7 +456,7 @@ export default function CaptureHutSizer() {
               </div>
             </div>
           </div>
-          <div className="mt-2 pt-2 border-t border-white/10 text-[10px] text-gray-500 flex items-center justify-between">
+          <div className="mt-2 pt-2 border-t border-white/10 text-[11px] text-gray-500 flex items-center justify-between">
             <span>Vendor-neutral screening estimates.</span>
             <Globe2 size={12} />
           </div>
@@ -481,13 +481,13 @@ export default function CaptureHutSizer() {
             <span>Engineering Schematic: {summary.bom.hutSpec.name} ({summary.bom.hutSpec.footprint})</span>
             <span className="font-mono text-[11px] text-gray-400">{summary.bom.hutSpec.coolingLabel}</span>
           </div>
-          <svg viewBox="0 0 560 150" className="w-full h-36 rounded-xl bg-[#09101d] border border-white/10" role="img" aria-label="Capture hut and gas train engineering schematic">
+          <div className="overflow-x-auto"><svg viewBox="0 0 560 150" className="w-full h-36 min-w-[560px] sm:min-w-0 rounded-xl bg-[#09101d] border border-white/10" role="img" aria-label="Capture hut and gas train engineering schematic">
             {/* Gas Scrubber Skid */}
-            <rect x="12" y="34" width="92" height="82" rx="8" fill="#1e293b" stroke="#f59e0b" strokeWidth="1.5" />
-            <text x="58" y="58" textAnchor="middle" fill="#f59e0b" fontSize="9" fontWeight="bold">GAS SCRUBBER</text>
-            <text x="58" y="73" textAnchor="middle" fill="#cbd5e1" fontSize="8">H₂S: {h2sPpm} ppm</text>
-            <text x="58" y="87" textAnchor="middle" fill="#94a3b8" fontSize="8">CH₄: {ch4Pct}%</text>
-            <text x="58" y="102" textAnchor="middle" fill="#34d399" fontSize="8">Knockout + Dryer</text>
+            <rect x="8" y="34" width="100" height="82" rx="8" fill="#1e293b" stroke="#f59e0b" strokeWidth="1.5" />
+            <text x="58" y="58" textAnchor="middle" fill="#f59e0b" fontSize="11" fontWeight="bold">GAS SCRUBBER</text>
+            <text x="58" y="73" textAnchor="middle" fill="#cbd5e1" fontSize="11">H₂S: {h2sPpm} ppm</text>
+            <text x="58" y="87" textAnchor="middle" fill="#94a3b8" fontSize="11">CH₄: {ch4Pct}%</text>
+            <text x="58" y="102" textAnchor="middle" fill="#34d399" fontSize="11">Knockout + Dryer</text>
 
             {/* Arrow 1 */}
             <line x1="104" y1="75" x2="132" y2="75" stroke="#FF8C00" strokeWidth="2" />
@@ -495,11 +495,11 @@ export default function CaptureHutSizer() {
 
             {/* Reciprocating Generator */}
             <rect x="142" y="26" width="130" height="98" rx="8" fill="#1e293b" stroke="#FF8C00" strokeWidth="1.8" />
-            <text x="207" y="48" textAnchor="middle" fill="#FF8C00" fontSize="9" fontWeight="bold">{summary.gensetUnits}× {genset.name.toUpperCase().slice(0, 14)}</text>
-            <text x="207" y="64" textAnchor="middle" fill="#ffffff" fontSize="10" fontWeight="bold">{summary.effectiveKw.toLocaleString()} kWe Continuous</text>
-            <text x="207" y="80" textAnchor="middle" fill="#94a3b8" fontSize="8">480V / 600V CSA Switchgear</text>
-            <text x="207" y="96" textAnchor="middle" fill="#fb923c" fontSize="8">+{summary.engineJacketThermalKw} kWth Jacket Heat</text>
-            <text x="207" y="111" textAnchor="middle" fill="#34d399" fontSize="8">~98% CH₄ Destruction</text>
+            <text x="207" y="48" textAnchor="middle" fill="#FF8C00" fontSize="11" fontWeight="bold">{summary.gensetUnits}× {genset.name.toUpperCase().slice(0, 14)}</text>
+            <text x="207" y="64" textAnchor="middle" fill="#ffffff" fontSize="11" fontWeight="bold">{summary.effectiveKw.toLocaleString()} kWe Continuous</text>
+            <text x="207" y="80" textAnchor="middle" fill="#94a3b8" fontSize="11">480V / 600V CSA</text>
+            <text x="207" y="96" textAnchor="middle" fill="#fb923c" fontSize="11">+{summary.engineJacketThermalKw} kWth Jacket Heat</text>
+            <text x="207" y="111" textAnchor="middle" fill="#34d399" fontSize="11">~98% CH₄ Destruction</text>
 
             {/* Arrow 2 */}
             <line x1="272" y1="75" x2="300" y2="75" stroke="#5BC0BE" strokeWidth="2" />
@@ -507,20 +507,20 @@ export default function CaptureHutSizer() {
 
             {/* Modular Capture Hut Container */}
             <rect x="310" y="18" width="236" height="114" rx="10" fill="#0f172a" stroke="#5BC0BE" strokeWidth="2" />
-            <text x="428" y="38" textAnchor="middle" fill="#5BC0BE" fontSize="9" fontWeight="bold">
-              {summary.bom.hutCount}× {summary.bom.hutSpec.footprint.toUpperCase()} ({summary.bom.hutSpec.soundDbaAt15m} dBA)
+            <text x="428" y="38" textAnchor="middle" fill="#5BC0BE" fontSize="11" fontWeight="bold">
+              {summary.bom.hutCount}× {summary.bom.hutSpec.footprint.toUpperCase().replace(/ HIGH-CUBE( ISO)?$/, '')} ({summary.bom.hutSpec.soundDbaAt15m} dBA)
             </text>
             {/* ASIC Rack Visuals */}
             {[0, 1, 2, 3, 4].map(i => (
               <rect key={i} x={326 + i * 42} y="48" width="34" height="44" rx="3" fill="#1e293b" stroke="#38bdf8" strokeWidth="1" />
             ))}
-            <text x="428" y="108" textAnchor="middle" fill="#ffffff" fontSize="9" fontWeight="bold">
+            <text x="428" y="108" textAnchor="middle" fill="#ffffff" fontSize="11" fontWeight="bold">
               {summary.minerCount.toLocaleString()} × {asic.name} ({((summary.minerCount * asic.hashrate_ths) / 1000).toFixed(1)} PH/s)
             </text>
-            <text x="428" y="122" textAnchor="middle" fill="#34d399" fontSize="8">
-              Starlink Telemetry · {summary.bom.hutSpec.ambientRangeC} · +{summary.asicRecoverableThermalKw} kWth Co-Gen
+            <text x="428" y="122" textAnchor="middle" fill="#34d399" fontSize="11">
+              Starlink · {summary.bom.hutSpec.ambientRangeC} · +{summary.asicRecoverableThermalKw} kWth
             </text>
-          </svg>
+          </svg></div>
         </div>
 
         {/* Upgrade #17: Used / Refurb vs. Next-Gen ASIC Payback Matrix */}
@@ -532,7 +532,7 @@ export default function CaptureHutSizer() {
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left">
               <thead>
-                <tr className="border-b border-white/10 text-[10px] uppercase text-gray-400">
+                <tr className="border-b border-white/10 text-[11px] uppercase text-gray-400">
                   <th className="py-1.5 pr-2">ASIC Model</th>
                   <th className="py-1.5 px-2 text-right">Units</th>
                   <th className="py-1.5 px-2 text-right">Turnkey CapEx</th>
@@ -551,7 +551,7 @@ export default function CaptureHutSizer() {
                         isSel ? 'bg-[#FF8C00]/15 text-white font-semibold' : 'hover:bg-white/5 text-gray-300'
                       }`}
                     >
-                      <td className="py-1.5 pr-2">{row.name} <span className="text-[10px] text-gray-400">({row.efficiency_j_th} J/TH)</span></td>
+                      <td className="py-1.5 pr-2">{row.name} <span className="text-[11px] text-gray-400">({row.efficiency_j_th} J/TH)</span></td>
                       <td className="py-1.5 px-2 text-right font-mono">{row.count.toLocaleString()}</td>
                       <td className="py-1.5 px-2 text-right font-mono">C${(row.turnkeyCad / 1e6).toFixed(2)}M</td>
                       <td className="py-1.5 px-2 text-right font-mono text-[#5BC0BE]">{row.annualBtcOpt}</td>

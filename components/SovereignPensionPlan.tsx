@@ -212,7 +212,7 @@ export default function SovereignPensionPlan({ fullPortfolioAnnualBtc = 7079.73 
             >
               <span>{p.flag}</span>
               <span>{p.name.replace(' Bitcoin Pension (National)', '').replace(' Bitcoin Trust', '')}</span>
-              <span className={`text-[10px] ${active ? 'text-black/75' : 'text-gray-400'}`}>({p.siteCount})</span>
+              <span className={`text-[11px] ${active ? 'text-black/75' : 'text-gray-400'}`}>({p.siteCount})</span>
             </button>
           )
         })}
@@ -395,12 +395,12 @@ export default function SovereignPensionPlan({ fullPortfolioAnnualBtc = 7079.73 
             </div>
             <div className="grid grid-cols-2 gap-3 text-xs">
               <div className="rounded-xl border border-white/10 bg-white/[0.02] p-3">
-                <div className="text-[10px] uppercase text-gray-400">Share of {trust.benchmarkLabel.split('(')[0]}</div>
+                <div className="text-[11px] uppercase text-gray-400">Share of {trust.benchmarkLabel.split('(')[0]}</div>
                 <div className="text-xl font-bold font-mono text-[#5BC0BE] mt-0.5">{model.benchmarkSharePct}%</div>
                 <div className="text-[11px] text-gray-400 mt-0.5">Added from wasted methane alone</div>
               </div>
               <div className="rounded-xl border border-white/10 bg-white/[0.02] p-3">
-                <div className="text-[10px] uppercase text-gray-400">vs. Norway GPFG (C$2.3T)</div>
+                <div className="text-[11px] uppercase text-gray-400">vs. Norway GPFG (C$2.3T)</div>
                 <div className="text-xl font-bold font-mono text-[#FF8C00] mt-0.5">{model.norwayGpfgSharePct}%</div>
                 <div className="text-[11px] text-gray-400 mt-0.5">Non-dilutive Bitcoin reserve</div>
               </div>

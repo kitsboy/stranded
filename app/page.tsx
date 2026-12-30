@@ -440,7 +440,7 @@ export default function LandingPage() {
             { role: "landholder", q: "“This isn’t theory for our communities. It’s new revenue from something that used to cost us.”" },
           ].map((item, i) => (
             <figure key={i} className="rounded-2xl border border-white/10 bg-white/[0.02] p-6">
-              <span className="inline-block rounded-full border border-white/10 bg-black/20 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-widest text-gray-500">
+              <span className="inline-block rounded-full border border-white/10 bg-black/20 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-widest text-gray-500">
                 Illustrative · {item.role} view
               </span>
               <blockquote className="mt-3 text-sm leading-relaxed text-gray-300">{item.q}</blockquote>

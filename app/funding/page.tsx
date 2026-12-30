@@ -243,8 +243,8 @@ export default function FundingPage() {
             {/* Horizon Europe / EU Funding — self-evolving suite */}
             <section className="mb-10 rounded-2xl border border-[#FF8C00]/30 bg-gradient-to-r from-[#FF8C00]/10 via-transparent to-[#5BC0BE]/10 p-6 md:p-8">
               <div className="flex items-center gap-2 mb-2">
-                <span className="px-2.5 py-0.5 text-[10px] font-semibold bg-[#FF8C00] text-black rounded">HORIZON EUROPE</span>
-                <span className="text-[10px] text-gray-500 font-mono">EU · €95.5B pool · Canada associated</span>
+                <span className="px-2.5 py-0.5 text-[11px] font-semibold bg-[#FF8C00] text-black rounded">HORIZON EUROPE</span>
+                <span className="text-[11px] text-gray-500 font-mono">EU · €95.5B pool · Canada associated</span>
               </div>
               <h2 className="text-2xl font-bold tracking-tighter mb-2">The EU Funding Strategy</h2>
               <p className="text-gray-400 max-w-2xl mb-5">
@@ -255,7 +255,7 @@ export default function FundingPage() {
               <div className="grid sm:grid-cols-2 gap-4">
                 <a href="/docs/stranded-eu-funding-board-deck.pdf" download className="group rounded-2xl border border-white/15 bg-black/20 p-5 hover:border-[#FF8C00]/50 transition">
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-[10px] font-semibold text-[#FF8C00] tracking-wider">BOARD DECK · 6 SHEETS</span>
+                    <span className="text-[11px] font-semibold text-[#FF8C00] tracking-wider">BOARD DECK · 6 SHEETS</span>
                     <svg className="h-4 w-4 text-gray-400 group-hover:text-[#FF8C00]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M12 4v12m0 0l-4-4m4 4l4-4" /></svg>
                   </div>
                   <div className="font-semibold mb-1">EU Funding Board Deck</div>
@@ -263,14 +263,14 @@ export default function FundingPage() {
                 </a>
                 <a href="/docs/stranded-eu-consortium-outreach-brief.pdf" download className="group rounded-2xl border border-white/15 bg-black/20 p-5 hover:border-[#5BC0BE]/50 transition">
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-[10px] font-semibold text-[#5BC0BE] tracking-wider">PARTNER BRIEF · 1 PAGE</span>
+                    <span className="text-[11px] font-semibold text-[#5BC0BE] tracking-wider">PARTNER BRIEF · 1 PAGE</span>
                     <svg className="h-4 w-4 text-gray-400 group-hover:text-[#5BC0BE]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M12 4v12m0 0l-4-4m4 4l4-4" /></svg>
                   </div>
                   <div className="font-semibold mb-1">EU Consortium Outreach Brief</div>
                   <div className="text-xs text-gray-400 leading-relaxed">The ready-to-send one-pager for Tier-1 partners — TNO, Fraunhofer UMSICHT, SINTEF.</div>
                 </a>
               </div>
-              <div className="mt-4 text-[10px] text-gray-600">
+              <div className="mt-4 text-[11px] text-gray-600">
                 These documents self-update from the research vault — the download links always serve the current version.
               </div>
             </section>
@@ -375,8 +375,8 @@ export default function FundingPage() {
       {/* Talent + Capital — two-lane EU play */}
       <section className="mb-10 rounded-2xl border border-[#FF8C00]/30 bg-gradient-to-br from-[#FF8C00]/10 via-black/10 to-[#5BC0BE]/10 p-6 md:p-7">
         <div className="flex items-center gap-2 mb-2">
-          <span className="px-2.5 py-0.5 text-[10px] font-semibold bg-[#FF8C00] text-black rounded">TALENT + CAPITAL</span>
-          <span className="text-[10px] text-gray-500 font-mono">Canada–EU two-lane play</span>
+          <span className="px-2.5 py-0.5 text-[11px] font-semibold bg-[#FF8C00] text-black rounded">TALENT + CAPITAL</span>
+          <span className="text-[11px] text-gray-500 font-mono">Canada–EU two-lane play</span>
         </div>
         <h2 className="text-2xl font-bold tracking-tighter mb-1">Hire EU engineers. Tap EU capital.</h2>
         <p className="text-gray-400 max-w-3xl mb-5">
@@ -388,8 +388,8 @@ export default function FundingPage() {
           {/* talent lane */}
           <div className="rounded-2xl border border-white/15 bg-black/20 p-5">
             <div className="flex items-center justify-between mb-2">
-              <span className="text-[10px] font-semibold text-[#5BC0BE] tracking-wider">LANE 1 · TALENT</span>
-              <span className="text-[10px] px-2 py-0.5 rounded-full bg-[#5BC0BE]/15 text-[#5BC0BE] border border-[#5BC0BE]/40">2-week hires</span>
+              <span className="text-[11px] font-semibold text-[#5BC0BE] tracking-wider">LANE 1 · TALENT</span>
+              <span className="text-[11px] px-2 py-0.5 rounded-full bg-[#5BC0BE]/15 text-[#5BC0BE] border border-[#5BC0BE]/40">2-week hires</span>
             </div>
             <div className="font-semibold mb-3">EU engineers → Canadian projects</div>
             <ul className="space-y-2.5 text-xs text-gray-300 leading-relaxed">
@@ -397,15 +397,15 @@ export default function FundingPage() {
               <li className="flex gap-2"><span className="text-[#5BC0BE]">·</span><span><b className="text-gray-100">Provincial Nominee Programs</b> — BC PNP Tech, Alberta AAIP and Ontario OINP explicitly list mechanical, electrical and civil engineers; a practical path to permanent residence.</span></li>
               <li className="flex gap-2"><span className="text-[#5BC0BE]">·</span><span><b className="text-gray-100">Intra-company transfer</b> (needs no labour-market test) — moves staff from our EU entity to Canada quickly. The same entity that unlocks the capital lane.</span></li>
             </ul>
-            <div className="mt-4 pt-3 border-t border-white/10 text-[10px] text-gray-500">
+            <div className="mt-4 pt-3 border-t border-white/10 text-[11px] text-gray-500">
               Sources: <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html" target="_blank" rel="noopener noreferrer" className="text-[#5BC0BE] hover:text-white">IRCC Express Entry</a> · <a href="https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/the-bc-provincial-nominee-program" target="_blank" rel="noopener noreferrer" className="text-[#5BC0BE] hover:text-white">BC PNP Tech</a>
             </div>
           </div>
           {/* capital lane */}
           <div className="rounded-2xl border border-white/15 bg-black/20 p-5">
             <div className="flex items-center justify-between mb-2">
-              <span className="text-[10px] font-semibold text-[#FF8C00] tracking-wider">LANE 2 · CAPITAL</span>
-              <span className="text-[10px] px-2 py-0.5 rounded-full bg-[#FF8C00]/15 text-[#FF8C00] border border-[#FF8C00]/40">up to €226M</span>
+              <span className="text-[11px] font-semibold text-[#FF8C00] tracking-wider">LANE 2 · CAPITAL</span>
+              <span className="text-[11px] px-2 py-0.5 rounded-full bg-[#FF8C00]/15 text-[#FF8C00] border border-[#FF8C00]/40">up to €226M</span>
             </div>
             <div className="font-semibold mb-3">EU entity → EU facilities</div>
             <ul className="space-y-2.5 text-xs text-gray-300 leading-relaxed">
@@ -413,12 +413,12 @@ export default function FundingPage() {
               <li className="flex gap-2"><span className="text-[#FF8C00]">·</span><span><b className="text-gray-100">EU Innovation Fund (ETS)</b> — <b className="text-gray-100">€1.8M–€216M</b> for a CCS / net-zero demo hosted in Europe, channelled through the EU entity.</span></li>
               <li className="flex gap-2"><span className="text-[#FF8C00]">·</span><span><b className="text-gray-100">Horizon Cluster 5</b> (31 Mar 2026) — the flagship €2.5M–€15M consortium grant, accessible from Canada via our EU partners.</span></li>
             </ul>
-            <div className="mt-4 pt-3 border-t border-white/10 text-[10px] text-gray-500">
+            <div className="mt-4 pt-3 border-t border-white/10 text-[11px] text-gray-500">
               Sources: <a href="https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en" target="_blank" rel="noopener noreferrer" className="text-[#FF8C00] hover:text-white">EIC Accelerator</a> · <a href="https://climate.ec.europa.eu/areas-action/eu-funding-climate-action/innovation-fund/what-innovation-fund_en" target="_blank" rel="noopener noreferrer" className="text-[#FF8C00] hover:text-white">EU Innovation Fund</a>
             </div>
           </div>
         </div>
-        <div className="mt-4 text-[10px] text-gray-600 leading-relaxed">
+        <div className="mt-4 text-[11px] text-gray-600 leading-relaxed">
           These are indicative pathways, not guarantees — always confirm terms with an immigration lawyer and the relevant EU programme before acting.
           Eligibility reflects the Canada–EU Horizon Europe association (signed 3 July 2024) and Canada&apos;s status as an EUREKA/Eurostars country.
         </div>
@@ -427,8 +427,8 @@ export default function FundingPage() {
       {/* EUMER compliance product — the niche */}
       <section className="mb-10 rounded-2xl border border-[#5BC0BE]/40 bg-gradient-to-br from-[#5BC0BE]/12 via-black/10 to-[#FF8C00]/8 p-6 md:p-7">
         <div className="flex items-center gap-2 mb-2">
-          <span className="px-2.5 py-0.5 text-[10px] font-semibold bg-[#5BC0BE] text-black rounded">COMPLIANCE · THE NICHE</span>
-          <span className="text-[10px] text-gray-500 font-mono">EUMER · 2027</span>
+          <span className="px-2.5 py-0.5 text-[11px] font-semibold bg-[#5BC0BE] text-black rounded">COMPLIANCE · THE NICHE</span>
+          <span className="text-[11px] text-gray-500 font-mono">EUMER · 2027</span>
         </div>
         <h2 className="text-2xl font-bold tracking-tighter mb-1">Verified methane, sold to Europe</h2>
         <p className="text-gray-400 max-w-3xl mb-4">
@@ -437,7 +437,7 @@ export default function FundingPage() {
           <b className="text-gray-200"> commercial inset product</b> — verified abatement from our Canadian sites, sold to EU
           importers. Not a grant pitch: a business.
         </p>
-        <div className="grid grid-cols-2 sm:grid-cols-5 gap-2 text-center text-[10px]">
+        <div className="grid grid-cols-2 sm:grid-cols-5 gap-2 text-center text-[11px]">
           {['MEASURE', 'ABATE', 'VERIFY', 'CERTIFY', 'SELL'].map((s, i) => (
             <div key={s} className="rounded-xl border border-white/10 bg-black/20 px-2 py-3">
               <div className={`text-lg font-bold ${i % 2 ? 'text-[#FF8C00]' : 'text-[#5BC0BE]'}`}>{i + 1}</div>
@@ -445,7 +445,7 @@ export default function FundingPage() {
             </div>
           ))}
         </div>
-        <div className="mt-4 text-[10px] text-gray-600 leading-relaxed">
+        <div className="mt-4 text-[11px] text-gray-600 leading-relaxed">
           Scoping stage — not yet live. Buyer: EU gas importers and LNG aggregators who must show lower-intensity
           supply. Regulatory mechanics are still being verified with counsel; the full scope lives in the research vault.
         </div>
@@ -481,7 +481,7 @@ export default function FundingPage() {
               </div>
             ))}
           </div>
-          <p className="mt-3 text-[10px] leading-relaxed text-gray-500">
+          <p className="mt-3 text-[11px] leading-relaxed text-gray-500">
             Indicative only — each programme sets its own eligibility, caps and calls. CETA is a trade agreement, not a grant programme, so it is not counted here.
           </p>
         </div>

@@ -86,7 +86,7 @@ export default function InvestorsPage() {
           <div className="max-w-xl">
             <div className="inline-flex items-center gap-2 mb-3">
               <span className="px-3 py-1 text-xs font-semibold bg-[#FF8C00] text-black rounded">FUNDING · BOARD</span>
-              <span className="text-[10px] text-gray-400 font-mono">stranded-eu-funding-board-deck.pdf</span>
+              <span className="text-[11px] text-gray-400 font-mono">stranded-eu-funding-board-deck.pdf</span>
             </div>
             <h2 className="text-2xl md:text-3xl font-bold tracking-tighter mb-2">EU Funding Board Deck</h2>
             <p className="text-gray-300 leading-relaxed">
@@ -122,8 +122,8 @@ export default function InvestorsPage() {
           {DILIGENCE.map(d => (
             <div key={d.file} className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 flex flex-col h-full">
               <div className="flex items-center gap-2 mb-3">
-                <span className={`px-2.5 py-0.5 text-[10px] font-semibold rounded ${d.tagColor}`}>{d.tag}</span>
-                <span className="text-[10px] text-gray-500 font-mono truncate">{d.file.split('/').pop()}</span>
+                <span className={`px-2.5 py-0.5 text-[11px] font-semibold rounded ${d.tagColor}`}>{d.tag}</span>
+                <span className="text-[11px] text-gray-500 font-mono truncate">{d.file.split('/').pop()}</span>
               </div>
               <h3 className="text-lg font-semibold tracking-tighter mb-2">{d.title}</h3>
               <p className="text-sm text-gray-400 leading-relaxed flex-1 mb-4">{d.desc}</p>
@@ -172,7 +172,7 @@ export default function InvestorsPage() {
             View Source on GitHub
           </a>
         </div>
-        <p className="mt-6 text-[10px] text-gray-600">
+        <p className="mt-6 text-[11px] text-gray-600">
           Safe Harbour: educational / informational only. Not financial, legal, or investment advice. Bitcoin involves risk. DYOR.
         </p>
       </div>

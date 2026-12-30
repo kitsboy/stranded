@@ -124,13 +124,13 @@ export default function HowProofWorks ({
       style={{ borderColor: 'var(--border)', background: 'var(--bg-secondary)' }}
     >
       <header className="flex flex-wrap items-center justify-between gap-2">
-        <p className="text-[10px] font-black tracking-widest uppercase" style={{ color: 'var(--accent-gold)' }}>
+        <p className="text-[11px] font-black tracking-widest uppercase" style={{ color: 'var(--accent-gold)' }}>
           {t.title}
         </p>
         <span
           role="status"
           data-testid="proof-state-badge"
-          className="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[10px] font-black tracking-wider uppercase"
+          className="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-black tracking-wider uppercase"
           style={{ borderColor: accent, color: accent }}
         >
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" aria-hidden="true">
@@ -147,11 +147,11 @@ export default function HowProofWorks ({
           <span className="text-2xl font-black tabular-nums" style={{ color: 'var(--text-primary)' }}>
             {Number(blockHeight).toLocaleString()}
           </span>
-          <span className="text-[10px] font-black tracking-widest uppercase" style={{ color: accent }}>
+          <span className="text-[11px] font-black tracking-widest uppercase" style={{ color: accent }}>
             {t.blockLabel}
           </span>
           {verdict?.block_time ? (
-            <span className="text-[10px]" style={{ color: 'var(--text-secondary)' }}>
+            <span className="text-[11px]" style={{ color: 'var(--text-secondary)' }}>
               {new Date(Number(verdict.block_time) * 1000).toISOString().slice(0, 10)}
             </span>
           ) : null}
@@ -159,7 +159,7 @@ export default function HowProofWorks ({
       ) : null}
 
       {hash ? (
-        <p className="mt-2 break-all font-mono text-[10px]" style={{ color: 'var(--text-secondary)' }}>
+        <p className="mt-2 break-all font-mono text-[11px]" style={{ color: 'var(--text-secondary)' }}>
           {hash}
         </p>
       ) : null}
@@ -170,7 +170,7 @@ export default function HowProofWorks ({
             type="button"
             onClick={toggle}
             aria-expanded={open}
-            className="mt-3 min-h-[36px] rounded-full border px-3 text-[10px] font-black tracking-wider uppercase"
+            className="mt-3 min-h-[36px] rounded-full border px-3 text-[11px] font-black tracking-wider uppercase"
             style={{ borderColor: 'var(--border)', color: 'var(--text-secondary)' }}
           >
             {open ? t.hideSteps : t.showSteps}
@@ -181,7 +181,7 @@ export default function HowProofWorks ({
               <p className="text-xs leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{t.subtitle}</p>
 
               <div>
-                <p className="text-[10px] font-black tracking-widest uppercase" style={{ color: 'var(--accent-gold)' }}>
+                <p className="text-[11px] font-black tracking-widest uppercase" style={{ color: 'var(--accent-gold)' }}>
                   {t.selfTitle}
                 </p>
                 <p className="mt-1 text-xs leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{t.selfBody}</p>
@@ -205,7 +205,7 @@ export default function HowProofWorks ({
               </div>
 
               <div>
-                <p className="text-[10px] font-black tracking-widest uppercase" style={{ color: 'var(--accent-gold)' }}>
+                <p className="text-[11px] font-black tracking-widest uppercase" style={{ color: 'var(--accent-gold)' }}>
                   {t.whatItProves}
                 </p>
                 <p className="mt-1 text-xs leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{t.whatItProvesBody}</p>

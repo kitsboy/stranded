@@ -73,19 +73,19 @@ export default function EuFundingExplorer() {
       <div className="flex flex-wrap items-start justify-between gap-3 mb-1">
         <div>
           <div className="flex items-center gap-2 mb-2">
-            <span className="px-2.5 py-0.5 text-[10px] font-semibold bg-[#5BC0BE] text-black rounded">EUROPEAN FUNDING EXPLORER</span>
-            <span className="text-[10px] text-gray-500 font-mono">Canada-associated · sourced &amp; linked</span>
+            <span className="px-2.5 py-0.5 text-[11px] font-semibold bg-[#5BC0BE] text-black rounded">EUROPEAN FUNDING EXPLORER</span>
+            <span className="text-[11px] text-gray-500 font-mono">Canada-associated · sourced &amp; linked</span>
           </div>
           <h2 className="text-2xl font-bold tracking-tighter">European Opportunities for Canada</h2>
         </div>
-        <p className="text-[10px] text-gray-500 max-w-[180px] text-right">Every programme links to its official source — hover the badges and info icons for plain-English explanations.</p>
+        <p className="text-[11px] text-gray-500 max-w-[180px] text-right">Every programme links to its official source — hover the badges and info icons for plain-English explanations.</p>
       </div>
 
       {/* filter bar */}
       <div className="mt-4 flex flex-col gap-3">
         {/* eligibility */}
         <div className="flex flex-wrap items-center gap-1.5">
-          <span className="text-[10px] uppercase tracking-wider text-gray-500 mr-1 w-20">Access</span>
+          <span className="text-[11px] uppercase tracking-wider text-gray-500 mr-1 w-20">Access</span>
           {([['all', `All (${counts.all})`]] as [string, string][]).concat(
             (Object.keys(ELIGIBILITY) as Program['eligibility'][]).map(k => [k, `${ELIGIBILITY[k].label} (${counts[k]})`])
           ).map(([val, label]) => (
@@ -128,9 +128,9 @@ export default function EuFundingExplorer() {
             <div key={p.id} className="group relative flex flex-col rounded-2xl border border-white/15 bg-black/20 p-5 transition hover:border-[#5BC0BE]/50">
               {/* top row */}
               <div className="flex items-start justify-between gap-2">
-                <span className={`px-2 py-0.5 text-[10px] font-bold rounded ${el.cls}`}>{p.code}</span>
+                <span className={`px-2 py-0.5 text-[11px] font-bold rounded ${el.cls}`}>{p.code}</span>
                 <Tooltip text={el.tip}>
-                  <span className={`inline-flex cursor-help items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-medium ${el.cls}`}>
+                  <span className={`inline-flex cursor-help items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-medium ${el.cls}`}>
                     <Info className="h-3 w-3" />{el.label}
                   </span>
                 </Tooltip>
@@ -148,11 +148,11 @@ export default function EuFundingExplorer() {
                 <Tooltip text={p.explainer}>
                   <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 cursor-help text-[#5BC0BE]" />
                 </Tooltip>
-                <span className="text-[10px] text-gray-500 leading-snug">What this means — <b className="text-gray-300" title={p.explainer}>{p.region}</b></span>
+                <span className="text-[11px] text-gray-500 leading-snug">What this means — <b className="text-gray-300" title={p.explainer}>{p.region}</b></span>
               </div>
 
               {/* dates */}
-              <div className="mt-3 flex items-center gap-2 text-[10px] text-gray-500">
+              <div className="mt-3 flex items-center gap-2 text-[11px] text-gray-500">
                 <Calendar className="h-3 w-3" /> Opens {p.opening} · Ends {p.deadline}
               </div>
 
@@ -175,7 +175,7 @@ export default function EuFundingExplorer() {
       )}
 
       {/* footnote */}
-      <div className="mt-4 text-[10px] text-gray-600 leading-relaxed">
+      <div className="mt-4 text-[11px] text-gray-600 leading-relaxed">
         Programme figures are indicative and current as of the research vault ({new Date().toISOString().slice(0, 10)}). Always confirm terms on the official
         source before planning. Self-updating from the EU funding research — edit the vault, and this panel follows.
       </div>

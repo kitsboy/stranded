@@ -260,22 +260,22 @@ export default function VerticalsPage() {
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 text-xs">
           <div className="rounded-2xl border border-[#A78BFA]/30 bg-black/25 p-4">
-            <div className="text-[10px] uppercase text-[#A78BFA] font-semibold">Interruptible SMR Fleet</div>
+            <div className="text-[11px] uppercase text-[#A78BFA] font-semibold">Interruptible SMR Fleet</div>
             <div className="mt-1 text-2xl font-bold font-mono text-white">{smrSim.miners.toLocaleString()} ASICs</div>
             <div className="mt-1 text-gray-400">{smrSim.activeMw} MW instant load-following buffer</div>
           </div>
           <div className="rounded-2xl border border-[#34D399]/30 bg-black/25 p-4">
-            <div className="text-[10px] uppercase text-[#34D399] font-semibold">Annual SMR BTC Yield</div>
+            <div className="text-[11px] uppercase text-[#34D399] font-semibold">Annual SMR BTC Yield</div>
             <div className="mt-1 text-2xl font-bold font-mono text-white">{smrSim.annualBtcLive} / {smrSim.annualBtcOpt} BTC</div>
             <div className="mt-1 text-gray-400">Live Network vs. Optimistic · +{smrSim.annualPensionBtcOpt} BTC/yr to Pension</div>
           </div>
           <div className="rounded-2xl border border-[#5BC0BE]/30 bg-black/25 p-4">
-            <div className="text-[10px] uppercase text-[#5BC0BE] font-semibold">Grid Ancillary Credit</div>
+            <div className="text-[11px] uppercase text-[#5BC0BE] font-semibold">Grid Ancillary Credit</div>
             <div className="mt-1 text-2xl font-bold font-mono text-white">C${(smrSim.annualGridAncillaryCad / 1e6).toFixed(2)}M/yr</div>
             <div className="mt-1 text-gray-400">Paid for millisecond curtailment during peak hours (${Math.round(cadPerBtc).toLocaleString()} CAD/BTC ref)</div>
           </div>
           <div className="rounded-2xl border border-[#FF8C00]/30 bg-black/25 p-4">
-            <div className="text-[10px] uppercase text-[#FF8C00] font-semibold">Remote Diesel Displaced</div>
+            <div className="text-[11px] uppercase text-[#FF8C00] font-semibold">Remote Diesel Displaced</div>
             <div className="mt-1 text-2xl font-bold font-mono text-white">{(smrSim.remoteDieselSavedLitresYr / 1e6).toFixed(1)}M L/yr</div>
             <div className="mt-1 text-gray-400">Across {remoteMicrogridsDeployed} remote communities</div>
           </div>

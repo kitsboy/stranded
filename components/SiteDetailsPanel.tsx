@@ -124,7 +124,7 @@ type SiteSectionId = (typeof SITE_SECTIONS)[number]['id']
 function Why({ text, className = '' }: { text: string; className?: string }) {
   return (
     <span className={`group/why relative inline-flex align-middle ${className}`}>
-      <span className="inline-flex items-center justify-center rounded-full w-4 h-4 text-[10px] text-gray-500 border border-white/15 cursor-help hover:text-[#5BC0BE] hover:border-[#5BC0BE]/40" title={text}>ⓘ</span>
+      <span className="inline-flex items-center justify-center rounded-full w-4 h-4 text-[11px] text-gray-500 border border-white/15 cursor-help hover:text-[#5BC0BE] hover:border-[#5BC0BE]/40" title={text}>ⓘ</span>
     </span>
   )
 }
@@ -1329,7 +1329,7 @@ export default function SiteDetailsPanel({
                     className={`rounded-lg px-2 py-2 text-xs font-semibold transition ${selectedFiat === opt.code ? 'bg-[#FF8C00] text-black' : 'text-gray-300 hover:bg-white/10'}`}
                   >
                     {opt.code}+BTC
-                    <span className="block text-[10px] font-normal opacity-70">{opt.name}</span>
+                    <span className="block text-[11px] font-normal opacity-70">{opt.name}</span>
                   </button>
                 ))}
               </div>
@@ -1519,7 +1519,7 @@ export default function SiteDetailsPanel({
               className={`rounded-lg px-2 py-2 text-xs font-semibold transition ${scenario === id ? `${id === 'bear' ? 'bg-red-500/80' : id === 'bull' ? 'bg-green-500/80' : 'bg-[#FF8C00]'} text-black` : 'bg-white/5 text-gray-300 hover:bg-white/10'}`}
             >
               {SCENARIO[id].label}
-              <span className="block text-[10px] font-normal opacity-70">{selectedFiat} {SCENARIO[id].btc >= 1 ? '+' : ''}{Math.round((SCENARIO[id].btc - 1) * 100)}%</span>
+              <span className="block text-[11px] font-normal opacity-70">{selectedFiat} {SCENARIO[id].btc >= 1 ? '+' : ''}{Math.round((SCENARIO[id].btc - 1) * 100)}%</span>
             </button>
           ))}
         </div>

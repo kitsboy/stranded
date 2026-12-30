@@ -318,7 +318,7 @@ export default function HowTheMathWorks() {
               {kgDay.toLocaleString('en-CA')} kg/day ÷ <code className="text-gray-200">0.717 kg/Nm³</code> standard CH₄ density.
             </p>
           </div>
-          <div className="mt-3 pt-2 border-t border-white/10 text-[10px] font-mono text-gray-400">
+          <div className="mt-3 pt-2 border-t border-white/10 text-[11px] font-mono text-gray-400">
             {(kgDay * 365 / 1000).toFixed(0)} t CH₄/yr reported
           </div>
         </div>
@@ -337,7 +337,7 @@ export default function HowTheMathWorks() {
               (Nm³/d ÷ {genset.methaneNm3h} Nm³/h) × {genset.powerKW} kW × 0.90 derate <strong className="text-white">÷ 24h</strong>.
             </p>
           </div>
-          <div className="mt-3 pt-2 border-t border-white/10 text-[10px] font-mono text-[#5BC0BE]">
+          <div className="mt-3 pt-2 border-t border-white/10 text-[11px] font-mono text-[#5BC0BE]">
             {math.gensetUnitsNeeded} × {genset.name.split(' ')[0]} ({(math.avgPowerKw / 1000).toFixed(2)} MW)
           </div>
         </div>
@@ -356,7 +356,7 @@ export default function HowTheMathWorks() {
               floor({Math.round(math.avgPowerKw)} kW × 1,000 ÷ {asic.power_w} W). Never exceeds gas ceiling.
             </p>
           </div>
-          <div className="mt-3 pt-2 border-t border-white/10 text-[10px] font-mono text-[#FF8C00]">
+          <div className="mt-3 pt-2 border-t border-white/10 text-[11px] font-mono text-[#FF8C00]">
             {math.totalPhs.toFixed(1)} PH/s ({math.perMinerDailySats.toLocaleString()} sats/miner/d)
           </div>
         </div>
@@ -375,7 +375,7 @@ export default function HowTheMathWorks() {
               {math.hutBom.hutSpec.name} + {math.hutBom.conditioning.name}.
             </p>
           </div>
-          <div className="mt-3 pt-2 border-t border-white/10 text-[10px] font-mono text-gray-300">
+          <div className="mt-3 pt-2 border-t border-white/10 text-[11px] font-mono text-gray-300">
             Huts + scrubber: C${(math.hutBom.totalEnclosureAndGasTrainCad / 1e6).toFixed(2)}M
           </div>
         </div>
@@ -394,7 +394,7 @@ export default function HowTheMathWorks() {
               CapEx C${(math.totalCapexCad / 1e6).toFixed(2)}M · Net C${(math.annualNetCad / 1e6).toFixed(2)}M/yr after O&amp;M.
             </p>
           </div>
-          <div className="mt-3 pt-2 border-t border-white/10 text-[10px] font-mono text-[#34D399]">
+          <div className="mt-3 pt-2 border-t border-white/10 text-[11px] font-mono text-[#34D399]">
             Payback: {Number.isFinite(math.paybackYears) ? `${math.paybackYears.toFixed(1)} yrs` : 'N/A'} (C${Math.round(math.perMinerCapexCad).toLocaleString()} all-in/ASIC)
           </div>
         </div>
@@ -413,7 +413,7 @@ export default function HowTheMathWorks() {
               Hypothetical, not enacted law — no flat 10% federal tax exists and no &quot;Canadian Sovereign Bitcoin Pension&quot; exists. Illustrative scenario only: if flat production royalties were the ONLY tax, this 10% share would be routed into a proposed Sovereign Bitcoin Pension.
             </p>
           </div>
-          <div className="mt-3 pt-2 border-t border-white/10 text-[10px] font-mono text-[#A78BFA]">
+          <div className="mt-3 pt-2 border-t border-white/10 text-[11px] font-mono text-[#A78BFA]">
             C${Math.round(math.annualPensionCad).toLocaleString('en-CA')}/yr to Canadians · 90% kept by operator
           </div>
         </div>
@@ -491,12 +491,12 @@ export default function HowTheMathWorks() {
           <span>Energy &amp; Value Sankey Flow: 100% Vented CH₄ → Electrical kW + Co-Gen Heat → Sats &amp; 10% Sovereign Pension</span>
           <span className="font-mono text-[11px] text-[#5BC0BE]">Zero Grid Draw · ~98% Methane Destruction</span>
         </div>
-        <svg viewBox="0 0 780 96" className="w-full h-24 rounded-xl bg-[#080e1a] border border-white/10" role="img" aria-label="Sankey energy and value flow from methane to Bitcoin and Sovereign Pension">
+        <div className="overflow-x-auto"><svg viewBox="0 0 780 96" className="w-full h-24 min-w-[720px] sm:min-w-0 rounded-xl bg-[#080e1a] border border-white/10" role="img" aria-label="Sankey energy and value flow from methane to Bitcoin and Sovereign Pension">
           {/* Node 1: Raw Methane */}
           <rect x="10" y="16" width="128" height="64" rx="8" fill="#FF8C00" fillOpacity="0.18" stroke="#FF8C00" strokeWidth="1.5" />
-          <text x="74" y="42" textAnchor="middle" fill="#FF8C00" fontSize="10" fontWeight="bold">100% SITE CH₄</text>
-          <text x="74" y="58" textAnchor="middle" fill="#ffffff" fontSize="10" fontWeight="bold">{kgDay.toLocaleString()} kg/d</text>
-          <text x="74" y="71" textAnchor="middle" fill="#94a3b8" fontSize="8">{Math.round(math.nm3PerDay).toLocaleString()} Nm³/d</text>
+          <text x="74" y="42" textAnchor="middle" fill="#FF8C00" fontSize="11" fontWeight="bold">100% SITE CH₄</text>
+          <text x="74" y="58" textAnchor="middle" fill="#ffffff" fontSize="11" fontWeight="bold">{kgDay.toLocaleString()} kg/d</text>
+          <text x="74" y="71" textAnchor="middle" fill="#94a3b8" fontSize="11">{Math.round(math.nm3PerDay).toLocaleString()} Nm³/d</text>
 
           {/* Flow Bands 1 -> 2 */}
           <path d="M138,34 C175,34 175,26 212,26" stroke="#5BC0BE" strokeWidth="16" strokeOpacity="0.35" fill="none" />
@@ -504,22 +504,22 @@ export default function HowTheMathWorks() {
 
           {/* Node 2A: Prime Electrical */}
           <rect x="212" y="10" width="146" height="36" rx="6" fill="#5BC0BE" fillOpacity="0.18" stroke="#5BC0BE" strokeWidth="1.4" />
-          <text x="285" y="26" textAnchor="middle" fill="#5BC0BE" fontSize="9" fontWeight="bold">~40% PRIME ELECTRICITY</text>
-          <text x="285" y="39" textAnchor="middle" fill="#ffffff" fontSize="9">{Math.round(math.avgPowerKw).toLocaleString()} kWe → {math.minerCount.toLocaleString()} ASICs</text>
+          <text x="285" y="26" textAnchor="middle" fill="#5BC0BE" fontSize="11" fontWeight="bold">~40% ELECTRICITY</text>
+          <text x="285" y="39" textAnchor="middle" fill="#ffffff" fontSize="11">{Math.round(math.avgPowerKw).toLocaleString()} kWe → {math.minerCount.toLocaleString()} ASICs</text>
 
           {/* Node 2B: Co-Gen Heat */}
           <rect x="212" y="52" width="146" height="34" rx="6" fill="#f472b6" fillOpacity="0.14" stroke="#f472b6" strokeWidth="1.2" />
-          <text x="285" y="67" textAnchor="middle" fill="#f472b6" fontSize="9" fontWeight="bold">~50% CO-GEN THERMAL</text>
-          <text x="285" y="79" textAnchor="middle" fill="#cbd5e1" fontSize="8">Hut + Jacket Heat (Greenhouses)</text>
+          <text x="285" y="67" textAnchor="middle" fill="#f472b6" fontSize="11" fontWeight="bold">~50% CO-GEN HEAT</text>
+          <text x="285" y="79" textAnchor="middle" fill="#cbd5e1" fontSize="11">Hut + jacket heat</text>
 
           {/* Flow 2A -> 3 */}
           <path d="M358,28 C395,28 395,46 432,46" stroke="#34D399" strokeWidth="16" strokeOpacity="0.4" fill="none" />
 
           {/* Node 3: Gross Bitcoin Mined */}
           <rect x="432" y="18" width="138" height="58" rx="8" fill="#34D399" fillOpacity="0.16" stroke="#34D399" strokeWidth="1.5" />
-          <text x="501" y="38" textAnchor="middle" fill="#34D399" fontSize="9" fontWeight="bold">GROSS BITCOIN YIELD</text>
+          <text x="501" y="38" textAnchor="middle" fill="#34D399" fontSize="11" fontWeight="bold">GROSS BITCOIN YIELD</text>
           <text x="501" y="54" textAnchor="middle" fill="#ffffff" fontSize="11" fontWeight="bold">{math.annualBtc.toFixed(2)} BTC/yr</text>
-          <text x="501" y="68" textAnchor="middle" fill="#94a3b8" fontSize="8">{math.totalPhs.toFixed(1)} PH/s @ 95% uptime</text>
+          <text x="501" y="68" textAnchor="middle" fill="#94a3b8" fontSize="11">{math.totalPhs.toFixed(1)} PH/s @ 95% up</text>
 
           {/* Split Flows 3 -> 4A (Pension 10%) & 4B (Operator/Partner 90%) */}
           <path d="M570,32 C600,32 600,24 628,24" stroke="#A78BFA" strokeWidth="8" strokeOpacity="0.55" fill="none" />
@@ -527,14 +527,14 @@ export default function HowTheMathWorks() {
 
           {/* Node 4A: 10% Sovereign Pension */}
           <rect x="628" y="8" width="142" height="34" rx="6" fill="#A78BFA" fillOpacity="0.22" stroke="#A78BFA" strokeWidth="1.4" />
-          <text x="699" y="22" textAnchor="middle" fill="#A78BFA" fontSize="8.5" fontWeight="bold">10% SOVEREIGN PENSION</text>
-          <text x="699" y="35" textAnchor="middle" fill="#ffffff" fontSize="9" fontWeight="bold">{math.annualPensionBtc.toFixed(2)} BTC/yr</text>
+          <text x="699" y="22" textAnchor="middle" fill="#A78BFA" fontSize="11" fontWeight="bold">10% PENSION</text>
+          <text x="699" y="35" textAnchor="middle" fill="#ffffff" fontSize="11" fontWeight="bold">{math.annualPensionBtc.toFixed(2)} BTC/yr</text>
 
           {/* Node 4B: 90% Operator & Nation Net */}
           <rect x="628" y="48" width="142" height="40" rx="6" fill="#FF8C00" fillOpacity="0.2" stroke="#FF8C00" strokeWidth="1.4" />
-          <text x="699" y="64" textAnchor="middle" fill="#FF8C00" fontSize="8.5" fontWeight="bold">90% OPERATOR &amp; NATIONS</text>
-          <text x="699" y="79" textAnchor="middle" fill="#ffffff" fontSize="9" fontWeight="bold">{math.annualOperatorBtc.toFixed(2)} BTC/yr</text>
-        </svg>
+          <text x="699" y="64" textAnchor="middle" fill="#FF8C00" fontSize="11" fontWeight="bold">90% OPERATOR</text>
+          <text x="699" y="79" textAnchor="middle" fill="#ffffff" fontSize="11" fontWeight="bold">{math.annualOperatorBtc.toFixed(2)} BTC/yr</text>
+        </svg></div>
       </div>
     </section>
   )

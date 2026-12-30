@@ -300,7 +300,7 @@ export default function GlobalCapitalDirectory() {
         {/* Upgrade #21: Visual Two-SPV Waterfall Readout */}
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4 text-xs">
           <div className="rounded-xl border border-[#5BC0BE]/30 bg-[#5BC0BE]/10 p-3">
-            <div className="flex items-center justify-between text-[10px] uppercase font-semibold text-[#5BC0BE]">
+            <div className="flex items-center justify-between text-[11px] uppercase font-semibold text-[#5BC0BE]">
               <span>SPV 1 · Abatement &amp; Power Co.</span>
               <Layers size={13} />
             </div>
@@ -313,7 +313,7 @@ export default function GlobalCapitalDirectory() {
           </div>
 
           <div className="rounded-xl border border-[#FF8C00]/30 bg-[#FF8C00]/10 p-3">
-            <div className="flex items-center justify-between text-[10px] uppercase font-semibold text-[#FF8C00]">
+            <div className="flex items-center justify-between text-[11px] uppercase font-semibold text-[#FF8C00]">
               <span>SPV 2 · ASIC Compute Offtaker</span>
               <Layers size={13} />
             </div>
@@ -326,7 +326,7 @@ export default function GlobalCapitalDirectory() {
           </div>
 
           <div className="rounded-xl border border-[#34D399]/30 bg-[#34D399]/10 p-3">
-            <div className="flex items-center justify-between text-[10px] uppercase font-semibold text-[#34D399]">
+            <div className="flex items-center justify-between text-[11px] uppercase font-semibold text-[#34D399]">
               <span>Net Sponsor Equity Check</span>
               <CheckCircle2 size={13} />
             </div>
@@ -339,7 +339,7 @@ export default function GlobalCapitalDirectory() {
           </div>
 
           <div className="rounded-xl border border-amber-400/30 bg-amber-400/10 p-3" data-testid="capital-dscr-card">
-            <div className="flex items-center justify-between text-[10px] uppercase font-semibold text-amber-300">
+            <div className="flex items-center justify-between text-[11px] uppercase font-semibold text-amber-300">
               <span>DSCR Debt Stress Test</span>
               <Activity size={13} />
             </div>
@@ -375,7 +375,7 @@ export default function GlobalCapitalDirectory() {
             >
               <span>{j.flag}</span>
               <span>{j.label}</span>
-              <span className={`text-[10px] ${active ? 'text-black/80' : 'text-gray-400'}`}>({count})</span>
+              <span className={`text-[11px] ${active ? 'text-black/80' : 'text-gray-400'}`}>({count})</span>
             </button>
           )
         })}
@@ -430,7 +430,7 @@ export default function GlobalCapitalDirectory() {
                   <span>{item.flag}</span>
                   <span>{item.jurisdictionLabel}</span>
                 </span>
-                <span className="rounded-full border border-[#5BC0BE]/35 bg-[#5BC0BE]/10 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#5BC0BE]">
+                <span className="rounded-full border border-[#5BC0BE]/35 bg-[#5BC0BE]/10 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-[#5BC0BE]">
                   {item.instrumentLabel}
                 </span>
               </div>
@@ -440,11 +440,11 @@ export default function GlobalCapitalDirectory() {
 
               <div className="mt-3 grid grid-cols-2 gap-2 rounded-xl border border-white/10 bg-white/[0.02] p-3 text-xs">
                 <div>
-                  <div className="text-[10px] uppercase text-gray-400">Program Pool / Mandate</div>
+                  <div className="text-[11px] uppercase text-gray-400">Program Pool / Mandate</div>
                   <div className="font-mono font-semibold text-[#FF8C00] mt-0.5">{item.poolSize}</div>
                 </div>
                 <div>
-                  <div className="text-[10px] uppercase text-gray-400">Ticket / Match Rate</div>
+                  <div className="text-[11px] uppercase text-gray-400">Ticket / Match Rate</div>
                   <div className="font-mono font-semibold text-[#34D399] mt-0.5">{item.matchOrRate}</div>
                 </div>
               </div>

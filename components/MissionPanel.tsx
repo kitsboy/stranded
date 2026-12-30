@@ -231,7 +231,7 @@ export default function MissionPanel({
             <div className="flex justify-center">
               <QRCodeSVG value={portfolioShareUrl(portfolio)} size={128} />
             </div>
-            <div className="mt-1.5 text-[10px] font-mono text-slate-700">
+            <div className="mt-1.5 text-[11px] font-mono text-slate-700">
               Scan to open this {portfolio.length}-site mission on mobile
             </div>
           </div>
