@@ -464,7 +464,18 @@ export default function CaptureHutSizer() {
       </div>
 
       {/* Upgrade #11: Interactive SVG Floorplan Blueprint + Upgrade #17: Used vs. Next-Gen ASIC Payback Matrix */}
-      <div className="grid gap-4 lg:grid-cols-2">
+      {/*
+        Below lg this grid has ONE implicit column. An implicit grid column is
+        sized `auto`, whose minimum is the max min-content of the items — here
+        the ASIC payback matrix's columns, which sum to ~350px. That in-flow
+        min-content is exactly what inflated /education's layout viewport to 399
+        on 360/375/390 (in t_2b2c5da's mobile-viewport guard). `grid-cols-1`
+        (repeat(1, minmax(0,1fr))) pins the column track to the available width
+        so a wide cell scrolls inside its own overflow-x-auto wrapper instead of
+        blowing up the page. `lg:grid-cols-2` restores the two-column desktop
+        grid byte-for-byte.
+      */}
+      <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
         <div className="rounded-2xl border border-white/10 bg-black/30 p-4" data-testid="hut-svg-blueprint">
           <div className="flex items-center justify-between text-xs font-semibold text-[#5BC0BE] mb-2">
             <span>Engineering Schematic: {summary.bom.hutSpec.name} ({summary.bom.hutSpec.footprint})</span>

@@ -163,11 +163,21 @@ export default function GlobalCapitalDirectory() {
         </div>
 
         {/* Upgrade #27: 1-Click Data Room Bundle Export */}
+        {/*
+          t_3f3e869d: this button's label ("Export 1-Click Data Room Bundle
+          (.MD)") + icon + px-4 measured ~320px, but its parent flex row's
+          content area is ~262px below lg. Because the button is `shrink-0`,
+          its in-flow min-content stayed 320px — the residual that pushed
+          /education's layout viewport from 360 to 369 on phones. `max-w-full`
+          clamps the min-content/box to the container so the label wraps inside
+          the available width instead. At >=md the row has plenty of room and
+          max-w-full is a no-op, so desktop geometry is unchanged.
+        */}
         <button
           type="button"
           onClick={exportDataRoomBundle}
           data-testid="capital-dataroom-export"
-          className="inline-flex items-center gap-2 rounded-xl bg-[#FF8C00] px-4 py-2.5 text-xs font-bold text-black hover:bg-[#ff9d33] transition shrink-0"
+          className="inline-flex items-center gap-2 rounded-xl bg-[#FF8C00] px-4 py-2.5 text-xs font-bold text-black hover:bg-[#ff9d33] transition shrink-0 max-w-full"
         >
           <FileDown size={15} /> Export 1-Click Data Room Bundle (.MD)
         </button>

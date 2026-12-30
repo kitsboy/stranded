@@ -1834,7 +1834,7 @@ function StrandedCommandCenter() {
           )}
         </div>
       </div>
-        {isXlViewport && !showSearchHint && <OnboardingTour key={welcomeKey} layout="stacked" />}
+        {isXlViewport && <OnboardingTour key={welcomeKey} layout="stacked" />}
       </div>
 
       {/* Phone chrome: Filters + Layers, side by side, top-left. */}
@@ -2189,9 +2189,7 @@ function StrandedCommandCenter() {
       )}
       {showCompare && <CompareSitesModal sites={compareSites} liveBtc={liveBtcPrice} onClose={() => setShowCompare(false)} />}
       <KeyboardHelpModal open={showKeyboardHelp} onClose={() => setShowKeyboardHelp(false)} />
-      {!showSearchHint && (
-        <OnboardingTour key={welcomeKey} layout="floating" />
-      )}
+      {!isXlViewport && <OnboardingTour key={welcomeKey} layout="floating" />}
 
       {/* Score legend + layer controls — DESKTOP ONLY (≥1280px).
           On a phone this panel used to float over the map (192×950 px bottom-right:
